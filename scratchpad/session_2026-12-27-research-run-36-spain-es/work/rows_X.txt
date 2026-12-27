@@ -1,0 +1,6 @@
+@x1 7 5
+Q Especially a transfer to a non-level surface or to a more distant place, as transferring to a car seat, will be very demanding to the shoulder joint.
+C moving from a wheelchair to another seat; what the authors expect, not measured: transfers were left out of the study because the load could not be measured
+R f § un § - § - § su § manual_self_propelled
+S P104 q § a transfer to a non-level surface or to a more distant place
+{W}

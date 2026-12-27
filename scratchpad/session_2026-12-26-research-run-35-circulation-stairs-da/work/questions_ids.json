@@ -1,0 +1,21 @@
+{
+"q27": {
+"gate_id": 27,
+"parameter_id": 3,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"dry_run": false
+},
+"n27": {
+"gate_id": 67,
+"parameter_id": 3,
+"identity_code": null,
+"icf_code": "d450",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+}
+}

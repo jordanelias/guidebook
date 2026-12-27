@@ -1,0 +1,31 @@
+{
+"rows": [
+{
+"id": 11742,
+"ref": "REF-01275",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"claimed_value": "150",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "toilet room, clear of the swing of the door; free up to 70 cm above the floor; schools in Spain; guide of the confederation of people with physical and organic disabilities (2020)",
+"quote": "Espacio de giro de 360º sin obstáculos (sin contar el área de barrido de la puerta): Ø 150 cm de diámetro.",
+"where": "Aseos, p. 6",
+"english": "Turning space of 360º without obstacles (not counting the area swept by the door): Ø 150 cm in diameter.",
+"groups": [
+"MOB (context): 'personas con discapacidad física y orgánica' -- The guide is by the confederation of people with physical and organic disabilities; the size makes room for a wheelchair or puts a thing within reach of someone sitting in one",
+"d465 (context): 'personas con discapacidad física y orgánica' -- The guide is by the confederation of people with physical and organic disabilities; the size makes room for a wheelchair or puts a thing within reach of someone sitting in one",
+"A-REACH (context): 'personas con discapacidad física y orgánica' -- The guide is by the confederation of people with physical and organic disabilities; the size makes room for a wheelchair or puts a thing within reach of someone sitting in one"
+],
+"relations": [],
+"echo_of": "Código Técnico de la Edificación DB-SUA",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01027",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

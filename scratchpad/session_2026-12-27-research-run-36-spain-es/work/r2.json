@@ -1,0 +1,31 @@
+{
+"rows": [
+{
+"id": 11463,
+"ref": "REF-01273",
+"subject": "escape route without barriers",
+"definition": "A way out of a building in danger that disabled people can use without meeting barriers.",
+"claimed_value": "un uso de impacto por las posibles consecuencias que puede acarrear su inaccesibilidad",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "any building or street already built; guide of the Spanish movement of people with intellectual or developmental disabilities (2018); a method, not a rule; a use the guide finds it interesting to think of including in what a team judges, beside coming in, being received and using the toilet",
+"quote": "Evacuación en caso de emergencia. Quizá no se trata de un uso habitual, pero sí de un uso de impacto por las posibles consecuencias que puede acarrear su inaccesibilidad.",
+"where": "Fase 1. Identificación, p. 42",
+"english": "Evacuation in an emergency. It may not be a usual use, but it is one with an impact, because of the possible consequences that its inaccessibility can bring.",
+"groups": [
+"ID (context): 'personas con discapacidad intelectual o del desarrollo' -- The guide is made by the movement of people with intellectual or developmental disabilities, whose teams judge the place",
+"b164 (context): 'personas con discapacidad intelectual o del desarrollo' -- The guide is made by the movement of people with intellectual or developmental disabilities, whose teams judge the place",
+"A-PLAIN (context): 'personas con discapacidad intelectual o del desarrollo' -- The guide is made by the movement of people with intellectual or developmental disabilities, whose teams judge the place"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01273",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

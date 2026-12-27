@@ -1,0 +1,289 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-37-reading/work/q1.json",
+ "rows": [
+  {
+   "id": 11544,
+   "ok": true
+  },
+  {
+   "id": 11551,
+   "ok": true
+  },
+  {
+   "id": 11552,
+   "ok": true
+  },
+  {
+   "id": 11570,
+   "ok": true
+  },
+  {
+   "id": 11578,
+   "ok": true
+  },
+  {
+   "id": 11579,
+   "ok": true
+  },
+  {
+   "id": 11584,
+   "ok": true
+  },
+  {
+   "id": 11618,
+   "ok": true
+  },
+  {
+   "id": 11630,
+   "ok": true
+  },
+  {
+   "id": 11648,
+   "ok": true
+  },
+  {
+   "id": 11668,
+   "ok": true
+  },
+  {
+   "id": 11686,
+   "ok": true
+  },
+  {
+   "id": 11708,
+   "ok": true
+  },
+  {
+   "id": 11839,
+   "ok": true
+  },
+  {
+   "id": 11840,
+   "ok": true
+  },
+  {
+   "id": 11841,
+   "ok": true
+  },
+  {
+   "id": 11842,
+   "ok": true
+  },
+  {
+   "id": 11845,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "'en general' goes with 'mobiliario' (furniture in general) and 'muy brillantes' with all four nouns; the English says 'that are in general very shiny'.",
+     "correct": "Very shiny ceilings, floors, walls and furniture in general cause reflections and produce glare. Matt surfaces are preferable to highly polished ones."
+    }
+   ]
+  },
+  {
+   "id": 11846,
+   "ok": true
+  },
+  {
+   "id": 11847,
+   "ok": true
+  },
+  {
+   "id": 11848,
+   "ok": true
+  },
+  {
+   "id": 11849,
+   "ok": true
+  },
+  {
+   "id": 11850,
+   "ok": true
+  },
+  {
+   "id": 11851,
+   "ok": true
+  },
+  {
+   "id": 11852,
+   "ok": true
+  },
+  {
+   "id": 11853,
+   "ok": true
+  },
+  {
+   "id": 11854,
+   "ok": true
+  },
+  {
+   "id": 11855,
+   "ok": true
+  },
+  {
+   "id": 11856,
+   "ok": true
+  },
+  {
+   "id": 11857,
+   "ok": true
+  },
+  {
+   "id": 11858,
+   "ok": true
+  },
+  {
+   "id": 11859,
+   "ok": true
+  },
+  {
+   "id": 11860,
+   "ok": true
+  },
+  {
+   "id": 11861,
+   "ok": true
+  },
+  {
+   "id": 11862,
+   "ok": true
+  },
+  {
+   "id": 11863,
+   "ok": true
+  },
+  {
+   "id": 11743,
+   "ok": true
+  },
+  {
+   "id": 11757,
+   "ok": true
+  },
+  {
+   "id": 11765,
+   "ok": true
+  },
+  {
+   "id": 11766,
+   "ok": true
+  },
+  {
+   "id": 11774,
+   "ok": true
+  },
+  {
+   "id": 11843,
+   "ok": true
+  },
+  {
+   "id": 11864,
+   "ok": true
+  },
+  {
+   "id": 11865,
+   "ok": true
+  },
+  {
+   "id": 11866,
+   "ok": true
+  },
+  {
+   "id": 11867,
+   "ok": true
+  },
+  {
+   "id": 11868,
+   "ok": true
+  },
+  {
+   "id": 11869,
+   "ok": true
+  },
+  {
+   "id": 11780,
+   "ok": true
+  },
+  {
+   "id": 11781,
+   "ok": true
+  },
+  {
+   "id": 11789,
+   "ok": true
+  },
+  {
+   "id": 11792,
+   "ok": true
+  },
+  {
+   "id": 11793,
+   "ok": true
+  },
+  {
+   "id": 11806,
+   "ok": true
+  },
+  {
+   "id": 11813,
+   "ok": true
+  },
+  {
+   "id": 11814,
+   "ok": true
+  },
+  {
+   "id": 11823,
+   "ok": true
+  },
+  {
+   "id": 11824,
+   "ok": true
+  },
+  {
+   "id": 11825,
+   "ok": true
+  },
+  {
+   "id": 11844,
+   "ok": true
+  },
+  {
+   "id": 11870,
+   "ok": true
+  },
+  {
+   "id": 11871,
+   "ok": true
+  },
+  {
+   "id": 11872,
+   "ok": true
+  },
+  {
+   "id": 11873,
+   "ok": true
+  },
+  {
+   "id": 11874,
+   "ok": true
+  },
+  {
+   "id": 11875,
+   "ok": true
+  },
+  {
+   "id": 11876,
+   "ok": true
+  },
+  {
+   "id": 11877,
+   "ok": true
+  },
+  {
+   "id": 11878,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

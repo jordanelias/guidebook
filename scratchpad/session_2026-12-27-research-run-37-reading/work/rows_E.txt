@@ -1,0 +1,389 @@
+@e1 6 Para_la_movilidad_horizontal
+Q Itinerario accesible ≥ 120 cm.
+C accessible route{SC}
+R {db}
+S P4 n § 120 § cm § >=
+{W}
+E Accessible route ≥ 120 cm.
+
+@e2 6 Para_la_movilidad_horizontal
+Q Espacios para el giro, vestíbulos Ø ≥ 150 cm no barrido por puertas.
+C turning space in halls, clear of the swing of doors{SC}
+R {db}
+S P5 n § 150 § cm § >=
+{W}
+E Spaces for turning, halls Ø ≥ 150 cm not swept by doors.
+
+@e3 6 Para_la_movilidad_horizontal
+Q Huecos de paso: ≥ 80 cm.
+C doorways and other openings; for the toilet the guide gives 90 cm{SC}
+R {db}
+S P9 n § 80 § cm § >=
+{W}
+E Openings to pass through: ≥ 80 cm.
+
+@e4 6 Para_la_movilidad_horizontal
+Q Cada 10 m de pasillos y al fondo, una zona libre de obstáculos de Ø ≥ 150 cm.
+C corridors: a space for turning, 150 cm across, after each such length and at the end; the building code held asks for one only at the end of corridors longer than 10 m{SC}
+R {no}
+S P153 n § 10 § m § =
+{W}
+E Every 10 m of corridors and at the end, an area free of obstacles of Ø ≥ 150 cm.
+
+@e5 6 Para_la_movilidad_horizontal
+Q Libre de paso ≥ 220 cm.
+C free height above ways{SC}
+R {db}
+S P11 n § 220 § cm § >=
+E Free for passage ≥ 220 cm.
+
+@e6 6 Para_la_movilidad_horizontal
+Q Mesas de juego ≤ 85 cm.
+C play tables, height of the top{SC}
+R {no}
+S P29 n § 85 § cm § <=
+{W}
+E Play tables ≤ 85 cm.
+
+@e7 6 Para_la_movilidad_horizontal
+Q Manivela de puertas de 80 cm a 120 cm. o Mecanismos de mando y control de 80 cm a 120 cm. o Mecanismos de corriente y señal de 40 cm a 120 cm.
+C height above the floor{SC}
+R {db}
+S P25 r § 80 to 120 § cm § between § § door handles, and switches and other controls
+S P25 r § 40 to 120 § cm § between § § electrical and signal sockets
+{W}
+E Door handles from 80 cm to 120 cm. o Command and control devices from 80 cm to 120 cm. o Power and signal devices from 40 cm to 120 cm.
+
+@e8 6 Para_la_movilidad_horizontal
+Q Mostradores ≤ 85 cm. (altura bajo el mostrador ≥ 70 cm fondo ≥ 50 cm).
+C counter at which people are served{SC}
+R {db}
+S P29 n § 85 § cm § <=
+S P28 n § 70 § cm § >= § § under the counter
+S P47 n § 50 § cm § >= § § under the counter
+{W}
+E Counters ≤ 85 cm. (height under the counter ≥ 70 cm depth ≥ 50 cm).
+
+@e9 6 Para_la_movilidad_horizontal
+Q Dispositivos manipulables (boca de contenedores, papeleras, buzones) de 70 cm a 90 cm. o Fuentes de 80 cm a 90 cm.
+C height above the floor{SC}
+R {no}
+S P25 r § 70 to 90 § cm § between § § slots of containers, litter bins and letter boxes
+S P25 r § 80 to 90 § cm § between § § drinking fountains
+{W}
+E Devices to be handled (openings of containers, litter bins, letter boxes) from 70 cm to 90 cm. o Fountains from 80 cm to 90 cm.
+
+@e10 6 Para_la_movilidad_horizontal
+Q Anchura ≥ 120 cm. o Sin descansillo, longitud máxima de 9 m.
+C ramp{SC}
+R {db}
+S P4 n § 120 § cm § >= § § width of the ramp
+S P12 n § 9 § m § <= § § without a landing
+{W}
+E Width ≥ 120 cm. o Without a landing, maximum length of 9 m.
+
+@e11 6 Para_la_movilidad_horizontal
+Q Pendiente ≤ 10% con longitud ≤ 3,00 m. o Pendiente ≤ 8% con longitud >3,00 m y < 6,00 m. o Pendiente ≤ 6% con longitud ≥ 6,00 m.
+C ramp{SC}
+R {db}
+S P3 n § 10 § % § <= § § up to 3 m long
+S P3 n § 8 § % § <= § § from 3 to 6 m long
+S P3 n § 6 § % § <= § § 6 m long or more
+{W}
+E Slope ≤ 10% with a length ≤ 3.00 m. o Slope ≤ 8% with a length >3.00 m and < 6.00 m. o Slope ≤ 6% with a length ≥ 6.00 m.
+
+@e12 6 Para_la_movilidad_horizontal
+Q Pasamanos a ambos lados y doble: entre 65 cm y 75 cm, y entre 90 cm y 110 cm de altura
+C ramps and stairs, rails on both sides{SC}
+R {db}
+S P32 r § 65 to 75 § cm § between § § the lower rail
+S P32 r § 90 to 110 § cm § between § § the upper rail
+{A}
+E Handrails on both sides and double: between 65 cm and 75 cm, and between 90 cm and 110 cm high
+
+@e13 6 Para_la_movilidad_horizontal
+Q ≤ 2 %
+C slope across the way; the row is headed "Pendiente transversal"{SC}
+R {db}
+S P34 n § 2 § % § <=
+{W}
+E ≤ 2 %
+
+@e14 6 Para_la_movilidad_vertical
+Q Ancho libre, mesetas, intermedias, embarque y desembarque ≥ 100 cm (según usos).
+C stairs, their landings included; other widths by the use of the building{SC}
+R {db}
+S P72 n § 100 § cm § >=
+{A}
+E Clear width, landings, intermediate ones, arrival and departure ≥ 100 cm (depending on use).
+
+@e15 6 Para_la_movilidad_vertical
+Q Número mínimo de peldaños: 3.
+C stairs; steps in a flight{SC}
+R {db}
+S T198 q § Número mínimo de peldaños: 3
+{A}
+E Minimum number of steps: 3.
+
+@e16 6 Para_la_movilidad_vertical
+Q Espacio colindante libre de obstáculos Ø ≥ 150 cm.
+C before a lift{SC}
+R {db}
+S P5 n § 150 § cm § >=
+{W}
+E Adjoining space free of obstacles Ø ≥ 150 cm.
+
+@e17 6 Para_la_movilidad_vertical
+Q Una puerta o dos puertas enfrentadas: 110 cm x 140 cm. o Dos puertas en ángulo: 140 cm x 140 cm.
+C lift car{SC}
+R {db}
+S P94 n § 110 § cm § = § § width; one door or two facing each other
+S P94 n § 140 § cm § = § § depth; one door or two facing each other
+S P94 n § 140 § cm § = § § width and depth; two doors at an angle
+{W}
+E One door or two doors facing each other: 110 cm x 140 cm. o Two doors at an angle: 140 cm x 140 cm.
+
+@e18 6 Aseos
+Q Anchura libre de paso de puerta: 90 cm.
+C door of the toilet room{SC}
+R {no}
+S P9 n § 90 § cm § =
+{W}
+E Clear passage width of door: 90 cm.
+
+@e19 6 Aseos
+Q Picaporte de puerta de presión o palanca a altura entre 85 cm y 120 cm.
+C latch, bolt and horizontal bar on the door of the toilet room{SC}
+R {no}
+S P25 r § 85 to 120 § cm § between
+{W}
+E Door handle worked by pressure or lever at a height between 85 cm and 120 cm.
+
+@e20 6 Aseos
+Q Ancho de paso entre aparatos sanitarios: 80 cm.
+C toilet room, way between one fixture and another{SC}
+R {no}
+S P48 n § 80 § cm § =
+{W}
+E Width of passage between sanitary fixtures: 80 cm.
+
+@e21 6 Aseos
+Q Espacio de giro de 360º sin obstáculos (sin contar el área de barrido de la puerta): Ø 150 cm de diámetro.
+C toilet room, clear of the swing of the door; free up to 70 cm above the floor{SC}
+R {db}
+S P5 n § 150 § cm § =
+{W}
+E Turning space of 360º without obstacles (not counting the area swept by the door): Ø 150 cm in diameter.
+
+@e22 6 Aseos
+Q Espacio lateral y/o frontal libre del inodoro, bañera, ducha y bidé para realizar la transferencia desde la silla de ruedas: 80 cm x 120 cm.
+C free floor beside or before toilet, bath, shower and bidet; also beside a fold-down shower seat{SC}
+R {no}
+S P48 n § 80 § cm § = § § width
+S P48 n § 120 § cm § = § § depth
+L MOB d420 A-SELFCARE § n § la transferencia desde la silla de ruedas
+E Free space at the side and/or front of the toilet, bath, shower and bidet for making the transfer from the wheelchair: 80 cm x 120 cm.
+
+@e23 7 Aseos
+Q Altura superior: 85 cm. o Altura libre inferior: 70 cm. o Profundidad libre inferior: 50 cm.
+C washbasin{SC}
+R {db}
+S P98 n § 85 § cm § =
+S P28 n § 70 § cm § = § § under the basin
+S P47 n § 50 § cm § = § § under the basin
+{W}
+E Upper height: 85 cm. o Free height below: 70 cm. o Free depth below: 50 cm.
+
+@e24 7 Aseos
+Q Distancia grifería a borde del lavabo: 46 cm.
+C washbasin, from its edge to the tap{SC}
+R {no}
+S P26 n § 46 § cm § =
+{W}
+E Distance of the tap from the edge of the washbasin: 46 cm.
+
+@e25 7 Aseos
+Q Altura borde inferior de espejo: 90 cm.
+C mirror at the washbasin{SC}
+R {db}
+S P102 n § 90 § cm § =
+{W}
+E Height of the lower edge of the mirror: 90 cm.
+
+@e26 7 Aseos
+Q Altura de mecanismos eléctricos y accesorios que den servicio al lavabo: 85 cm a 120 cm. o Distancia de los mecanismos y accesorios que den servicio al lavabo con respecto a su eje: 100 cm.
+C switches and accessories at the washbasin; and not more than 100 cm from its middle line, which the guide's general list calls the greatest reach{SC}
+R {no}
+S P25 r § 85 to 120 § cm § between
+{W}
+E Height of electrical devices and accessories that serve the washbasin: 85 cm to 120 cm. o Distance of the devices and accessories that serve the washbasin from its axis: 100 cm.
+
+@e27 7 Aseos
+Q Altura de asiento: entre 45 cm y 50 cm.
+C toilet{SC}
+R {db}
+S P54 r § 45 to 50 § cm § between
+{B}
+E Height of seat: between 45 cm and 50 cm.
+
+@e28 7 Aseos
+Q Altura barras auxiliares respecto al suelo: entre 70 cm y 75 cm.
+C grab bars beside the toilet{SC}
+R {db}
+S P87 r § 70 to 75 § cm § between
+{B}
+E Height of support bars from the floor: between 70 cm and 75 cm.
+
+@e29 7 Aseos
+Q Altura de barras auxiliares respecto a asiento de inodoro: entre 20 cm y 25 cm.
+C grab bars beside the toilet{SC}
+R {no}
+S P58 r § 20 to 25 § cm § between
+{B}
+E Height of support bars with respect to the toilet seat: between 20 cm and 25 cm.
+
+@e30 7 Aseos
+Q Distancia entre ejes de barras auxiliares: entre 65 cm y 70 cm.
+C grab bars on both sides of the toilet, from centre to centre; 32.5 to 35 cm from the middle of the toilet{SC}
+R {db}
+S P56 r § 65 to 70 § cm § between
+{B}
+E Distance between axes of support bars: between 65 cm and 70 cm.
+
+@e31 7 Aseos
+Q Longitud de barras auxiliares: entre 80 cm y 90 cm.
+C grab bars beside the toilet; those in the shower have the same length{SC}
+R {no}
+S P127 r § 80 to 90 § cm § between
+{B}
+E Length of support bars: between 80 cm and 90 cm.
+
+@e32 7 Aseos
+Q Distancia entre la barra rígida y paramento vertical: 5 cm.
+C fixed grab bar beside the toilet, 4 to 6 cm thick{SC}
+R {db}
+S P105 n § 5 § cm § =
+{B}
+E Distance between the rigid bar and the vertical wall: 5 cm.
+
+@e33 7 Aseos
+Q Pendiente de planos inclinados de plato de ducha: 2%. o Diámetro de orificios de rejilla para evacuación de aguas: 8 mm.
+C shower floor{SC}
+R {no}
+S P111 n § 2 § % § =
+S P39 n § 8 § mm § = § § holes of the grating
+{W}
+E Slope of the inclined planes of the shower tray: 2%. o Diameter of the holes of the grating for draining water: 8 mm.
+
+@e34 7 Aseos
+Q Ancho de paso hacia la ducha: entre 100 cm y 120 cm (en caso de rotación a 90º para acceder a la ducha).
+C way into a shower, where one has to turn by 90 degrees to get in{SC}
+R {no}
+S P103 r § 100 to 120 § cm § between
+{W}
+E Width of passage towards the shower: between 100 cm and 120 cm (in case of a turn of 90º to enter the shower).
+
+@e35 7 Aseos
+Q Plato de ducha: Anchura: 85 cm. Longitud: 120 cm. o Si el recinto es de uso exclusivo para la ducha será de: 150 cm de anchura x 150 cm de profundidad.
+C shower{SC}
+R {no}
+S P103 n § 85 § cm § = § § shower tray, width
+S P103 n § 120 § cm § = § § shower tray, length
+S P103 n § 150 § cm § = § § room used for the shower alone, width and depth
+{W}
+E Shower tray: Width: 85 cm. Length: 120 cm. o If the enclosure is used exclusively for the shower it shall be: 150 cm wide x 150 cm deep.
+
+@e36 7 Aseos
+Q Asiento de ducha abatible: Dimensiones: 50 cm x 50 cm. Altura: entre: 43 cm y 47 cm.
+C fold-down shower seat{SC}
+R {no}
+S P115 n § 50 § cm § = § § depth and width
+S P88 r § 43 to 47 § cm § between
+{B}
+E Fold-down shower seat: Dimensions: 50 cm x 50 cm. Height: between: 43 cm and 47 cm.
+
+@e37 7 Aseos
+Q Altura de barra auxiliar horizontal: 75 cm. Altura borde inferior de barra vertical: entre 70 cm y 80 cm. Altura borde superior de barra vertical: entre 190 cm y 200 cm.
+C grab bars in the shower{SC}
+R {no}
+S P87 n § 75 § cm § = § § the horizontal bar
+S P87 r § 70 to 80 § cm § between § § lower end of the upright bar, whose upper end is at 190 to 200 cm
+{B}
+E Height of the horizontal support bar: 75 cm. Height of the lower edge of the vertical bar: between 70 cm and 80 cm. Height of the upper edge of the vertical bar: between 190 cm and 200 cm.
+
+@e38 7 Aseos
+Q Altura de grifería tipo monomando: entre 70 cm y 120 cm. o Distancia horizontal desde el asiento a la grifería: 60 cm.
+C single-lever tap in the shower{SC}
+R {no}
+S P25 r § 70 to 120 § cm § between
+S P26 n § 60 § cm § = § § from the seat to the tap
+{W}
+E Height of the single-lever tap: between 70 cm and 120 cm. o Horizontal distance from the seat to the tap: 60 cm.
+
+@e39 7 Aseos
+Q Distancia de los mecanismos de accionamiento a las esquinas: 60 cm.
+C controls in the toilet and shower room; the building code held asks for 35 cm{SC}
+R {no}
+S P89 n § 60 § cm § =
+{W}
+E Distance of operating devices from the corners: 60 cm.
+
+@e40 7 Aseos
+Q Altura del sistema de solicitud de ayuda: 40 cm.
+C call for help in the toilet and shower room{SC}
+R {no}
+S P25 n § 40 § cm § =
+{B}
+E Height of the system for asking for help: 40 cm.
+
+@e41 8 Mobiliario
+Q Altura de mostrador a dos alturas: 72 cm y 85 cm.
+C counter at two heights{SC}
+R {no}
+S P29 n § 72 § cm § = § § the lower part
+S P29 n § 85 § cm § = § § the higher part
+{W}
+E Height of counter at two heights: 72 cm and 85 cm.
+
+@e42 8 Mobiliario
+Q Altura libre de aproximación al mostrador: 70 cm. o Anchura libre de aproximación al mostrador: 80 cm.
+C room under a counter to come close{SC}
+R {db}
+S P28 n § 70 § cm § =
+S P60 n § 80 § cm § =
+{W}
+E Free height for approaching the counter: 70 cm. o Free width for approaching the counter: 80 cm.
+
+@e43 8 Mobiliario
+Q Altura inferior de mesas sin elementos transversales en su interior: 70 cm. o Altura de asiento en sillas: entre 40 cm y 55 cm.
+C furniture of classrooms and common rooms{SC}
+R {no}
+S P28 n § 70 § cm § = § § under a table without crossbars
+S P115 r § 40 to 55 § cm § between § § seat of a chair, height
+{W}
+E Lower height of tables without crossing elements inside: 70 cm. o Height of the seat of chairs: between 40 cm and 55 cm.
+
+@e44 8 Mobiliario
+Q Altura de barra de auto-servicio: 80 cm- 85 cm. o Altura repisa inferior en barra: 45 cm.
+C self-service counter of a dining room; the shelf below at 45 cm{SC}
+R {no}
+S P29 r § 80 to 85 § cm § between
+{W}
+E Height of the self-service counter: 80 cm- 85 cm. o Height of the lower shelf at the counter: 45 cm.
+
+@e45 4 Accesibilidad._Conceptos_Básicos
+Q Que estos sean llanos o con pendiente suave. Ni los escalones ni las rampas pronunciadas son aptas para toda la población.
+C accessible routes{SC}
+R {fi}
+S T140 q § Ni los escalones ni las rampas pronunciadas son aptas para toda la población
+{W}
+H los escalones ni las rampas pronunciadas § Ni los escalones ni las rampas pronunciadas son aptas para toda la población § own_sample § named
+E That these be flat or with a gentle slope. Neither steps nor steep ramps are suitable for the whole population.
+
+@e46 8 Mobiliario
+Q El abordaje de actuaciones puntuales en un centro educativo es insuficiente, debiendo existir una estrategia global de accesibilidad
+C {sc}; accessibility as a chain: routes, transport, building, information
+R {own}
+S T626 q § debiendo existir una estrategia global de accesibilidad
+{W}
+E Tackling isolated measures in an educational centre is insufficient; there must be an overall accessibility strategy

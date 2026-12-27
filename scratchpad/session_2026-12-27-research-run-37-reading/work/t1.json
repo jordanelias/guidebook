@@ -1,0 +1,38 @@
+{
+"rows": [
+{
+"id": 11845,
+"ref": "REF-01274",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"claimed_value": "causan reflejos y producen deslumbramiento",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "light and contrast, indoors and outdoors; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody",
+"quote": "Los techos, suelos, paredes y mobiliario en general muy brillantes causan reflejos y producen deslumbramiento. Son preferibles las superficies mates a las muy pulimentadas.",
+"where": "3.1.3 Evitación de reflejos, p. 22",
+"english": "Very shiny ceilings, floors, walls and furniture in general cause reflections and produce glare. Matt surfaces are preferable to highly polished ones.",
+"groups": [
+"BLIND (context): 'personas con deficiencia visual' -- The passage is about light, colour or contrast, by which people with low vision find things",
+"b210 (context): 'personas con deficiencia visual' -- The passage is about light, colour or contrast, by which people with low vision find things"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Los techos, suelos, paredes y mobiliario en general muy brillantes",
+"stated": "named",
+"quote": "Los techos, suelos, paredes y mobiliario en general muy brillantes causan reflejos y producen deslumbramiento"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": "REF-01274",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

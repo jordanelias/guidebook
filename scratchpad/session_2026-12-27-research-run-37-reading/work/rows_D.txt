@@ -1,0 +1,365 @@
+@d1 4 3_Tabla_2,_SUA_1-2
+Q En accesos se admiten desniveles de hasta 5 cm salvados con una pendiente no mayor que 25%.
+C small step at an entrance{EX}
+R {own}
+S P112 n § 5 § cm § <= § § bridged by a slope of at most 25 percent
+S P3 n § 25 § % § <= § § slope that bridges a step of at most 5 cm
+{U}
+E At entrances, differences in level of up to 5 cm are allowed, overcome with a slope not greater than 25%.
+
+@d2 4 3_Tabla_2,_SUA_1-4.2.2
+Q En uso público se admiten las variaciones existentes entre contrahuellas de un mismo tramo|medidas compensatorias que reduzcan el riesgo.
+C stairs open to the public, difference in height between the risers of one flight; elsewhere any difference that exists is accepted{EX}
+R {own}
+S T198 q § no sean superiores a ± 1 cm
+E In public use, the existing variations between risers of the same flight are allowed provided that these are not greater than ± 1 cm, or compensatory measures that reduce the risk are provided.
+
+@d3 4 3_Tabla_2,_SUA_1-4.2.4
+Q En el caso de que la prolongación del pasamanos interfiera con la circulación, se admite que éste arranque con el peldaño.
+C stairs open to the public; the building code asks for the handrail to run on beyond the ends; the same is accepted of ramps{EX}
+R {own}
+S P50 q § se admite que éste arranque con el peldaño
+E Where the extension of the handrail interferes with circulation, it is allowed for it to start with the step.
+
+@d4 4 3_Tabla_2,_SUA_1-4.3.1
+Q Se admiten rampas de hasta 3 m con pendiente del 12% como máximo, de hasta 10 m con pendiente del10% como máximo, de hasta 15 m con pendiente del 8% como máximo, o con pendiente del 6% como máximo sin límite de longitud
+C ramp on an accessible route{EX}
+R {own}
+S P3 n § 12 § % § <= § § up to 3 m long
+S P3 n § 10 § % § <= § § up to 10 m long
+S P3 n § 8 § % § <= § § up to 15 m long
+S P3 n § 6 § % § <= § § of any length
+{U}
+E Ramps of up to 3 m with a maximum slope of 12%, of up to 10 m with a maximum slope of10%, of up to 15 m with a maximum slope of 8%, or with a maximum slope of 6% without limit of length are allowed
+
+@d5 4 3_Tabla_2,_SUA_1-4.3.2
+Q Se admite una anchura libre de paso de 0,90 m como mínimo en tramos rectos y entre pasamanos.
+C straight ramp on an accessible route, between its handrails{EX}
+R {own}
+S P4 n § 0.90 § m § >=
+{U}
+E A clear passage width of 0.90 m as a minimum is allowed on straight runs and between handrails.
+
+@d6 4 3_Tabla_2,_SUA_1-4.3.2
+Q Excepcionalmente, cuando no sea posible ninguna de estas soluciones, también pueden admitirse puertas manuales|en el punto de arranque de dicha rampa.
+C ramp on an accessible route with a door at its foot, on it or at its head and no level space before it; only where the other ways of the code's commentary cannot be had{EX}
+R {own}
+S T441 q § debidamente señalizado y accesible desde una silla de ruedas
+L MOB d465 A-REACH § n § desde una silla de ruedas
+E Exceptionally, where none of these solutions is possible, manual doors without a horizontal space placed at the beginning, in the middle of a run or at the end of the ramp can also be allowed if a call bell is provided, duly signposted and accessible from a wheelchair, at the point where the ramp begins.
+
+@d7 4 3_Tabla_2,_SUA_1-4.3.3
+Q Se admiten mesetas intermedias de, al menos, 1,20 m. (punto 2) - Se admiten mesetas de cambio de dirección de, al menos, 1,20 m de profundidad.
+C landing between two runs of a ramp on an accessible route, also where the ramp changes direction{EX}
+R {own}
+S P35 n § 1.20 § m § >=
+{U}
+E Intermediate landings of at least 1.20 m are allowed. (point 2) - Landings at a change of direction of at least 1.20 m in depth are allowed.
+
+@d8 5 3_Tabla_2,_SUA_9-1.1.1
+Q Se admite que el Itinerario accesible comunique con una entrada que no sea principal
+C entrance; one much like the main one, in regular use and not locked, and signed at the main entrance with the distance to it{EX}
+R {own}
+S T462 q § una entrada que no sea principal
+{U}
+E It is allowed for the accessible route to connect with an entrance that is not the main one
+
+@d9 5 3_Tabla_2,_SUA_9-1.2.2
+Q Se admite que no dispongan de alojamientos accesibles para usuarios de silla de ruedas|que tengan menos de 10 alojamientos.
+C hotels and the like with fewer than ten rooms{EX}
+R {own}
+S T455 q § Se admite que no dispongan de alojamientos accesibles para usuarios de silla de ruedas
+L MOB d465 A-REACH § n § usuarios de silla de ruedas
+E It is allowed for existing establishments of public residential use that have fewer than 10 units not to have accommodation accessible to wheelchair users.
+
+@d10 5 3_Tabla_2,_SUA_9-1.2.6
+Q En uso privado, se admite que no haya aseo accesible|uso exclusivo por los trabajadores.
+C workplaces of at most 100 m2 and ten workers, toilet used by the workers alone{EX}
+R {own}
+S T072 q § se admite que no haya aseo accesible
+{U}
+E In private use, it is allowed for there to be no accessible toilet provided that the useful area of the private-use zone does not exceed 100 m2, that the number of workers does not exceed 10 (to calculate the number of workers, the calculation of the occupancy of the private-use zones used exclusively by the workers according to table 2.1 of DB SI3 can be used) and that the toilet is for the exclusive use of the workers.
+
+@d11 5 3_Tabla_2,_SUA_9-1.2.7
+Q Se exime de disponer un punto de atención accesible en las barras de bares y cafeterías de longitud inferior a 3 m siempre que existan mesas en zonas accesibles.
+C bars and cafés{EX}
+R {own}
+S T226 q § Se exime de disponer un punto de atención accesible en las barras de bares y cafeterías
+{U}
+E Bars of pubs and cafés less than 3 m long are exempt from having an accessible service point provided that there are tables in accessible areas.
+
+@d12 5 3_Tabla_2,_Anejo_A,_alojamiento_accesible
+Q que sus espacios de giro sean de al menos 1,20 m, excepto en cocinas, en donde deberán ser de 1,50 m de diámetro
+C rooms and flats for guests in wheelchairs, in hotels and the like{EX}
+R {own}
+S P5 n § 1.20 § m § >= § § other than in kitchens
+S P5 n § 1.50 § m § >= § § in kitchens
+{U}
+E that their turning spaces be of at least 1.20 m, except in kitchens, where they must be 1.50 m in diameter
+
+@d13 5 3_Tabla_2,_Anejo_A,_itinerario_accesible
+Q allí donde se exigen espacios para giro se admite que estos tengan al menos 1,20 m de diámetro, libre de obstáculos
+C accessible route, wherever the building code asks for a turning space, toilets included{EX}
+R {own}
+S P5 n § 1.20 § m § >=
+{U}
+E where turning spaces are required, it is allowed for these to be at least 1.20 m in diameter, free of obstacles
+
+@d14 5 3_Tabla_2,_Anejo_A,_itinerario_accesible
+Q como criterio general se considera suficiente para circular en línea recta y hacer giros de hasta 90º|y de 1,10 m en el resto de zonas de uso público
+C accessible route, going straight on and turning by up to 90 degrees{EX}
+R {own}
+S P4 n § 90 § cm § = § § private use, and places open to the public of less than 100 m2 in all
+S P4 n § 1.10 § m § = § § other places open to the public
+{U}
+E as a general criterion, to move in a straight line and make turns of up to 90º, a width of 90 cm is considered sufficient in private use and in establishments whose total useful area is less than 100 m 2 , and of 1.10 m in the other zones of public use
+
+@d15 5 3_Tabla_2,_Anejo_A,_itinerario_accesible
+Q pero dichas anchuras son insuficientes allí donde la limitación del espacio|tales como la apertura de una puerta.
+C passages 90 cm wide, or 110 cm where the public goes: where one has to turn by more than 90 degrees or open a door; there a circle of 1.20 m is needed{EX}
+R f § ca § self § - § su § nd
+S P4 q § dichas anchuras son insuficientes allí donde la limitación del espacio y la configuración de los elementos obligue a giros mayores
+{U}
+H dichas anchuras § dichas anchuras son insuficientes allí donde la limitación del espacio y la configuración de los elementos obligue a giros mayores § own_sample § named
+E but these widths are insufficient where the limits of the space and the arrangement of the elements force larger turns and manoeuvres more complex than a simple turn, such as opening a door.
+
+@d16 5 3_Tabla_2,_Anejo_A,_itinerario_accesible
+Q se admite que los estrechamientos puntuales tengan una anchura menor de 1 m pero no inferior a 0,80 m
+C narrow point in an accessible route{EX}
+R {own}
+S P4 n § 0.80 § m § >=
+{U}
+E it is allowed for narrowings at single points to have a width of less than 1 m but not less than 0.80 m
+
+@d17 5 3_Tabla_2,_Anejo_A,_itinerario_accesible
+Q Se admite que la distancia exigida desde el mecanismo de apertura hasta el rincón exista únicamente en el lado hacia el que abre la puerta.
+C room beside a door between its handle and the corner; the building code asks for 30 cm on both sides{EX}
+R {own}
+S P30 q § únicamente en el lado hacia el que abre la puerta
+{U}
+E It is allowed for the distance required from the opening device to the corner to exist only on the side towards which the door opens.
+
+@d18 5 3_Tabla_2,_SI_3-9
+Q En uso Residencial Vivienda se admite no habilitar sector alternativo o zonas de refugio.
+C blocks of flats, leaving in case of fire{EX}
+R {own}
+S T554 q § se admite no habilitar sector alternativo o zonas de refugio
+{U}
+E In residential dwelling use, it is allowed not to provide an alternative fire compartment or refuge areas.
+
+@d19 6 A.1_Criterios_generales
+Q La solución preferente para adecuar el acceso es trasladarlo donde el desnivel con la vía publica sea menor.
+C entrance above or below the street; next in order come a ramp, then a platform that goes straight up, last a platform along the stair{EX}
+R {own}
+S T140 q § trasladarlo donde el desnivel con la vía publica sea menor
+{U}
+E The preferred solution for adapting the entrance is to move it to where the difference in level with the public road is smaller.
+
+@d20 6 A.1_Criterios_generales
+Q se puede considerar como segunda opción alternativa la instalación de una plataforma elevadora inclinada (salvaescaleras), siempre que no entre en conflicto con las condiciones exigibles de evacuación y uso de la escalera
+C platform along a stair, only where a ramp and a platform that goes straight up are both shown to be impossible; for people trained to use it or with help at hand; never for leaving the building in a fire{EX}
+R {own}
+S T481 q § siempre que no entre en conflicto con las condiciones exigibles de evacuación y uso de la escalera
+{U}
+E the installation of an inclined lifting platform (stairlift) can be considered as a second alternative option, provided that it does not conflict with the conditions required for evacuation and use of the stair
+
+@d21 6 A.1_Criterios_generales
+Q debido a las menores prestaciones de estos dispositivos|velocidad, fiabilidad, riesgo y dificultad de uso
+C lifting platforms of both kinds, set beside lifts; they suit differences of at most one floor where few people pass{EX}
+R f § ca § self § - § su § nd
+S T481 q § las menores prestaciones de estos dispositivos
+{U}
+H lifting platforms § las menores prestaciones de estos dispositivos § unnamed § unnamed
+E because of the lower performance of these devices as regards personal autonomy, speed, reliability, risk and difficulty of use
+
+@d22 7 A.1_Criterios_generales
+Q Las orugas motorizadas y las sillas salvaescaleras(4) no permiten al usuario de silla de ruedas su uso autónomo por lo que no se consideran una adecuación efectiva de las condiciones de accesibilidad.
+C stair climbers and stairlifts with a chair; accepted in very particular cases, if the user agrees, trained people work them and nothing else can be done{EX}
+R f § ca § self § - § su § nd
+S T140 q § no permiten al usuario de silla de ruedas su uso autónomo
+L MOB d465 A-REACH § n § usuario de silla de ruedas
+H Las orugas motorizadas y las sillas salvaescaleras § Las orugas motorizadas y las sillas salvaescaleras(4) no permiten al usuario de silla de ruedas su uso autónomo § own_sample § named
+E Motorised stair climbers and stairlift chairs(4) do not allow the wheelchair user to use them independently, so they are not considered an effective adaptation of the accessibility conditions.
+
+@d23 7 A.1_Criterios_generales
+Q Las sillas de evacuación manuales únicamente son adecuadas para evacuación de emergencia cuando el protocolo de emergencia prevea su utilización por personal instruido en su manejo.
+C leaving a building in an emergency{EX}
+R {own}
+S T591 q § cuando el protocolo de emergencia prevea su utilización por personal instruido en su manejo
+{P}
+E Manual evacuation chairs are only suitable for emergency evacuation when the emergency protocol provides for their use by staff trained in handling them.
+
+@d24 7 A.1_Criterios_generales
+Q Las rampas móviles y los tapices móviles, si bien son facilitadores de la movilidad, no son soluciones de accesibilidad, razón por la que no forman parte de los itinerarios accesibles.
+C moving ramps and moving walkways{EX}
+R {own}
+S T418 q § no forman parte de los itinerarios accesibles
+{U}
+E Moving ramps and moving walkways, although they make mobility easier, are not accessibility solutions, which is why they do not form part of accessible routes.
+
+@d25 7 A.2_Plataformas_elevadoras_verticales,_nota_5
+Q Un espacio de giro de diámetro 1,50 m libre de obstáculos y del barrido de la puerta es lo deseable para el acceso y uso delan- te de estos mecanismos.
+C before a lift or a lifting platform of either kind; what is to be wished for{EX}
+R {own}
+S P5 n § 1.50 § m § =
+{U}
+E A turning space 1.50 m in diameter free of obstacles and of the swing of the door is what is desirable for access to and use in front of these devices.
+
+@d26 7 A.2_Plataformas_elevadoras_verticales,_nota_5
+Q Un diámetro menor de 1,20 m no garantiza el uso de forma autónoma por usuarios de silla de ruedas.
+C before a lift or a lifting platform of either kind{EX}
+R f § ca § self § - § su § nd
+S P5 q § no garantiza el uso de forma autónoma por usuarios de silla de ruedas
+L MOB d465 A-REACH § n § usuarios de silla de ruedas
+H Un diámetro menor de 1,20 m § Un diámetro menor de 1,20 m no garantiza el uso de forma autónoma por usuarios de silla de ruedas § own_sample § named
+E A diameter of less than 1.20 m does not guarantee independent use by wheelchair users.
+
+@d27 8 Tabla_A.1
+Q 125 x 125 cm o bien 110 x 140 cm (an- chura x profundidad)
+C platform that goes straight up, doors on two adjoining sides; with a helper; clear of the swing of the doors{EX}
+R c § ca § - § UNE-EN 81-41 § su § nd
+S P95 n § 125 § cm § >= § § width and depth alike
+S P95 n § 110 § cm § >= § § or else this width, with a depth of 140 cm
+S P95 n § 140 § cm § >= § § or else this depth, with a width of 110 cm
+{U}
+E 125 x 125 cm or else 110 x 140 cm (width x depth)
+
+@d28 8 Tabla_A.1
+Q 80 x 125 cm(2) (anchura x profundidad)
+C platform that goes straight up, doors on two adjoining sides; wheelchair user without a helper, in a hand-pushed or small powered chair (type A); only in blocks of flats with no flat for wheelchair users and in buildings under 1000 m2{EX}
+R c § ca § - § UNE-EN 81-41 § su § nd
+S P95 n § 80 § cm § >= § § width
+S P95 n § 125 § cm § >= § § depth
+{U}
+E 80 x 125 cm(2) (width x depth)
+
+@d29 8 Tabla_A.1
+Q 90 x 140 cm(3) (anchura x profundidad)
+C platform that goes straight up, one door or two facing each other; wheelchair user in a hand-pushed or powered chair (type A or B), with a helper{EX}
+R c § ca § - § UNE-EN 81-41 § su § nd
+S P95 n § 90 § cm § >= § § width
+S P95 n § 140 § cm § >= § § depth
+{U}
+E 90 x 140 cm(3) (width x depth)
+
+@d30 9 Tabla_A.2
+Q 70 x 90 cm(1) (anchura x profundidad)
+C platform along a stair, for one person in a hand-pushed or small powered chair (type A); only in blocks of flats with no flat for wheelchair users and in buildings under 1000 m2{EX}
+R c § ca § - § UNE EN 81-40 § su § nd
+S P95 n § 70 § cm § >= § § width
+S P95 n § 90 § cm § >= § § depth
+{U}
+E 70 x 90 cm(1) (width x depth)
+
+@d31 9 Tabla_A.2
+Q 75 x 100 cm(2) (anchura x profundidad)
+C platform along a stair, for one person in a hand-pushed or powered chair (type A or B){EX}
+R c § ca § - § UNE EN 81-40 § su § nd
+S P95 n § 75 § cm § >= § § width
+S P95 n § 100 § cm § >= § § depth
+{U}
+E 75 x 100 cm(2) (width x depth)
+
+@d32 9 A.3_Plataformas_elevadoras_inclinadas
+Q se debe dejar un espacio libre de al menos 60 cm cuando ésta se encuentra desplegada
+C stair with a platform along it: free width left for people on foot while the platform is in use; less is accepted in a building of at most eight flats, where another way exists or the flight has at most eight steps{EX}
+R {own}
+S P72 n § 60 § cm § >=
+E a free space of at least 60 cm must be left when it is unfolded
+
+@d33 10 B.2_Incorporación_y_mejora_de_los_ascensores
+Q la tabla B.1 establece las dimensiones mínimas de cabina|insuficientes para sillas motoriza- das.
+C lift cars of 125 by 125, 120 by 140 or 90 by 120 cm{EX}
+R f § ca § self § - § su § nd
+S P94 q § podrían ser insuficientes para sillas motoriza- das
+L MOB d465 A-REACH § n § usuarios de silla de ruedas
+H las dimensiones mínimas de cabina § las dimensiones mínimas de cabina para que el ascensor pueda ser utilizado por usuarios de silla de ruedas, si bien podrían ser insuficientes para sillas motoriza- das § own_sample § named
+E table B.1 lays down the minimum car dimensions for the lift to be usable by wheelchair users, although they could be insufficient for motorised chairs.
+
+@d34 11 Tabla_B.1
+Q 125 x 125 cm o bien 120 x 140 cm (anchura x profundidad)
+C lift car in an existing block of flats, doors on two adjoining sides; may be too small for powered chairs{EX}
+R {own}
+S P94 n § 125 § cm § >= § § width and depth alike
+S P94 n § 120 § cm § >= § § or else this width, with a depth of 140 cm
+S P94 n § 140 § cm § >= § § or else this depth, with a width of 120 cm
+{U}
+E 125 x 125 cm or else 120 x 140 cm (width x depth)
+
+@d35 11 Tabla_B.1
+Q 90 x 120 cm (anchura x profundidad)
+C lift car in an existing block of flats, one door or two facing each other; may be too small for powered chairs{EX}
+R {own}
+S P94 n § 90 § cm § >= § § width
+S P94 n § 120 § cm § >= § § depth
+{U}
+E 90 x 120 cm (width x depth)
+
+@d36 11 B.2_Incorporación_y_mejora_de_los_ascensores
+Q Conforme al apartado 5.2.1 de la norma UNE-EN 81-70:2004 y al apartado 5.2.1 de la norma UNE-EN 81-82:2014 la anchura de paso mínima de una puerta de ascensor es de 80 cm
+C lift door, so that wheelchair users can use it; as the paper reports the two standards; Spain
+R f § ca § - § UNE-EN 81-70:2004 § su § nd
+S P9 n § 80 § cm § >=
+{U}
+E In accordance with section 5.2.1 of standard UNE-EN 81-70:2004 and section 5.2.1 of standard UNE-EN 81-82:2014 the minimum passage width of a lift door is 80 cm
+
+@d37 12 B.4.2_Incidencia_en_las_condiciones_del_DB_SI
+Q En el caso de que se reduzca la anchura de pasillos o de rampas, dicha anchura no será inferior a 0,90 m
+C corridor or ramp narrowed to make room for a lift, if enough width is left to leave the building in a fire{EX}
+R {own}
+S P4 n § 0.90 § m § >=
+{U}
+E Where the width of corridors or ramps is reduced, that width shall not be less than 0.90 m
+
+@d38 12 B.4.2_Incidencia_en_las_condiciones_del_DB_SI
+Q 0,80 m y no menos de P/160 en escaleras previstas para evacuación descendente
+C stair narrowed to make room for a lift; more where many people have to leave by it (P is their number){EX}
+R {own}
+S P72 n § 0.80 § m § >=
+E 0.80 m and not less than P/160 on stairs planned for evacuation downwards
+
+@d39 13 B.4.3_Incidencia_en_las_condiciones_del_DB_SUA
+Q que al menos será de 25 cm
+C stair narrowed to make room for a lift, where it serves at most eight flats and rises at most 14 m{EX}
+R {own}
+S P70 n § 25 § cm § >=
+E which shall be at least 25 cm
+
+@d40 13 B.4.3_Incidencia_en_las_condiciones_del_DB_SUA
+Q Reforzar la iluminación normal, de emergencia o utilizar elementos fotoluminiscentes o peldaños con contraste cromático que identifiquen los límites de los peldaños
+C stair narrowed to make room for a lift; one of the measures that are to make up for it, beside rails on both sides and slip-resistant treads{EX}
+R {own}
+S T381 q § peldaños con contraste cromático que identifiquen los límites de los peldaños
+E Strengthen the normal and emergency lighting or use photoluminescent elements or steps with colour contrast that identify the limits of the steps
+
+@d41 15 C.1_Dotación_de_servicios_higiénicos_accesibles
+Q suficiencia de los aseos accesibles ubicados en las zonas comunes del centro comercial|por ejemplo del orden de 50 m.
+C small shop or café in a shopping centre, at most 100 m2 for the public and 50 people; the same holds of public toilets in the street{EX}
+R {own}
+S T072 q § por ejemplo del orden de 50 m
+{U}
+E sufficiency of the accessible toilets located in the common areas of the shopping centre, provided that the route from the premises considered to them is short, for example of the order of 50 m.
+
+@d42 15 C.2_Criterios_generales_de_proyecto
+Q la disposición de dos aseos accesibles de uso público con espacio de transferencia al inodoro por un solo lado, uno por el lado derecho y otro por el izquierdo, cumple la exigencia
+C two toilet rooms side by side, each with room to move over on one side; a sign at each door says which{EX}
+R {own}
+S T009 q § uno por el lado derecho y otro por el izquierdo
+L MOB d420 A-SELFCARE § c § usuarios de silla de ruedas § The annex on toilets is above all for wheelchair users; the passage is about moving over to the toilet § REF-01276
+E the arrangement of two accessible toilets for public use with transfer space to the toilet on one side only, one on the right side and the other on the left, fulfils the requirement
+
+@d43 15 C.2_Criterios_generales_de_proyecto
+Q se puede disponer un espacio de al menos 1,20 m de diámetro
+C free floor in a toilet room, where 1.50 m cannot be had; of 1.50 m, 20 cm may lie under a washbasin without a pedestal{EX}
+R {own}
+S P5 n § 1.20 § m § >=
+{U}
+E a space at least 1.20 m in diameter can be provided
+
+@d44 16 C.2_Criterios_generales_de_proyecto
+Q al menos se dispondrá una barra vertical de sujeción y apoyo junto al inodoro|para sentarse y levan- tarse.
+C toilet room where no cubicle for wheelchair users can be made{EX}
+R {own}
+S T008 q § una barra vertical de sujeción y apoyo junto al inodoro
+L MOB d410 A-SELFCARE § n § personas con otra discapacidad física o de edad avanzada
+E at least a vertical bar for holding on and support shall be placed beside the toilet, which will make its use easier for people with another physical disability or of advanced age, to sit down and get up.

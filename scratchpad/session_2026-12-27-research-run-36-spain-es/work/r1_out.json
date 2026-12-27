@@ -1,0 +1,117 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-36-spain-es/work/r1.json",
+ "rows": [
+  {
+   "id": 10925,
+   "ok": true
+  },
+  {
+   "id": 10926,
+   "ok": true
+  },
+  {
+   "id": 11013,
+   "ok": true
+  },
+  {
+   "id": 11014,
+   "ok": true
+  },
+  {
+   "id": 11015,
+   "ok": true
+  },
+  {
+   "id": 11016,
+   "ok": true
+  },
+  {
+   "id": 11017,
+   "ok": true
+  },
+  {
+   "id": 11018,
+   "ok": true
+  },
+  {
+   "id": 11019,
+   "ok": true
+  },
+  {
+   "id": 11043,
+   "ok": true
+  },
+  {
+   "id": 11405,
+   "ok": true
+  },
+  {
+   "id": 11406,
+   "ok": true
+  },
+  {
+   "id": 11419,
+   "ok": true
+  },
+  {
+   "id": 11420,
+   "ok": true
+  },
+  {
+   "id": 11421,
+   "ok": true
+  },
+  {
+   "id": 11422,
+   "ok": true
+  },
+  {
+   "id": 11423,
+   "ok": true
+  },
+  {
+   "id": 11424,
+   "ok": true
+  },
+  {
+   "id": 11426,
+   "ok": true
+  },
+  {
+   "id": 11429,
+   "ok": true
+  },
+  {
+   "id": 11430,
+   "ok": true
+  },
+  {
+   "id": 11441,
+   "ok": true
+  },
+  {
+   "id": 11442,
+   "ok": true
+  },
+  {
+   "id": 11454,
+   "ok": true
+  },
+  {
+   "id": 11455,
+   "ok": true
+  },
+  {
+   "id": 11463,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The reason of all three links ends 'the passage is about finding the way'. That is not true: p. 42 speaks of evacuation in an emergency as a use to include, and says nothing of finding the way. So b114 (orientation) has no warrant in the passage.",
+     "correct": "ID, b164 and A-PLAIN (context): 'personas con discapacidad intelectual o del desarrollo' -- The guide is made by the movement of people with intellectual or developmental disabilities, whose teams judge the place; b114 removed"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

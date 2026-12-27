@@ -1,0 +1,185 @@
+{
+"cond": {
+"extraction_id": 11512,
+"ref_id": "REF-01254",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "indien 5% niet kan worden toegepast",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"cond.en": {
+"translation_id": 7012,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"de1": {
+"extraction_id": 11513,
+"ref_id": "REF-01040",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39696,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39697,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39698,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"de1.en": {
+"translation_id": 7013,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"de2": {
+"extraction_id": 11514,
+"ref_id": "REF-01040",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39699,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39700,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39701,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"de2.en": {
+"translation_id": 7014,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"uk1": {
+"extraction_id": 11515,
+"ref_id": "REF-00992",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39702,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39703,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39704,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39705,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 39706,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+},
+{
+"link_id": 39707,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "to place their feet square onto it",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c9170": {
+"relation_id": 1600,
+"from_extraction_id": 9170,
+"relation": "condition_on",
+"dry_run": false
+},
+"c9172": {
+"relation_id": 1601,
+"from_extraction_id": 9172,
+"relation": "condition_on",
+"dry_run": false
+},
+"c9174": {
+"relation_id": 1602,
+"from_extraction_id": 9174,
+"relation": "condition_on",
+"dry_run": false
+}
+}

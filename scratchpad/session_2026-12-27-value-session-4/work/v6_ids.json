@@ -1,0 +1,258 @@
+{
+"d11": {
+"parameter_id": 11,
+"canonical_en": "headroom clearance",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "More free height is safer. The report to the Flemish rule says that the free height matters to tall people, and to people with a visual disability, who must be able to count on enough of it all along their way so that they do not strike their heads",
+"direction_ref_id": "REF-00995",
+"dry_run": false
+},
+"d35": {
+"parameter_id": 35,
+"canonical_en": "landing length",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "A longer landing serves better. The English guidance says that wheelchair users need enough room to stop on a landing and to open and pass a door, without backing into the way of others or rolling back down the slope. One source sets a limit without a figure: criteria from Québec for people with a visual impairment ask that the landing before an outside stair be not excessively deep",
+"direction_ref_id": "REF-00992",
+"dry_run": false
+},
+"d12": {
+"parameter_id": 12,
+"canonical_en": "ramp run length",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "A shorter run between level places is easier. The Irish guidance says that where an individual flight of a ramp is too long, a person using or pushing a wheelchair may not have the strength to travel up it",
+"direction_ref_id": "REF-01018",
+"dry_run": false
+},
+"d71": {
+"parameter_id": 71,
+"canonical_en": "stair riser height",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "A lower step is easier. The Irish guidance says that excessively high risers may strain the knees and hips on the way down and should be avoided",
+"direction_ref_id": "REF-01018",
+"dry_run": false
+},
+"same242": {
+"relation_id": 1604,
+"from_extraction_id": 242,
+"relation": "same_case_as",
+"dry_run": false
+},
+"same11116": {
+"relation_id": 1605,
+"from_extraction_id": 11116,
+"relation": "same_case_as",
+"dry_run": false
+},
+"q11.0": {
+"gate_id": 69,
+"parameter_id": 11,
+"identity_code": "BLIND",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q11.1": {
+"gate_id": 70,
+"parameter_id": 11,
+"identity_code": null,
+"icf_code": "b210",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q11.2": {
+"gate_id": 71,
+"parameter_id": 11,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q11t.0": {
+"gate_id": 72,
+"parameter_id": 11,
+"identity_code": "TALL",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q11t.1": {
+"gate_id": 73,
+"parameter_id": 11,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-SIZE",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q12.0": {
+"gate_id": 74,
+"parameter_id": 12,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-EFFORT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q12w.0": {
+"gate_id": 75,
+"parameter_id": 12,
+"identity_code": null,
+"icf_code": "d450",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q70.0": {
+"gate_id": 76,
+"parameter_id": 70,
+"identity_code": "MOB",
+"icf_code": "d450",
+"needs_code": "A-STABLE",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q70b.0": {
+"gate_id": 77,
+"parameter_id": 70,
+"identity_code": "BLIND",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q70b.1": {
+"gate_id": 78,
+"parameter_id": 70,
+"identity_code": null,
+"icf_code": "b210",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q70b.2": {
+"gate_id": 79,
+"parameter_id": 70,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q35.0": {
+"gate_id": 80,
+"parameter_id": 35,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q71.0": {
+"gate_id": 81,
+"parameter_id": 71,
+"identity_code": "MOB",
+"icf_code": "d450",
+"needs_code": "A-STABLE",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q71b.0": {
+"gate_id": 82,
+"parameter_id": 71,
+"identity_code": "BLIND",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q71b.1": {
+"gate_id": 83,
+"parameter_id": 71,
+"identity_code": null,
+"icf_code": "b210",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q71b.2": {
+"gate_id": 84,
+"parameter_id": 71,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"g11": {
+"gap_id": "GAP-1378",
+"dry_run": false
+},
+"g12": {
+"gap_id": "GAP-1379",
+"dry_run": false
+},
+"g35": {
+"gap_id": "GAP-1380",
+"dry_run": false
+},
+"g70": {
+"gap_id": "GAP-1381",
+"dry_run": false
+},
+"g71": {
+"gap_id": "GAP-1382",
+"dry_run": false
+}
+}

@@ -1,0 +1,8112 @@
+{
+"o1": {
+"extraction_id": 11521,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 39768,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39769,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "en algunos casos, períodos extremadamente largos",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1607
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o1.en": {
+"translation_id": 7021,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o2": {
+"extraction_id": 11522,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 39770,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39771,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "pueden necesitar niveles altos, medios o bajos de iluminación",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o2.en": {
+"translation_id": 7022,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o3": {
+"extraction_id": 11523,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 39772,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39773,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no existen evidencias objetivas",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o3.en": {
+"translation_id": 7023,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o4": {
+"extraction_id": 11524,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-159",
+"lens": [
+{
+"link_id": 39774,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39775,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sistemas de regulación de intensidad",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o4.en": {
+"translation_id": 7024,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o5": {
+"extraction_id": 11525,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 39776,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39777,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "esto desorienta a las personas con deficiencia visual",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1608
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o5.en": {
+"translation_id": 7025,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o6": {
+"extraction_id": 11526,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-214",
+"lens": [
+{
+"link_id": 39778,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39779,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "una línea de tubos fluorescentes en el centro o en un lateral",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o6.en": {
+"translation_id": 7026,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o7": {
+"extraction_id": 11527,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 39780,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39781,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "una iluminación uniforme que cubra todo el área (300 lx)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o7.en": {
+"translation_id": 7027,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o8.1": {
+"extraction_id": 11528,
+"ref_id": "REF-01274",
+"parameter_id": 79,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39782,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39783,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "70 to 90",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o8.1.en": {
+"translation_id": 7028,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o8.2": {
+"extraction_id": 11529,
+"ref_id": "REF-01274",
+"parameter_id": 79,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39784,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39785,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "40 to 60",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o8.2.en": {
+"translation_id": 7029,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o8.3": {
+"extraction_id": 11530,
+"ref_id": "REF-01274",
+"parameter_id": 79,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39786,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39787,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "30 to 50",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"o8.3.en": {
+"translation_id": 7030,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o9": {
+"extraction_id": 11531,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 39788,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39789,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no exceda en un rango de 100 a 300 lx",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o9.en": {
+"translation_id": 7031,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o10.1": {
+"extraction_id": 11532,
+"ref_id": "REF-01274",
+"parameter_id": 15,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39790,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39791,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "7.0",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o10.1.en": {
+"translation_id": 7032,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o10.2": {
+"extraction_id": 11533,
+"ref_id": "REF-01274",
+"parameter_id": 15,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39792,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39793,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "14",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o10.2.en": {
+"translation_id": 7033,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o10.3": {
+"extraction_id": 11534,
+"ref_id": "REF-01274",
+"parameter_id": 15,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39794,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39795,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "1.4",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"o10.3.en": {
+"translation_id": 7034,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o10.4": {
+"extraction_id": 11535,
+"ref_id": "REF-01274",
+"parameter_id": 15,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39796,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39797,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2.8",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"o10.4.en": {
+"translation_id": 7035,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o11": {
+"extraction_id": 11536,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-378",
+"lens": [
+{
+"link_id": 39798,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39799,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "letras claras y fondo oscuro",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o11.en": {
+"translation_id": 7036,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o12": {
+"extraction_id": 11537,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-152",
+"lens": [
+{
+"link_id": 39800,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39801,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39802,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "igual en todas las dependencias",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o12.en": {
+"translation_id": 7037,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o13": {
+"extraction_id": 11538,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39803,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39804,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39805,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o13.en": {
+"translation_id": 7038,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o14": {
+"extraction_id": 11539,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39806,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39807,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39808,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o14.en": {
+"translation_id": 7039,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o15": {
+"extraction_id": 11540,
+"ref_id": "REF-01274",
+"parameter_id": 11,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39809,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39810,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39811,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "220",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o15.en": {
+"translation_id": 7040,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o16": {
+"extraction_id": 11541,
+"ref_id": "REF-01274",
+"parameter_id": 78,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39812,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39813,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39814,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "25",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o16.en": {
+"translation_id": 7041,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o17.1": {
+"extraction_id": 11542,
+"ref_id": "REF-01274",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39815,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39816,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39817,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "6",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o17.1.en": {
+"translation_id": 7042,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o17.2": {
+"extraction_id": 11543,
+"ref_id": "REF-01274",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39818,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39819,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39820,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "1.5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o17.2.en": {
+"translation_id": 7043,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o18": {
+"extraction_id": 11544,
+"ref_id": "REF-01274",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39821,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39822,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39823,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "12",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o18.en": {
+"translation_id": 7044,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o19": {
+"extraction_id": 11545,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-090",
+"lens": [
+{
+"link_id": 39824,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39825,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39826,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no deben existir escalones aislados",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o19.en": {
+"translation_id": 7045,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o20.1": {
+"extraction_id": 11546,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 39827,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39828,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39829,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "antideslizantes en seco y en mojado",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o20.1.en": {
+"translation_id": 7046,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o20.2": {
+"extraction_id": 11547,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 39830,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39831,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39832,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "duros, regulares, compactos, firmemente fijados y sin cejas ni resaltes entre piezas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o20.2.en": {
+"translation_id": 7047,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o21": {
+"extraction_id": 11548,
+"ref_id": "REF-01274",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39833,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39834,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39835,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o21.en": {
+"translation_id": 7048,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o22": {
+"extraction_id": 11549,
+"ref_id": "REF-01274",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39836,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39837,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39838,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "25",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o22.en": {
+"translation_id": 7049,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o23": {
+"extraction_id": 11550,
+"ref_id": "REF-01274",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39839,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39840,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39841,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o23.en": {
+"translation_id": 7050,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o24": {
+"extraction_id": 11551,
+"ref_id": "REF-01274",
+"parameter_id": 90,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39842,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39843,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39844,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o24.en": {
+"translation_id": 7051,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o25": {
+"extraction_id": 11552,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-436",
+"lens": [
+{
+"link_id": 39845,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39846,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39847,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "el cruce se realice en línea recta, con la dirección de la marcha perpendicular al bordillo",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o25.en": {
+"translation_id": 7052,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o26": {
+"extraction_id": 11553,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 39848,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39849,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39850,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "por su diseño o trazado imprevisible, provocan desorientación",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1609
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o26.en": {
+"translation_id": 7053,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o27.1": {
+"extraction_id": 11554,
+"ref_id": "REF-01274",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39851,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39852,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39853,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o27.1.en": {
+"translation_id": 7054,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o27.2": {
+"extraction_id": 11555,
+"ref_id": "REF-01274",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39854,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39855,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39856,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o27.2.en": {
+"translation_id": 7055,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o28": {
+"extraction_id": 11556,
+"ref_id": "REF-01274",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39857,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39858,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39859,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"o28.en": {
+"translation_id": 7056,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o29": {
+"extraction_id": 11557,
+"ref_id": "REF-01274",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39860,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39861,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39862,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "el peligro que supone al peatón con deficiencia visual invadir la calzada sin cerciorarse",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1610
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"o29.en": {
+"translation_id": 7057,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o30": {
+"extraction_id": 11558,
+"ref_id": "REF-01274",
+"parameter_id": 120,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39863,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39864,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39865,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o30.en": {
+"translation_id": 7058,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o31": {
+"extraction_id": 11559,
+"ref_id": "REF-01274",
+"parameter_id": 121,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39866,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39867,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39868,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o31.en": {
+"translation_id": 7059,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o32.1": {
+"extraction_id": 11560,
+"ref_id": "REF-01274",
+"parameter_id": 20,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39869,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39870,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39871,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "0.5",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o32.1.en": {
+"translation_id": 7060,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o32.2": {
+"extraction_id": 11561,
+"ref_id": "REF-01274",
+"parameter_id": 18,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39872,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39873,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39874,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o32.2.en": {
+"translation_id": 7061,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o33": {
+"extraction_id": 11562,
+"ref_id": "REF-01274",
+"parameter_id": 122,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39875,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39876,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39877,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o33.en": {
+"translation_id": 7062,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o34": {
+"extraction_id": 11563,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-197",
+"lens": [
+{
+"link_id": 39878,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39879,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39880,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no deben quedar nunca totalmente enrasadas con el pavimento de la calzada",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o34.en": {
+"translation_id": 7063,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o35": {
+"extraction_id": 11564,
+"ref_id": "REF-01274",
+"parameter_id": 53,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39881,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39882,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39883,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o35.en": {
+"translation_id": 7064,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o36": {
+"extraction_id": 11565,
+"ref_id": "REF-01274",
+"parameter_id": 19,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39884,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39885,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39886,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "0.5",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o36.en": {
+"translation_id": 7065,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o37": {
+"extraction_id": 11566,
+"ref_id": "REF-01274",
+"parameter_id": 51,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39887,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39888,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39889,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "4 to 5",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o37.en": {
+"translation_id": 7066,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o38.1": {
+"extraction_id": 11567,
+"ref_id": "REF-01274",
+"parameter_id": 32,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39890,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39891,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39892,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "70",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o38.1.en": {
+"translation_id": 7067,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o38.2": {
+"extraction_id": 11568,
+"ref_id": "REF-01274",
+"parameter_id": 32,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39893,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39894,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39895,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o38.2.en": {
+"translation_id": 7068,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o39": {
+"extraction_id": 11569,
+"ref_id": "REF-01274",
+"parameter_id": 69,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39896,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39897,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39898,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "4",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o39.en": {
+"translation_id": 7069,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o40": {
+"extraction_id": 11570,
+"ref_id": "REF-01274",
+"parameter_id": 50,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39899,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39900,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39901,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "45",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o40.en": {
+"translation_id": 7070,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o41": {
+"extraction_id": 11571,
+"ref_id": "REF-01274",
+"parameter_id": 71,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39902,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39903,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39904,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "15",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o41.en": {
+"translation_id": 7071,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o42": {
+"extraction_id": 11572,
+"ref_id": "REF-01274",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39905,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39906,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39907,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "30",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o42.en": {
+"translation_id": 7072,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o43": {
+"extraction_id": 11573,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 39908,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39909,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39910,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "No se permitirán las mesetas en ángulo o partidas, las escaleras compensadas ni los peldaños aislados",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o43.en": {
+"translation_id": 7073,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o44": {
+"extraction_id": 11574,
+"ref_id": "REF-01274",
+"parameter_id": 33,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39911,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39912,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39913,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "los escalones no contarán con bocel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o44.en": {
+"translation_id": 7074,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o45": {
+"extraction_id": 11575,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-135",
+"lens": [
+{
+"link_id": 39914,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39915,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39916,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Deben prohibirse las escaleras sin contrahuella",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o45.en": {
+"translation_id": 7075,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o46.1": {
+"extraction_id": 11576,
+"ref_id": "REF-01274",
+"parameter_id": 52,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39917,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39918,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39919,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o46.1.en": {
+"translation_id": 7076,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o46.2": {
+"extraction_id": 11577,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-381",
+"lens": [
+{
+"link_id": 39920,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39921,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39922,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "de textura y coloración diferentes y bien contrastadas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o46.2.en": {
+"translation_id": 7077,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o47": {
+"extraction_id": 11578,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-547",
+"lens": [
+{
+"link_id": 39923,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39924,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39925,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "los espacios existentes bajo las escaleras deberán estar protegidos",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o47.en": {
+"translation_id": 7078,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o48": {
+"extraction_id": 11579,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 39926,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39927,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39928,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "acompañadas de una escalera alternativa",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o48.en": {
+"translation_id": 7079,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o49": {
+"extraction_id": 11580,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-418",
+"lens": [
+{
+"link_id": 39929,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39930,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39931,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "será de tres",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o49.MOB": {
+"link_id": 39932,
+"extraction_id": 11580,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"o49.d450": {
+"link_id": 39933,
+"extraction_id": 11580,
+"lens": "icf_code",
+"code": "d450",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"o49.A-STABLE": {
+"link_id": 39934,
+"extraction_id": 11580,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"o49.en": {
+"translation_id": 7080,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o50": {
+"extraction_id": 11581,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-418",
+"lens": [
+{
+"link_id": 39935,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39936,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39937,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no será superior a 50 cm/s",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o50.en": {
+"translation_id": 7081,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o51": {
+"extraction_id": 11582,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-223",
+"lens": [
+{
+"link_id": 39938,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39939,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "amarillo fosforescente",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o51.en": {
+"translation_id": 7082,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o52": {
+"extraction_id": 11583,
+"ref_id": "REF-01274",
+"parameter_id": 32,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39940,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39941,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39942,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "85",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"o52.en": {
+"translation_id": 7083,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o53": {
+"extraction_id": 11584,
+"ref_id": "REF-01274",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39943,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39944,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39945,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "90 to 120",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o53.en": {
+"translation_id": 7084,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o54.1": {
+"extraction_id": 11585,
+"ref_id": "REF-01274",
+"parameter_id": 17,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39946,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39947,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39948,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o54.1.en": {
+"translation_id": 7085,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o54.2": {
+"extraction_id": 11586,
+"ref_id": "REF-01274",
+"parameter_id": 16,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39949,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39950,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39951,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o54.2.en": {
+"translation_id": 7086,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o55": {
+"extraction_id": 11587,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 39952,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39953,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39954,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "el color verde en los carriles bici atrae a los peatones",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1611
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o55.en": {
+"translation_id": 7087,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o56": {
+"extraction_id": 11588,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 39955,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39956,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39957,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "excesiva molestia por tropiezo",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1612
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o56.en": {
+"translation_id": 7088,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o57": {
+"extraction_id": 11589,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39958,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39959,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39960,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "una franja-guía de dirección que conduzca a los lugares de cruce",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o57.en": {
+"translation_id": 7089,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o58.1": {
+"extraction_id": 11590,
+"ref_id": "REF-01274",
+"parameter_id": 37,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39961,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39962,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "20",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o58.1.en": {
+"translation_id": 7090,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o58.2": {
+"extraction_id": 11591,
+"ref_id": "REF-01274",
+"parameter_id": 38,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39963,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39964,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o58.2.en": {
+"translation_id": 7091,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o58.3": {
+"extraction_id": 11592,
+"ref_id": "REF-01274",
+"parameter_id": 38,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39965,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39966,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o58.3.en": {
+"translation_id": 7092,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o59": {
+"extraction_id": 11593,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 39967,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39968,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39969,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sistema de emisión de sonidos con mando a distancia a petición del usuario",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o59.en": {
+"translation_id": 7093,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o60": {
+"extraction_id": 11594,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-342",
+"lens": [
+{
+"link_id": 39970,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39971,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39972,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "La velocidad máxima de paso será de 50 cm por segundo",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o60.en": {
+"translation_id": 7094,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o61.1": {
+"extraction_id": 11595,
+"ref_id": "REF-01274",
+"parameter_id": 123,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39973,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39974,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39975,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o61.1.en": {
+"translation_id": 7095,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o61.2": {
+"extraction_id": 11596,
+"ref_id": "REF-01274",
+"parameter_id": 123,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39976,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39977,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39978,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "20",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o61.2.en": {
+"translation_id": 7096,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o62": {
+"extraction_id": 11597,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39979,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39980,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39981,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"o62.en": {
+"translation_id": 7097,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o63": {
+"extraction_id": 11598,
+"ref_id": "REF-01274",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39982,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39983,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39984,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "90 to 120",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o63.en": {
+"translation_id": 7098,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o64": {
+"extraction_id": 11599,
+"ref_id": "REF-01274",
+"parameter_id": 29,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39985,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39986,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39987,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o64.en": {
+"translation_id": 7099,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o65": {
+"extraction_id": 11600,
+"ref_id": "REF-01274",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39988,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39989,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39990,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "90 to 110",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"o65.en": {
+"translation_id": 7100,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o66": {
+"extraction_id": 11601,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-420",
+"lens": [
+{
+"link_id": 39991,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39992,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39993,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "No se permitirá la sustitución de vallas por cuerdas, cables, mallas, cintas o similares",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o66.en": {
+"translation_id": 7101,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o67": {
+"extraction_id": 11602,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-624",
+"lens": [
+{
+"link_id": 39994,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39995,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39996,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "puntos de referencia sonoros, olfativos, táctiles y visuales",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o67.en": {
+"translation_id": 7102,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o69": {
+"extraction_id": 11604,
+"ref_id": "REF-01274",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40000,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40001,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40002,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "60 to 70",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"o69.en": {
+"translation_id": 7104,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o70.1": {
+"extraction_id": 11605,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40003,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40004,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40005,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"o70.1.en": {
+"translation_id": 7105,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o70.2": {
+"extraction_id": 11606,
+"ref_id": "REF-01274",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40006,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40007,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40008,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "6",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o70.2.en": {
+"translation_id": 7106,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o70.3": {
+"extraction_id": 11607,
+"ref_id": "REF-01274",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40009,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40010,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40011,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "1",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"o70.3.en": {
+"translation_id": 7107,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o71": {
+"extraction_id": 11608,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-421",
+"lens": [
+{
+"link_id": 40012,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40013,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40014,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "una línea de balizas flotantes de un color contrastado",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o71.en": {
+"translation_id": 7108,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i1": {
+"extraction_id": 11609,
+"ref_id": "REF-01274",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40015,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40016,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40017,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"i1.en": {
+"translation_id": 7109,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i2.1": {
+"extraction_id": 11610,
+"ref_id": "REF-01274",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40018,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40019,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40020,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i2.1.en": {
+"translation_id": 7110,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i2.2": {
+"extraction_id": 11611,
+"ref_id": "REF-01274",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40021,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40022,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40023,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i2.2.en": {
+"translation_id": 7111,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i3": {
+"extraction_id": 11612,
+"ref_id": "REF-01274",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40024,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40025,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40026,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "90 to 110",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"i3.en": {
+"translation_id": 7112,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i4": {
+"extraction_id": 11613,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-132",
+"lens": [
+{
+"link_id": 40027,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40028,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40029,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un mecanismo de retorno de cierre automático de lenta operatividad",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i4.en": {
+"translation_id": 7113,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i5": {
+"extraction_id": 11614,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-129",
+"lens": [
+{
+"link_id": 40030,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40031,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40032,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no serán de vaivén ni giratorias",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i5.en": {
+"translation_id": 7114,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i6.1": {
+"extraction_id": 11615,
+"ref_id": "REF-01274",
+"parameter_id": 38,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40033,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40034,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "100 to 120",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"i6.1.en": {
+"translation_id": 7115,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i6.2": {
+"extraction_id": 11616,
+"ref_id": "REF-01274",
+"parameter_id": 38,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40035,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40036,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "150 to 170",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"i6.2.en": {
+"translation_id": 7116,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i7": {
+"extraction_id": 11617,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 40037,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40038,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "difícilmente detectables e identificables, pueden producir accidentes",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1613
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i7.en": {
+"translation_id": 7117,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i8.1": {
+"extraction_id": 11618,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-136",
+"lens": [
+{
+"link_id": 40039,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40040,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40041,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "deben evitarse",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i8.1.en": {
+"translation_id": 7118,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i8.2": {
+"extraction_id": 11619,
+"ref_id": "REF-01274",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40042,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40043,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40044,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"i8.2.en": {
+"translation_id": 7119,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i9": {
+"extraction_id": 11620,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-284",
+"lens": [
+{
+"link_id": 40045,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40046,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un piloto luminoso que permita localizarlos en la oscuridad",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i9.en": {
+"translation_id": 7120,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i10": {
+"extraction_id": 11621,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-471",
+"lens": [
+{
+"link_id": 40047,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40048,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40049,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "identificar mediante el tacto si el interruptor esta encendido o apagado",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i10.en": {
+"translation_id": 7121,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i11": {
+"extraction_id": 11622,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-222",
+"lens": [
+{
+"link_id": 40050,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40051,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40052,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un plano del edificio por plantas, en relieve y con colores contrastados",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i11.en": {
+"translation_id": 7122,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i12": {
+"extraction_id": 11623,
+"ref_id": "REF-01274",
+"parameter_id": 120,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40053,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40054,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40055,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i12.en": {
+"translation_id": 7123,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i13": {
+"extraction_id": 11624,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 40056,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40057,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40058,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Se evitará la utilización de materiales metálicos",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i13.en": {
+"translation_id": 7124,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i14": {
+"extraction_id": 11625,
+"ref_id": "REF-01274",
+"parameter_id": 29,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40059,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40060,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40061,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "90 to 110",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i14.en": {
+"translation_id": 7125,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i15.1": {
+"extraction_id": 11626,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-249",
+"lens": [
+{
+"link_id": 40062,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40063,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40064,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no utilizar las esquinas ochavadas ni las superficies curvas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i15.1.en": {
+"translation_id": 7126,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i15.2": {
+"extraction_id": 11627,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 40065,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40066,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40067,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Las intersecciones de pasillos deben realizarse siempre en ángulo recto",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i15.2.en": {
+"translation_id": 7127,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i16": {
+"extraction_id": 11628,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 40068,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40069,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40070,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "se deben delimitar los grandes espacios",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"i16.en": {
+"translation_id": 7128,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i17": {
+"extraction_id": 11629,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-218",
+"lens": [
+{
+"link_id": 40071,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40072,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40073,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "reproducir la misma distribución en las diferentes plantas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i17.en": {
+"translation_id": 7129,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i18": {
+"extraction_id": 11630,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40074,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40075,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40076,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "180",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"i18.en": {
+"translation_id": 7130,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i19": {
+"extraction_id": 11631,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40077,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40078,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40079,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"i19.en": {
+"translation_id": 7131,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i20": {
+"extraction_id": 11632,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 40080,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40081,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "El color del pavimento debe contrastar con el de las paredes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i20.en": {
+"translation_id": 7132,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i21": {
+"extraction_id": 11633,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 40082,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40083,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40084,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no son necesarios para las personas con ceguera o deficiencia visual",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i21.en": {
+"translation_id": 7133,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i22": {
+"extraction_id": 11634,
+"ref_id": "REF-01274",
+"parameter_id": 32,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40085,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40086,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40087,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "85 to 95",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"i22.en": {
+"translation_id": 7134,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i23": {
+"extraction_id": 11635,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-251",
+"lens": [
+{
+"link_id": 40088,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40089,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40090,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no deben abrir hacia una zona de tránsito de personas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i23.en": {
+"translation_id": 7135,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i24": {
+"extraction_id": 11636,
+"ref_id": "REF-01274",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40091,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40092,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40093,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"i24.en": {
+"translation_id": 7136,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i25": {
+"extraction_id": 11637,
+"ref_id": "REF-01274",
+"parameter_id": 72,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40094,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40095,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40096,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i25.en": {
+"translation_id": 7137,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i26": {
+"extraction_id": 11638,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 40097,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40098,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40099,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no deben invadir la circulación transversal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i26.en": {
+"translation_id": 7138,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i27": {
+"extraction_id": 11639,
+"ref_id": "REF-01274",
+"parameter_id": 121,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40100,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40101,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40102,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i27.en": {
+"translation_id": 7139,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i28": {
+"extraction_id": 11640,
+"ref_id": "REF-01274",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40103,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40104,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40105,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"i28.en": {
+"translation_id": 7140,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i29": {
+"extraction_id": 11641,
+"ref_id": "REF-01274",
+"parameter_id": 16,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40106,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40107,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40108,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "160",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i29.en": {
+"translation_id": 7141,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i30": {
+"extraction_id": 11642,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-479",
+"lens": [
+{
+"link_id": 40109,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40110,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40111,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "No son adecuados ni los pulsadores en bajorrelieve ni los pulsadores térmicos",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i30.en": {
+"translation_id": 7142,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i31": {
+"extraction_id": 11643,
+"ref_id": "REF-01274",
+"parameter_id": 32,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40112,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40113,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40114,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"i31.en": {
+"translation_id": 7143,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i32.1": {
+"extraction_id": 11644,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-220",
+"lens": [
+{
+"link_id": 40115,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40116,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40117,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "indicación sonora de parada tanto hacia el interior como hacia el exterior de la cabina",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i32.1.en": {
+"translation_id": 7144,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i32.2": {
+"extraction_id": 11645,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-219",
+"lens": [
+{
+"link_id": 40118,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40119,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40120,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un sistema de información verbal de la planta",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i32.2.en": {
+"translation_id": 7145,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i33": {
+"extraction_id": 11646,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-418",
+"lens": [
+{
+"link_id": 40121,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40122,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40123,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "como mínimo de 120 cm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"i33.en": {
+"translation_id": 7146,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i34": {
+"extraction_id": 11647,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-598",
+"lens": [
+{
+"link_id": 40124,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40125,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40126,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Sus puertas estarán compuestas de un material de textura diferente al resto",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i34.en": {
+"translation_id": 7147,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i35": {
+"extraction_id": 11648,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-471",
+"lens": [
+{
+"link_id": 40127,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40128,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40129,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "una textura rugosa en el picaporte",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i35.en": {
+"translation_id": 7148,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i36": {
+"extraction_id": 11649,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-621",
+"lens": [
+{
+"link_id": 40130,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40131,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40132,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tenga conocimientos básicos en el trato y la atención a los diversos tipos de usuarios",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i36.en": {
+"translation_id": 7149,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i37": {
+"extraction_id": 11650,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40133,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40134,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40135,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"i37.en": {
+"translation_id": 7150,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i39": {
+"extraction_id": 11652,
+"ref_id": "REF-01274",
+"parameter_id": 130,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40139,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40140,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40141,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i39.en": {
+"translation_id": 7152,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i40": {
+"extraction_id": 11653,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40142,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40143,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40144,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "180",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"i40.en": {
+"translation_id": 7153,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i41": {
+"extraction_id": 11654,
+"ref_id": "REF-01274",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40145,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40146,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40147,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "6",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"i41.en": {
+"translation_id": 7154,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i42": {
+"extraction_id": 11655,
+"ref_id": "REF-01274",
+"parameter_id": 130,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40148,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40149,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40150,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i42.en": {
+"translation_id": 7155,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i43.1": {
+"extraction_id": 11656,
+"ref_id": "REF-01274",
+"parameter_id": 115,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40151,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40152,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40153,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "45 to 50",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i43.1.en": {
+"translation_id": 7156,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i43.2": {
+"extraction_id": 11657,
+"ref_id": "REF-01274",
+"parameter_id": 115,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40154,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40155,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40156,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "40 to 45",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i43.2.en": {
+"translation_id": 7157,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i44": {
+"extraction_id": 11658,
+"ref_id": "REF-01274",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40157,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40158,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40159,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"i44.en": {
+"translation_id": 7158,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i45": {
+"extraction_id": 11659,
+"ref_id": "REF-01274",
+"parameter_id": 87,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40160,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40161,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40162,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "75",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i45.en": {
+"translation_id": 7159,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i46": {
+"extraction_id": 11660,
+"ref_id": "REF-01274",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40163,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40164,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40165,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "70 to 120",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"i46.en": {
+"translation_id": 7160,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i47": {
+"extraction_id": 11661,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 40166,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40167,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40168,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "es uno de los elementos que más frecuentemente ocasiona golpes",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1614
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i47.en": {
+"translation_id": 7161,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i48.1": {
+"extraction_id": 11662,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40169,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40170,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40171,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"i48.1.en": {
+"translation_id": 7162,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i48.2": {
+"extraction_id": 11663,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40172,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40173,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40174,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"i48.2.en": {
+"translation_id": 7163,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i49": {
+"extraction_id": 11664,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "tanto visuales como acústicos",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i49.en": {
+"translation_id": 7164,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i51": {
+"extraction_id": 11666,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-250",
+"lens": [
+{
+"link_id": 40177,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40178,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40179,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "serán correderas para evitar riesgos al olvidar cerrarlas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i51.en": {
+"translation_id": 7166,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i52": {
+"extraction_id": 11667,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40180,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40181,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40182,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "220",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"i52.en": {
+"translation_id": 7167,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i53": {
+"extraction_id": 11668,
+"ref_id": "REF-01274",
+"parameter_id": 64,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40183,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40184,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40185,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "90 to 110",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i53.en": {
+"translation_id": 7168,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i54": {
+"extraction_id": 11669,
+"ref_id": "REF-01274",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40186,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40187,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40188,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "90 to 140",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"i54.en": {
+"translation_id": 7169,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i55": {
+"extraction_id": 11670,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-160",
+"lens": [
+{
+"link_id": 40189,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40190,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "luces adicionales que enfoquen directamente la zona de trabajo",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i55.en": {
+"translation_id": 7170,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i56": {
+"extraction_id": 11671,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-191",
+"lens": [
+{
+"link_id": 40191,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40192,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40193,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "se efectúa mediante una sola manecilla",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i56.en": {
+"translation_id": 7171,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i57": {
+"extraction_id": 11672,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-471",
+"lens": [
+{
+"link_id": 40194,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40195,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40196,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Todos los pulsadores deben ser de presión y estar sobreelevados",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"i57.en": {
+"translation_id": 7172,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i58": {
+"extraction_id": 11673,
+"ref_id": "REF-01274",
+"parameter_id": 64,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40197,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40198,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40199,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i58.A-SIZE": {
+"link_id": 40200,
+"extraction_id": 11673,
+"lens": "needs_code",
+"code": "A-SIZE",
+"basis": "context",
+"connection_ref_id": "REF-01274",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BLIND",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"i58.en": {
+"translation_id": 7173,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i59": {
+"extraction_id": 11674,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-619",
+"lens": [
+{
+"link_id": 40201,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40202,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40203,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "se avisará a los residentes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i59.en": {
+"translation_id": 7174,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m1": {
+"extraction_id": 11675,
+"ref_id": "REF-01274",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40204,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40205,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40206,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "6",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m1.en": {
+"translation_id": 7175,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m2": {
+"extraction_id": 11676,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 40207,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40208,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40209,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "materiales absorbentes de sonido en los techos",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m2.en": {
+"translation_id": 7176,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m3": {
+"extraction_id": 11677,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-233",
+"lens": [
+{
+"link_id": 40210,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40211,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Distinta coloración o decoración en cada planta",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m3.en": {
+"translation_id": 7177,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m4": {
+"extraction_id": 11678,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 40212,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 40213,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 40214,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "un bucle magnético",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m4.en": {
+"translation_id": 7178,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m5": {
+"extraction_id": 11679,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 40215,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40216,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40217,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "altavoces de megafonía siguiendo un orden concreto e idéntico en todas las zonas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m5.en": {
+"translation_id": 7179,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m6": {
+"extraction_id": 11680,
+"ref_id": "REF-01274",
+"parameter_id": 130,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40218,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40219,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40220,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m6.en": {
+"translation_id": 7180,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m7": {
+"extraction_id": 11681,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 40221,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40222,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40223,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "al mismo nivel que el pavimento del andén",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m7.en": {
+"translation_id": 7181,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s1": {
+"extraction_id": 11682,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 40224,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40225,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40226,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "simultáneamente de forma visual, táctil y sonora",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s1.en": {
+"translation_id": 7182,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s2": {
+"extraction_id": 11683,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-378",
+"lens": [
+{
+"link_id": 40227,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40228,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "como mínimo, de un 70%",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s2.en": {
+"translation_id": 7183,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s3": {
+"extraction_id": 11684,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 40229,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40230,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "mate o, al menos, con un factor de pulimento inferior al 15%",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s3.en": {
+"translation_id": 7184,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s4": {
+"extraction_id": 11685,
+"ref_id": "REF-01274",
+"parameter_id": 154,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40231,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40232,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s4.en": {
+"translation_id": 7185,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s5": {
+"extraction_id": 11686,
+"ref_id": "REF-01274",
+"parameter_id": 64,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40233,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40234,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40235,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "145 to 175",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"s5.en": {
+"translation_id": 7186,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s6": {
+"extraction_id": 11687,
+"ref_id": "REF-01274",
+"parameter_id": 64,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40236,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40237,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40238,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "95 to 125",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s6.en": {
+"translation_id": 7187,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s7": {
+"extraction_id": 11688,
+"ref_id": "REF-01274",
+"parameter_id": 64,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40239,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40240,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40241,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "120 to 180",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"s7.en": {
+"translation_id": 7188,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s8": {
+"extraction_id": 11689,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-524",
+"lens": [
+{
+"link_id": 40242,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40243,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40244,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "por la imposibilidad de acercarse e interactuar con ellos",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1615
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s8.en": {
+"translation_id": 7189,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s9": {
+"extraction_id": 11690,
+"ref_id": "REF-01274",
+"parameter_id": 22,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40245,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40246,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40247,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s9.en": {
+"translation_id": 7190,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s11.1": {
+"extraction_id": 11692,
+"ref_id": "REF-01274",
+"parameter_id": 23,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40250,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40251,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40252,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "1 to 1.5",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s11.1.en": {
+"translation_id": 7192,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s11.2": {
+"extraction_id": 11693,
+"ref_id": "REF-01274",
+"parameter_id": 17,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40253,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40254,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40255,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "15 to 50",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s11.2.en": {
+"translation_id": 7193,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s12": {
+"extraction_id": 11694,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-499",
+"lens": [
+{
+"link_id": 40256,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40257,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40258,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "realizada en altorrelieve, y no grabada",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s12.en": {
+"translation_id": 7194,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s13": {
+"extraction_id": 11695,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 40259,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40260,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40261,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Distancia entre puntos adyacentes del mismo cajetín (horizontal o vertical): 2,5 mm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s13.en": {
+"translation_id": 7195,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s14": {
+"extraction_id": 11696,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 40262,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40263,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40264,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "generando confusión (el sentido del tacto se satura fácilmente)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1617
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"s14.en": {
+"translation_id": 7196,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s15": {
+"extraction_id": 11697,
+"ref_id": "REF-01274",
+"parameter_id": 120,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40265,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40266,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40267,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"s15.en": {
+"translation_id": 7197,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s16": {
+"extraction_id": 11698,
+"ref_id": "REF-01274",
+"parameter_id": 121,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40268,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40269,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40270,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"s16.en": {
+"translation_id": 7198,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s17": {
+"extraction_id": 11699,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-222",
+"lens": [
+{
+"link_id": 40271,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40272,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40273,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un soporte horizontal o inclinado entre 30º-45º de la horizontal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s17.en": {
+"translation_id": 7199,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s18": {
+"extraction_id": 11700,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 40274,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40275,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40276,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "una utilización moderada de la señalización sonora específica",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s18.en": {
+"translation_id": 7200,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s19": {
+"extraction_id": 11701,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 40277,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40278,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40279,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "mediante sensores que adecuen su intensidad con respecto al ruido ambiental",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s19.en": {
+"translation_id": 7201,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s20": {
+"extraction_id": 11702,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 40280,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40281,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40282,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "pulsador en el poste del semáforo) no son adecuados",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"s20.en": {
+"translation_id": 7202,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s21": {
+"extraction_id": 11703,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-471",
+"lens": [
+{
+"link_id": 40283,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40284,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40285,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "muy difícil localizar el mando e imposible saber si se ha activado",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1618
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s21.en": {
+"translation_id": 7203,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s22": {
+"extraction_id": 11704,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-471",
+"lens": [
+{
+"link_id": 40286,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40287,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40288,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "discernibles visual y táctilmente",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"s22.en": {
+"translation_id": 7204,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s23": {
+"extraction_id": 11705,
+"ref_id": "REF-01274",
+"parameter_id": 64,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40289,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40290,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "100 to 140",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"s23.en": {
+"translation_id": 7205,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s24": {
+"extraction_id": 11706,
+"ref_id": "REF-01274",
+"parameter_id": 15,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40291,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40292,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "4.8",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"s24.en": {
+"translation_id": 7206,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s25.1": {
+"extraction_id": 11707,
+"ref_id": "REF-01274",
+"parameter_id": 74,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40293,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40294,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40295,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s25.1.en": {
+"translation_id": 7207,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s25.2": {
+"extraction_id": 11708,
+"ref_id": "REF-01274",
+"parameter_id": 15,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40296,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40297,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40298,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"s25.2.en": {
+"translation_id": 7208,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s26": {
+"extraction_id": 11709,
+"ref_id": "REF-01274",
+"parameter_id": 121,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40299,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40300,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40301,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s26.en": {
+"translation_id": 7209,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s27": {
+"extraction_id": 11710,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-380",
+"lens": [
+{
+"link_id": 40302,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40303,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40304,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "imprescindible para garantizar el acceso a la información que sale en pantalla",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s27.en": {
+"translation_id": 7210,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s28": {
+"extraction_id": 11711,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-311",
+"lens": [
+{
+"link_id": 40305,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40306,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40307,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "plantea grandes dificultades a las personas con deficiencia visual",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1619
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s28.en": {
+"translation_id": 7211,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn o68": {
+"extraction_id": 11603,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-231",
+"lens": [
+{
+"link_id": 39997,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39998,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39999,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "el olfato se satura fácilmente y su poder orientador es limitado",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn o68.en": {
+"translation_id": 7103,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn i50": {
+"extraction_id": 11665,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 40175,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40176,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "crean confusión y dificultan el encontrar objetos",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn i50.en": {
+"translation_id": 7165,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s10": {
+"extraction_id": 11691,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 40248,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40249,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "son muy similares tonalmente y tienen poco contraste para ser útiles",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1616
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn s10.en": {
+"translation_id": 7191,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn i38": {
+"extraction_id": 11651,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-590",
+"lens": [
+{
+"link_id": 40136,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40137,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40138,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un espacio para los usuarios de perros-guía",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn i38.en": {
+"translation_id": 7151,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o68": {
+"extraction_id": 11839,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-231",
+"lens": [
+{
+"link_id": 40673,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40674,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40675,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "el olfato se satura fácilmente y su poder orientador es limitado",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1625
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o68.en": {
+"translation_id": 7339,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i38": {
+"extraction_id": 11840,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 40676,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40677,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40678,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un espacio para los usuarios de perros-guía",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i38.en": {
+"translation_id": 7340,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i50": {
+"extraction_id": 11841,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 40679,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40680,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "crean confusión y dificultan el encontrar objetos",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1626
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i50.en": {
+"translation_id": 7341,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s10": {
+"extraction_id": 11842,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 40681,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40682,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "son muy similares tonalmente y tienen poco contraste para ser útiles",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1627
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s10.en": {
+"translation_id": 7342,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

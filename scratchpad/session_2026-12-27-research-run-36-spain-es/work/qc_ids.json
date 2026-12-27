@@ -1,0 +1,1815 @@
+{
+"r11405.AUT": {
+"link_id": 39212,
+"extraction_id": 11405,
+"retired": true,
+"dry_run": false
+},
+"a11405.AUT": {
+"link_id": 39571,
+"extraction_id": 11405,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11405.b156": {
+"link_id": 39213,
+"extraction_id": 11405,
+"retired": true,
+"dry_run": false
+},
+"a11405.b156": {
+"link_id": 39572,
+"extraction_id": 11405,
+"lens": "icf_code",
+"code": "b156",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11405.A-STIMULUS": {
+"link_id": 39214,
+"extraction_id": 11405,
+"retired": true,
+"dry_run": false
+},
+"a11405.A-STIMULUS": {
+"link_id": 39573,
+"extraction_id": 11405,
+"lens": "needs_code",
+"code": "A-STIMULUS",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11421.AUT": {
+"link_id": 39262,
+"extraction_id": 11421,
+"retired": true,
+"dry_run": false
+},
+"a11421.AUT": {
+"link_id": 39574,
+"extraction_id": 11421,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11421.b156": {
+"link_id": 39263,
+"extraction_id": 11421,
+"retired": true,
+"dry_run": false
+},
+"a11421.b156": {
+"link_id": 39575,
+"extraction_id": 11421,
+"lens": "icf_code",
+"code": "b156",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11421.A-STIMULUS": {
+"link_id": 39264,
+"extraction_id": 11421,
+"retired": true,
+"dry_run": false
+},
+"a11421.A-STIMULUS": {
+"link_id": 39576,
+"extraction_id": 11421,
+"lens": "needs_code",
+"code": "A-STIMULUS",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11422.AUT": {
+"link_id": 39265,
+"extraction_id": 11422,
+"retired": true,
+"dry_run": false
+},
+"a11422.AUT": {
+"link_id": 39577,
+"extraction_id": 11422,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11422.b156": {
+"link_id": 39266,
+"extraction_id": 11422,
+"retired": true,
+"dry_run": false
+},
+"a11422.b156": {
+"link_id": 39578,
+"extraction_id": 11422,
+"lens": "icf_code",
+"code": "b156",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11422.A-STIMULUS": {
+"link_id": 39267,
+"extraction_id": 11422,
+"retired": true,
+"dry_run": false
+},
+"a11422.A-STIMULUS": {
+"link_id": 39579,
+"extraction_id": 11422,
+"lens": "needs_code",
+"code": "A-STIMULUS",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11423.AUT": {
+"link_id": 39268,
+"extraction_id": 11423,
+"retired": true,
+"dry_run": false
+},
+"a11423.AUT": {
+"link_id": 39580,
+"extraction_id": 11423,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11423.b156": {
+"link_id": 39269,
+"extraction_id": 11423,
+"retired": true,
+"dry_run": false
+},
+"a11423.b156": {
+"link_id": 39581,
+"extraction_id": 11423,
+"lens": "icf_code",
+"code": "b156",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11423.A-STIMULUS": {
+"link_id": 39270,
+"extraction_id": 11423,
+"retired": true,
+"dry_run": false
+},
+"a11423.A-STIMULUS": {
+"link_id": 39582,
+"extraction_id": 11423,
+"lens": "needs_code",
+"code": "A-STIMULUS",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11430.AUT": {
+"link_id": 39292,
+"extraction_id": 11430,
+"retired": true,
+"dry_run": false
+},
+"a11430.AUT": {
+"link_id": 39583,
+"extraction_id": 11430,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11430.b156": {
+"link_id": 39293,
+"extraction_id": 11430,
+"retired": true,
+"dry_run": false
+},
+"a11430.b156": {
+"link_id": 39584,
+"extraction_id": 11430,
+"lens": "icf_code",
+"code": "b156",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11430.A-STIMULUS": {
+"link_id": 39294,
+"extraction_id": 11430,
+"retired": true,
+"dry_run": false
+},
+"a11430.A-STIMULUS": {
+"link_id": 39585,
+"extraction_id": 11430,
+"lens": "needs_code",
+"code": "A-STIMULUS",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11441.AUT": {
+"link_id": 39325,
+"extraction_id": 11441,
+"retired": true,
+"dry_run": false
+},
+"a11441.AUT": {
+"link_id": 39586,
+"extraction_id": 11441,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11441.b156": {
+"link_id": 39326,
+"extraction_id": 11441,
+"retired": true,
+"dry_run": false
+},
+"a11441.b156": {
+"link_id": 39587,
+"extraction_id": 11441,
+"lens": "icf_code",
+"code": "b156",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11441.A-STIMULUS": {
+"link_id": 39327,
+"extraction_id": 11441,
+"retired": true,
+"dry_run": false
+},
+"a11441.A-STIMULUS": {
+"link_id": 39588,
+"extraction_id": 11441,
+"lens": "needs_code",
+"code": "A-STIMULUS",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11442.AUT": {
+"link_id": 39328,
+"extraction_id": 11442,
+"retired": true,
+"dry_run": false
+},
+"a11442.AUT": {
+"link_id": 39589,
+"extraction_id": 11442,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11442.b156": {
+"link_id": 39329,
+"extraction_id": 11442,
+"retired": true,
+"dry_run": false
+},
+"a11442.b156": {
+"link_id": 39590,
+"extraction_id": 11442,
+"lens": "icf_code",
+"code": "b156",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11442.A-STIMULUS": {
+"link_id": 39330,
+"extraction_id": 11442,
+"retired": true,
+"dry_run": false
+},
+"a11442.A-STIMULUS": {
+"link_id": 39591,
+"extraction_id": 11442,
+"lens": "needs_code",
+"code": "A-STIMULUS",
+"basis": "context",
+"connection_ref_id": "REF-01140",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"dry_run": false
+},
+"r11420.BLIND": {
+"link_id": 39259,
+"extraction_id": 11420,
+"retired": true,
+"dry_run": false
+},
+"a11420.BLIND": {
+"link_id": 39592,
+"extraction_id": 11420,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11420.b210": {
+"link_id": 39260,
+"extraction_id": 11420,
+"retired": true,
+"dry_run": false
+},
+"a11420.b210": {
+"link_id": 39593,
+"extraction_id": 11420,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11420.A-NOSIGHT": {
+"link_id": 39261,
+"extraction_id": 11420,
+"retired": true,
+"dry_run": false
+},
+"a11420.A-NOSIGHT": {
+"link_id": 39594,
+"extraction_id": 11420,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11429.BLIND": {
+"link_id": 39289,
+"extraction_id": 11429,
+"retired": true,
+"dry_run": false
+},
+"a11429.BLIND": {
+"link_id": 39595,
+"extraction_id": 11429,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"BLIND"
+],
+"dry_run": false
+},
+"r11429.b210": {
+"link_id": 39290,
+"extraction_id": 11429,
+"retired": true,
+"dry_run": false
+},
+"a11429.b210": {
+"link_id": 39596,
+"extraction_id": 11429,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"BLIND"
+],
+"dry_run": false
+},
+"r11429.A-NOSIGHT": {
+"link_id": 39291,
+"extraction_id": 11429,
+"retired": true,
+"dry_run": false
+},
+"a11429.A-NOSIGHT": {
+"link_id": 39597,
+"extraction_id": 11429,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"BLIND"
+],
+"dry_run": false
+},
+"r11406.MOB": {
+"link_id": 39215,
+"extraction_id": 11406,
+"retired": true,
+"dry_run": false
+},
+"a11406.MOB": {
+"link_id": 39598,
+"extraction_id": 11406,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01028",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"r11406.d465": {
+"link_id": 39216,
+"extraction_id": 11406,
+"retired": true,
+"dry_run": false
+},
+"a11406.d465": {
+"link_id": 39599,
+"extraction_id": 11406,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01028",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"r11406.A-REACH": {
+"link_id": 39217,
+"extraction_id": 11406,
+"retired": true,
+"dry_run": false
+},
+"a11406.A-REACH": {
+"link_id": 39600,
+"extraction_id": 11406,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"r11013.BLIND": {
+"link_id": 37717,
+"extraction_id": 11013,
+"retired": true,
+"dry_run": false
+},
+"a11013.BLIND": {
+"link_id": 39601,
+"extraction_id": 11013,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11013.b210": {
+"link_id": 37718,
+"extraction_id": 11013,
+"retired": true,
+"dry_run": false
+},
+"a11013.b210": {
+"link_id": 39602,
+"extraction_id": 11013,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11013.A-NOSIGHT": {
+"link_id": 37719,
+"extraction_id": 11013,
+"retired": true,
+"dry_run": false
+},
+"a11013.A-NOSIGHT": {
+"link_id": 39603,
+"extraction_id": 11013,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11014.BLIND": {
+"link_id": 37720,
+"extraction_id": 11014,
+"retired": true,
+"dry_run": false
+},
+"a11014.BLIND": {
+"link_id": 39604,
+"extraction_id": 11014,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11014.b210": {
+"link_id": 37721,
+"extraction_id": 11014,
+"retired": true,
+"dry_run": false
+},
+"a11014.b210": {
+"link_id": 39605,
+"extraction_id": 11014,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11014.A-NOSIGHT": {
+"link_id": 37722,
+"extraction_id": 11014,
+"retired": true,
+"dry_run": false
+},
+"a11014.A-NOSIGHT": {
+"link_id": 39606,
+"extraction_id": 11014,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11015.BLIND": {
+"link_id": 37723,
+"extraction_id": 11015,
+"retired": true,
+"dry_run": false
+},
+"a11015.BLIND": {
+"link_id": 39607,
+"extraction_id": 11015,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11015.b210": {
+"link_id": 37724,
+"extraction_id": 11015,
+"retired": true,
+"dry_run": false
+},
+"a11015.b210": {
+"link_id": 39608,
+"extraction_id": 11015,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11015.A-NOSIGHT": {
+"link_id": 37725,
+"extraction_id": 11015,
+"retired": true,
+"dry_run": false
+},
+"a11015.A-NOSIGHT": {
+"link_id": 39609,
+"extraction_id": 11015,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11016.BLIND": {
+"link_id": 37726,
+"extraction_id": 11016,
+"retired": true,
+"dry_run": false
+},
+"a11016.BLIND": {
+"link_id": 39610,
+"extraction_id": 11016,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11016.b210": {
+"link_id": 37727,
+"extraction_id": 11016,
+"retired": true,
+"dry_run": false
+},
+"a11016.b210": {
+"link_id": 39611,
+"extraction_id": 11016,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11016.A-NOSIGHT": {
+"link_id": 37728,
+"extraction_id": 11016,
+"retired": true,
+"dry_run": false
+},
+"a11016.A-NOSIGHT": {
+"link_id": 39612,
+"extraction_id": 11016,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11017.BLIND": {
+"link_id": 37729,
+"extraction_id": 11017,
+"retired": true,
+"dry_run": false
+},
+"a11017.BLIND": {
+"link_id": 39613,
+"extraction_id": 11017,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11017.b210": {
+"link_id": 37730,
+"extraction_id": 11017,
+"retired": true,
+"dry_run": false
+},
+"a11017.b210": {
+"link_id": 39614,
+"extraction_id": 11017,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11017.A-NOSIGHT": {
+"link_id": 37731,
+"extraction_id": 11017,
+"retired": true,
+"dry_run": false
+},
+"a11017.A-NOSIGHT": {
+"link_id": 39615,
+"extraction_id": 11017,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11018.BLIND": {
+"link_id": 37732,
+"extraction_id": 11018,
+"retired": true,
+"dry_run": false
+},
+"a11018.BLIND": {
+"link_id": 39616,
+"extraction_id": 11018,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11018.b210": {
+"link_id": 37733,
+"extraction_id": 11018,
+"retired": true,
+"dry_run": false
+},
+"a11018.b210": {
+"link_id": 39617,
+"extraction_id": 11018,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11018.A-NOSIGHT": {
+"link_id": 37734,
+"extraction_id": 11018,
+"retired": true,
+"dry_run": false
+},
+"a11018.A-NOSIGHT": {
+"link_id": 39618,
+"extraction_id": 11018,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11019.BLIND": {
+"link_id": 37735,
+"extraction_id": 11019,
+"retired": true,
+"dry_run": false
+},
+"a11019.BLIND": {
+"link_id": 39619,
+"extraction_id": 11019,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11019.b210": {
+"link_id": 37736,
+"extraction_id": 11019,
+"retired": true,
+"dry_run": false
+},
+"a11019.b210": {
+"link_id": 39620,
+"extraction_id": 11019,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11019.A-NOSIGHT": {
+"link_id": 37737,
+"extraction_id": 11019,
+"retired": true,
+"dry_run": false
+},
+"a11019.A-NOSIGHT": {
+"link_id": 39621,
+"extraction_id": 11019,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11043.BLIND": {
+"link_id": 37839,
+"extraction_id": 11043,
+"retired": true,
+"dry_run": false
+},
+"a11043.BLIND": {
+"link_id": 39622,
+"extraction_id": 11043,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11043.b210": {
+"link_id": 37840,
+"extraction_id": 11043,
+"retired": true,
+"dry_run": false
+},
+"a11043.b210": {
+"link_id": 39623,
+"extraction_id": 11043,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"r11043.A-NOSIGHT": {
+"link_id": 37841,
+"extraction_id": 11043,
+"retired": true,
+"dry_run": false
+},
+"a11043.A-NOSIGHT": {
+"link_id": 39624,
+"extraction_id": 11043,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"a11043.DEAFBLIND": {
+"link_id": 39625,
+"extraction_id": 11043,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"r10925.b250–b279": {
+"link_id": 37342,
+"extraction_id": 10925,
+"retired": true,
+"dry_run": false
+},
+"a10925.b250–b279": {
+"link_id": 39626,
+"extraction_id": 10925,
+"lens": "icf_code",
+"code": "b250–b279",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"dry_run": false
+},
+"r10926.b250–b279": {
+"link_id": 37343,
+"extraction_id": 10926,
+"retired": true,
+"dry_run": false
+},
+"a10926.b250–b279": {
+"link_id": 39627,
+"extraction_id": 10926,
+"lens": "icf_code",
+"code": "b250–b279",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [],
+"dry_run": false
+},
+"p11405": {
+"extraction_id": 11405,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11421": {
+"extraction_id": 11421,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11422": {
+"extraction_id": 11422,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11423": {
+"extraction_id": 11423,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11430": {
+"extraction_id": 11430,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11441": {
+"extraction_id": 11441,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11442": {
+"extraction_id": 11442,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11420": {
+"extraction_id": 11420,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11429": {
+"extraction_id": 11429,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11406": {
+"extraction_id": 11406,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11013": {
+"extraction_id": 11013,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11014": {
+"extraction_id": 11014,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11015": {
+"extraction_id": 11015,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11016": {
+"extraction_id": 11016,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11017": {
+"extraction_id": 11017,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11018": {
+"extraction_id": 11018,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11019": {
+"extraction_id": 11019,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p11043": {
+"extraction_id": 11043,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p10925": {
+"extraction_id": 10925,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p10926": {
+"extraction_id": 10926,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"m986": {
+"table": "evidence_population_match",
+"match_id": "session_2026-09-16-resea-REF-00986-MOB",
+"was": {
+"mismatch_note": null
+},
+"now": {
+"mismatch_note": "Ten able-bodied people who had trained one week before, not wheelchair users. The authors name this as a limitation. They cite an earlier study in which the force in the shoulder joint did not differ between able-bodied people and people with paraplegia, and was higher in people with tetraplegia."
+},
+"dry_run": false
+},
+"l1573": {
+"table": "extraction_relations",
+"relation_id": 1573,
+"was": {
+"to_label": "a slope pushed up over a longer time"
+},
+"now": {
+"to_label": "high force of one shoulder muscle over a longer time"
+},
+"dry_run": false
+},
+"s11419": {
+"table": "source_value_extractions",
+"extraction_id": 11419,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+},
+"dry_run": false
+},
+"s11420": {
+"table": "source_value_extractions",
+"extraction_id": 11420,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; which places these are is not said; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; which places these are is not said; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+},
+"dry_run": false
+},
+"s11421": {
+"table": "source_value_extractions",
+"extraction_id": 11421,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3); such designs are to be promoted, not required; either this or information in advance"
+},
+"dry_run": false
+},
+"s11422": {
+"table": "source_value_extractions",
+"extraction_id": 11422,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3); such designs are to be promoted, not required; either this or control of the stimuli"
+},
+"dry_run": false
+},
+"s11423": {
+"table": "source_value_extractions",
+"extraction_id": 11423,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; stimuli such as light, sound or movement, as far as possible; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; stimuli such as light, sound or movement, as far as possible; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3); where the activities of daily life are carried out"
+},
+"dry_run": false
+},
+"s11424": {
+"table": "source_value_extractions",
+"extraction_id": 11424,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; for disabled people who need such a person to use the services there; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; for disabled people who need such a person to use the services there; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+},
+"dry_run": false
+},
+"s11426": {
+"table": "source_value_extractions",
+"extraction_id": 11426,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; buildings within the scope of the building code; an old building that is left as it is owes nothing"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; buildings within the scope of the building code"
+},
+"dry_run": false
+},
+"s11463": {
+"table": "source_value_extractions",
+"extraction_id": 11463,
+"was": {
+"setting": "any building or street already built; guide of the Spanish movement of people with intellectual or developmental disabilities (2018); a method, not a rule; what a team should judge, beside coming in, being received and using the toilet"
+},
+"now": {
+"setting": "any building or street already built; guide of the Spanish movement of people with intellectual or developmental disabilities (2018); a method, not a rule; a use the guide finds it interesting to think of including in what a team judges, beside coming in, being received and using the toilet"
+},
+"dry_run": false
+},
+"e11454": {
+"extraction_id": 11454,
+"field": "echo_of",
+"old": null,
+"new": "Belinchón y cols., 2014",
+"changed": true,
+"dry_run": false
+},
+"rr11454": {
+"extraction_id": 11454,
+"field": "root_ref_id",
+"old": "REF-01273",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"rt11454": {
+"extraction_id": 11454,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"e11455": {
+"extraction_id": 11455,
+"field": "echo_of",
+"old": null,
+"new": "Belinchón y cols., 2014",
+"changed": true,
+"dry_run": false
+},
+"rr11455": {
+"extraction_id": 11455,
+"field": "root_ref_id",
+"old": "REF-01273",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"rt11455": {
+"extraction_id": 11455,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"GAP-1365": {
+"table": "gaps",
+"gap_id": "GAP-1365",
+"was": {
+"description": "National rules of Spain that the sources held lean on and that are not held: the royal decree 193/2023 on goods and services open to the public; the royal decree 1544/2007 on transport; the law 11/2023; the support paper DA DB-SUA/2 on existing buildings, whose version of December 2015 was fetched on 2026-12-27 and whose version of 29 June 2018 is the current one; the standards UNE 153101 on easy reading, UNE-ISO 24495-1 on clear language, UNE 170001 and UNE 170002. The rules of the regions were not searched. The catalogue of pictograms for signs that the decree 707/2026 orders is due by September 2029."
+},
+"now": {
+"description": "National rules of Spain that the sources held lean on and that are not held: the royal decree 193/2023 on goods and services open to the public; the royal decree 1544/2007 on transport; the law 11/2023; the support paper DA DB-SUA/2 on existing buildings, whose version of December 2015 was fetched on 2026-12-27 and whose version of 29 June 2018 is the current one; the standards UNE 153101 on easy reading, UNE-ISO 24495-1 on clear language, UNE 170001 and UNE 170002. The rules of the regions were not searched. The decree 707/2026 (second additional provision) has a working group propose a catalogue of pictograms for signs within three years of publication, so by September 2029; the ministry is then to approve it."
+},
+"dry_run": false
+},
+"GAP-1366": {
+"table": "gaps",
+"gap_id": "GAP-1366",
+"was": {
+"description": "A team of people with intellectual disability proposes a green mark on the way in and a red one on the way out of a museum (REF-01273, page 119). Whether people who do not tell red from green, or people with low vision, can use such a mark is not said, and no source held was looked up for it. Another sign beside the colour (a word, an arrow, a shape) is not proposed there."
+},
+"now": {
+"description": "A team of people with intellectual disability proposes a green mark on the way in and a red one on the way out of a museum (REF-01273, page 119). Whether people who do not tell red from green, or people with low vision, can use such a mark is not said there. Sources held speak against colour by itself: REF-00992 asks that red and green not be used together to show on and off (row 2134), REF-01069 says that people who do not tell red from green see red as dark grey (row 5829), REF-01207 asks that colours can be told apart by colour-blind people (row 4935). The team also proposes a notice of welcome over the way in (row 11491), so colour would not stand alone there; for the way out nothing beside the colour is proposed."
+},
+"dry_run": false
+},
+"GAP-1368": {
+"table": "gaps",
+"gap_id": "GAP-1368",
+"was": {
+"description": "Of what disabled people in Spain say themselves, two bodies are held: the guides of Plena inclusión (REF-01273) and of CERMI Madrid (REF-01029). Staged on 2026-12-27 and not judged: the guide of the organisation of the blind, ONCE (2003, 167 pages), the sizes for schools by COCEMFE, its demands on the building code (December 2025), the guide of the federation for brain injury, and papers of the deaf federation of Madrid. No page of a body of autistic people, and none of the occupational therapists' colleges, came up."
+},
+"now": {
+"description": "Of what disabled people in Spain say themselves, two bodies are held: the guides of Plena inclusión (REF-01273) and of CERMI Madrid (REF-01029). Staged on 2026-12-27 and not judged: the guide of the organisation of the blind, ONCE (2003, 167 pages), the sizes for schools by COCEMFE, its demands on the building code (December 2025), the guide of the federation for brain injury, and papers of the deaf federation of Madrid. No page of a body of autistic people, and none of the occupational therapists' colleges, came up; that does not show that there is none: Autismo España stood only as last words in a search for another body (search 739), and the colleges in one search full of words on bathrooms (search 743). Each is owed a search of its own."
+},
+"dry_run": false
+},
+"cand": {
+"candidate_id": "1010",
+"dry_run": false
+},
+"a4096": {
+"table": "term_aliases",
+"form_id": 4096,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+}
+}

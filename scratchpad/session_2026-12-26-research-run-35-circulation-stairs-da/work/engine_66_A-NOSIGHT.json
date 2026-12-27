@@ -1,0 +1,161 @@
+[
+ {
+  "value_min": null,
+  "value_max": 2.0,
+  "value_unit": "%",
+  "value_note": "composed from 3 of 4 governing claims: 1 state no parsable numeric bound ('une pente plus accentu\u00e9e que 1:20') and contribute to the cell's STATE but not to this interval; value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in %, the canonical unit of its kind, converted from the stated '%', 'rise:run ratio'",
+  "value_notations": [
+   {
+    "notation": "%",
+    "min": null,
+    "max": "2",
+    "min_mark": null,
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   },
+   {
+    "notation": "rise:run ratio",
+    "min": null,
+    "max": "1:50",
+    "min_mark": null,
+    "max_mark": "converted",
+    "stated": false,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-01134",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [
+   1102
+  ],
+  "parameter_id": 66,
+  "lens": {
+   "identity_code": null,
+   "icf_code": null,
+   "needs_code": "A-NOSIGHT"
+  },
+  "lens_key": "A-NOSIGHT",
+  "slug": "accessible-circulation-geometry",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "T2",
+  "governing_refs": [
+   "REF-01139",
+   "REF-01223",
+   "REF-01254"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cf",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [],
+  "n_findings_left_out": 0,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "3d4576a71d0157db9443d75b2927760b8a363077fdd43457a8ea653072206ec9",
+  "n_sources": 3,
+  "n_extractions_in_lens": 4,
+  "n_extractions_outside_lens": 77,
+  "unkeyed_models": [
+   "identity_code",
+   "icf_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01139",
+   "REF-01223",
+   "REF-01254"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [
+   {
+    "gate_id": 34,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "A level way is better still: the guide by five Belgian associations behind this figure asks for that first, and gives 2 percent as the ideal only where a difference in height has to be taken up. It asks for level floors with people in mind who walk with a stick, crutches or a frame, but the reason it gives is the danger of steps, not of slopes. A German report on homes, in its list for people who walk with an aid, asks for at most 3 percent on the path to a home, with stretches of up to 6 percent if there is a level place after at most 10 m. A Norwegian test on a ramp outdoors, with nine rollator users among others, does not recommend slopes above 1:10. No study held tries a path as gentle as 2 or 3 percent with people who walk with difficulty."
+   },
+   {
+    "gate_id": 46,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "A level way is better still: the guide by five Belgian associations behind this figure asks for that first, and gives 2 percent as the ideal only where a difference in height has to be taken up. It has people with a visual impairment in mind as well as people who move with difficulty, but the danger it names for them is an unmarked step, not a slope. Criteria written in Qu\u00e9bec for people with a visual impairment allow up to 1:20 (5 percent) on the path to a building, and the handbook of the British organisation RNIB prefers the same where the way cannot be level. No study held asks what the slope of a path does to a person who sees little or nothing."
+   }
+  ],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [
+    "REF-01139",
+    "REF-01223",
+    "REF-01254"
+   ],
+   "co1": [],
+   "co2": [],
+   "downw": [
+    "REF-01139",
+    "REF-01223",
+    "REF-01254"
+   ],
+   "disc": [],
+   "rationale": "single evidence axis: clinical",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 401,
+  "convergence_id": 401,
+  "source_records": [
+   {
+    "ref_id": "REF-01139",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01223",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01254",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

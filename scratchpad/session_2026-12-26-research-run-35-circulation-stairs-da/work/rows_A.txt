@@ -1,0 +1,553 @@
+@a1 15 4.1.1
+Q Greb og kontakter placeret inden for rækkevidde
+C {th}; needs listed for people with a physical impairment who use no aid; the same is listed for people who use aids with and without wheels; no height given
+R {own}
+S T167 q § Greb og kontakter placeret inden for rækkevidde
+{F}
+{W}
+E Handles and switches placed within reach
+
+@a2 15 4.1.1
+Q Hvilemuligheder ved busstoppesteder samt med passende afstand på strækninger
+C {th}; needs listed for people with a physical impairment who use no aid, and again for those who use aids without wheels; no distance given here
+R {own}
+S T052 q § Hvilemuligheder ved busstoppesteder samt med passende afstand på strækninger
+{Fe}
+{N}
+E Places to rest at bus stops and at suitable distances along stretches
+
+@a3 16 4.1.1
+Q I nogle tilfælde kan det blive nødvendigt at indarbejde flere løsninger,|for eksempel ved placering af håndlister i begge sider af trapper.
+C {th}; people with a physical impairment who use no aid
+R {own}
+S T134 q § placering af håndlister i begge sider af trapper
+{F}
+E In some cases it may become necessary to include several solutions, as a single solution will not be able to cover the whole user group. There should also be focus on working out universal solutions that persons with reduced function or strength in one side of the body can use, for example by placing handrails on both sides of stairs.
+
+@a4 16 4.1.2
+Q Tilstrækkelig plads til manøvrering af hjælpemidler på hjul ved retningsskrift på gangbaner
+C {th}; needs listed for people who use aids on wheels; no measure given
+R {own}
+S T048 q § Tilstrækkelig plads til manøvrering af hjælpemidler på hjul
+{W}
+E Sufficient space for manoeuvring aids on wheels at changes of direction on walking zones
+
+@a5 16 4.1.2
+Q Der bør altid etableres ramper eller anden mulighed for niveaufri adgang.
+C {th}; people who use aids on wheels
+R {own}
+S T140 q § ramper eller anden mulighed for niveaufri adgang
+{W}
+E Ramps or another possibility of step-free access should always be provided.
+
+@a6 17 4.2.1
+Q Tydelig adskillelse mellem fodgængere og kørende trafik, både med visuel kontrast og taktil markering (for eksempel kantstensopspring)
+C {th}; needs listed for people with a visual impairment
+R {own}
+S T332 q § Tydelig adskillelse mellem fodgængere og kørende trafik
+{V}
+E Clear separation between pedestrians and vehicle traffic, both with visual contrast and tactile marking (for example a kerb upstand)
+
+@a7 17 4.2.1
+Q Greb og kontakter udformes og placeres, så de kan bruges uden synssansen
+C {th}; needs listed for people with a visual impairment
+R {own}
+S T471 q § Greb og kontakter udformes og placeres, så de kan bruges uden synssansen
+{V}
+E Handles and switches are designed and placed so that they can be used without the sense of sight
+
+@a8 18 4.2.1
+Q Fortove, der forløber i en svag kurve, er et problem. Det er lettere at færdes i helt rette linjer.
+C {th}; people who are blind or have very low vision and find their way with a cane
+R {fi}
+S T232 q § Fortove, der forløber i en svag kurve, er et problem
+{V}
+H a straight way § Fortove, der forløber i en svag kurve, er et problem. § unnamed § unnamed
+E Footways that run in a slight curve are a problem. It is easier to move about in completely straight lines.
+
+@a9 19 4.2.2
+Q Tydelig, velbelyst skiltning, da visuel information er særlig vigtig for døve og hørehæmmede
+C {th}; needs listed for deaf and hard-of-hearing people
+R {own}
+S T511 q § Tydelig, velbelyst skiltning
+{D}
+E Clear, well-lit signs, as visual information is especially important for deaf and hard-of-hearing people
+
+@a10 19 4.2.2
+Q Generelt god belysning, så kommunikation med tegnsprog er muligt
+C {th}; no light level is given
+R {own}
+S T460 q § god belysning, så kommunikation med tegnsprog er muligt
+{D}
+E Generally good lighting, so that communication in sign language is possible
+
+@a11 19 4.2.2
+Q Tilstrækkelige brede gangarealer, så personer kan stå/gå ved siden af hinanden og benytte tegnsprog
+C {th}; no width is given
+R {own}
+S T542 q § Tilstrækkelige brede gangarealer
+{D}
+E Walking areas wide enough for persons to stand or walk beside each other and use sign language
+
+@a12 19 4.2.2
+Q Lydinformation suppleres med visuel information
+C {th}; needs listed for deaf and hard-of-hearing people
+R {own}
+S T128 q § Lydinformation suppleres med visuel information
+{D}
+E Sound information is supplemented by visual information
+
+@a13 19 4.2.2
+Q Begrænsning af baggrunds lyd, så samtale er mulig
+C {th}; needs listed for deaf and hard-of-hearing people; for example where a stage is placed in a public space
+R {own}
+S T535 q § Begrænsning af baggrunds lyd, så samtale er mulig
+{D}
+E Limiting background sound, so that conversation is possible
+
+@a14 19 4.2.3
+Q Betjening af trykknapper og lignende kan ske uden brug af hånden
+C {th}; needs listed for people with another sensory impairment
+R {own}
+S T167 q § uden brug af hånden
+L LMB d440 A-PRECISION § c § uden brug af hånden § A button that needs no hand serves people whose hands cannot press it
+{T}
+E Push buttons and the like can be operated without using the hand
+
+@a15 20 4.2.3
+Q Der bør benyttes materialer, som har lav varmeledningsevne, for eksempel træ, plast eller komposit.
+C {th}; surfaces that hands touch
+R {own}
+S T165 q § materialer, som har lav varmeledningsevne
+{T}
+E Materials with low thermal conductivity should be used, for example wood, plastic or composite.
+
+@a16 20 4.2.3
+Q For personer med sansemæssig følsomhed er det vigtigt at skabe rolige omgivelser uden for meget information.
+C {th}; people with sensory sensitivity
+R {own}
+S T535 q § rolige omgivelser uden for meget information
+L NDV - A-STIMULUS § n § personer med sansemæssig følsomhed
+E For persons with sensory sensitivity it is important to create calm surroundings without too much information.
+
+@a17 20 4.3.1
+Q Overskuelig og let forståelig indretning af færdselsarealer|Intuitive ruter
+C {th}; needs listed for people with a cognitive impairment
+R {own}
+S T232 q § Ensartet og genkendelig udformning af trafikale løsninger
+{C}
+E Clear and easily understood layout of traffic areas; uniform and recognisable design of traffic solutions; intuitive routes
+
+@a18 20 4.3.1
+Q Letlæselig skiltning, bl.a. med piktogrammer og symboler i stedet for tekst
+C {th}; needs listed for people with a cognitive impairment, children who cannot read and people who do not understand Danish among them
+R {own}
+S T019 q § piktogrammer og symboler i stedet for tekst
+{C}
+E Easily read signs, with pictograms and symbols instead of text among other things
+
+@a19 20 4.3.1
+Q Ved plads- og parkprojekter bør der indtænkes mulighed for ophold i rolige omgivelser,|små nicher.
+C {th}; squares and parks
+R {own}
+S T535 q § bænke placeres væk fra åbne pladser i små nicher
+{C}
+L NDV - A-STIMULUS § c § uden for mange stimuli § Too many stimuli are what the calm place is to keep out § REF-01270
+E Projects for squares and parks should include the possibility of staying in calm surroundings without too many stimuli; for example, benches can be placed away from open squares in small niches.
+
+@a20 20 4.3.1
+Q Undgå blinkende lys
+C {th}; needs listed for people with a cognitive impairment
+R {own}
+S T162 q § Undgå blinkende lys
+{C}
+E Avoid flashing lights
+
+@a21 21 4.4.1
+Q Undgå eller reducér brugen af beplantning, der afgiver pollen
+C {th}; needs listed for people with asthma or allergy
+R {own}
+S T331 q § Undgå eller reducér brugen af beplantning, der afgiver pollen
+{L}
+E Avoid or reduce the use of planting that gives off pollen
+
+@a22 21 4.4.1
+Q Undgå, at hvilemuligheder placeres tæt op ad stærkt duftende planter
+C {th}; needs listed for people with asthma or allergy
+R {own}
+S T231 q § stærkt duftende planter
+{L}
+E Avoid placing places to rest close up against strongly scented plants
+
+@a23 21 4.6
+Q Modsat giver taktile elementer en ujævn belægning for dårligt gående,|brugere, der bruger hjælpemidler på hjul.
+C {th}; the handbook on needs that pull against each other: blind people need studs, bars and kerbs
+R {fi}
+S T010 q § giver taktile elementer en ujævn belægning for dårligt gående
+L MOB d450 A-STABLE § n § dårligt gående
+L - d465 - § n § brugere, der bruger hjælpemidler på hjul
+L PAIN b280 - § c § personer med gigt i fødderne § Arthritis in the feet makes uneven paving painful to walk on
+H a paving that is even for people who walk badly § Modsat giver taktile elementer en ujævn belægning for dårligt gående § unnamed § unnamed
+E On the other hand, tactile elements give an uneven paving for people who walk badly, persons with arthritis in the feet and users who use aids on wheels.
+
+@a24 21 4.6
+Q Bare et lille kantstensopspring kan betyde en stor barriere for kørestolsbrugere eller personer, der bruger rollator.
+C {th}; no height is tied to it
+R {fi}
+S P49 q § et lille kantstensopspring kan betyde en stor barriere
+L MOB d465 A-REACH § n § kørestolsbrugere
+H a way without a kerb to cross § Bare et lille kantstensopspring kan betyde en stor barriere § unnamed § unnamed
+E Even a small kerb upstand can mean a great barrier for wheelchair users or persons who use a rollator.
+
+@a25 13 3.3
+Q Dette bør ske ved – før etablering –|der er repræsentative for brugergrupperne.
+C a solution in the street other than the one the handbook recommends; a group of at least 10 and preferably 20 to 30 test persons with different impairments; advice, not a rule
+R {own}
+S T521 q § en afprøvning i 1:1 af den nye løsning med et passende antal testpersoner
+L MOB - - § c § mennesker med forskellige funktionsnedsættelser § The group is to hold people with different impairments
+L BLIND - - § c § mennesker med forskellige funktionsnedsættelser § The group is to hold people with different impairments
+L ID - - § c § mennesker med forskellige funktionsnedsættelser § The group is to hold people with different impairments
+E This should be done by carrying out, before it is built, a trial at full scale (1:1) of the new solution with a suitable number of test persons who are representative of the user groups.
+
+@b1 26 5.2
+Q Fodgængerområder anlægges som et sammenhængende og intuitivt net af jævne og trinfri gangbaner
+C {th}; footways, pedestrian streets, squares and paths; the section says it is for all groups of users
+R {own}
+S T048 q § sammenhængende og intuitivt net af jævne og trinfri gangbaner
+L MOB d465 A-REACH § c § trinfri gangbaner § A way without steps decides whether a wheelchair can pass § REF-01270
+L ID b164 A-PLAIN § c § intuitivt net § An intuitive net of ways helps people who find it hard to understand information § REF-01270
+E Pedestrian areas are laid out as a connected and intuitive net of even walking zones without steps
+
+@b2 26 5.2
+Q Det er vigtigt, at fodgængerområdets afslutning markeres tydeligt|belægningsskifte eller lignende.
+C {th}; where an area for people on foot ends
+R {own}
+S T217 q § fodgængerområdets afslutning markeres tydeligt både for seende og personer med synshandicap
+L BLIND b210 A-NOSIGHT § n § personer med synshandicap
+E It is important that the end of the pedestrian area is marked clearly both for sighted people and for persons with a visual impairment. This can be done with a kerb upstand, a clear change of paving or the like.
+
+@b3 28 5.3.1
+Q 1,8 meter Alle mødesituationer mellem forskellige typer fodgængere er mulige
+C {th}; walking zone of a footway; wider where very many people walk; all kinds of people on foot can meet and pass
+R {own}
+S P4 n § 1.8 § m § =
+{W}
+{N}
+E 1.8 metres: all meetings between different types of pedestrians are possible
+
+@b4 28 5.3.1
+Q 1,6 meter På stationsforpladser, hvor regelsættet TSI-PRM gælder
+C walking zone on the forecourt of a railway station where the European rail rule on access (TSI PRM) holds
+R c § ca § - § TSI-PRM (forordning (EU) nr. 1300/2014) § su § nd
+S P4 n § 1.6 § m § =
+{W}
+{N}
+E 1.6 metres on station forecourts where the TSI PRM rules apply
+
+@b5 28 5.3.1
+Q 1,5 meter Normal bredde af gangbane, der tillader de fleste almindelige mødesituationer
+C {th}; walking zone of a footway; wider where very many people walk; the usual width, for most meetings
+R {own}
+S P4 n § 1.5 § m § =
+{W}
+{N}
+E 1.5 metres: normal width of a walking zone, which allows most ordinary meetings
+
+@b6 28 5.3.1
+Q 1,3 meter Smalleste anbefalede gangbane ved lav trafik.|pr. 25 meter (DS/CEN/TR 17621)
+C {th}; narrowest walking zone recommended, where few people walk
+R {own}
+S P4 n § 1.3 § m § >= § § with passing places of 1.8 by 2.0 m every 25 m; at single points, for example beside a sign or an entrance step, 1.0 m
+{W}
+{N}
+E 1.3 metres: narrowest recommended walking zone with little traffic. Passing places of 1.8 x 2.0 metres should be put in every 25 metres (DS/CEN/TR 17621)
+
+@b7 28 5.3.1
+Q Der bør indlægges mødepladser på 1,8 x 2,0 meter pr. 25 meter (DS/CEN/TR 17621)
+C {th}; beside a walking zone of 1.3 m where few people walk; passing places of 1.8 by 2.0 m each
+R c § ca § - § DS/CEN/TR 17621 § su § nd
+S P65 n § 25 § m § =
+{W}
+{N}
+E Passing places of 1.8 x 2.0 metres should be put in every 25 metres (DS/CEN/TR 17621)
+
+@b8 28 5.3.1
+Q 1,0 meter Smalleste gangbane i punkter, dvs. ud for f.eks. et skilt eller en trappesten
+C {th}; walking zone at single points, for example beside a sign or an entrance step
+R {own}
+S P4 n § 1.0 § m § >=
+{W}
+{N}
+E 1.0 metre: narrowest walking zone at single points, i.e. beside for example a sign or an entrance step
+
+@b9 28 5.3.1
+Q Der bør være mindst ét sammenhængende jævnt belægningsbånd,|med en bredde på mindst 80 cm.
+C {th}; at least one band in the walking zone, not broken by rows of setts or other uneven paving
+R {own}
+S P145 n § 80 § cm § >=
+{W}
+{N}
+E There should be at least one continuous even band of paving, unbroken by rows of setts or other uneven paving, with a width of at least 80 cm.
+
+@b10 28 5.3.2
+Q Anbefalet maksimal længdehældning: 40 ‰ (1:25)
+C {th}; footways and walking zones; where hilly ground does not allow it, landings and benches to rest on, and signs to other routes; built ramps have a section of their own
+R {own}
+S P66 n § 1:25 § rise:run ratio § <=
+{We}
+{Fe}
+{N}
+E Recommended greatest slope along the way: 40 per thousand (1:25)
+
+@b11 28 5.3.2
+Q Anbefalet maksimalt tværfald: 20 ‰ (1:50)
+C {th}; footways and walking zones; more is allowed for up to 25 per thousand (1:40), with extra care that the whole slope stays usable
+R {own}
+S P34 n § 1:50 § rise:run ratio § <=
+{W}
+{F}
+{N}
+{V}
+E Recommended greatest cross slope: 20 per thousand (1:50)
+
+@b12 29 5.3.2
+Q Tværfaldet bør ikke overstige 25 ‰ (1:40).
+C {th}; footways and walking zones; the outer limit; the recommended greatest is 1:50
+R {own}
+S P34 n § 1:40 § rise:run ratio § <=
+{W}
+{F}
+{N}
+{V}
+E The cross slope should not exceed 25 per thousand (1:40).
+
+@b13 29 5.3.2
+Q Hvor det anbefalede længdefald ikke kan overholdes|alternative ruter.
+C {th}; footways in hilly places that exist already, steeper than 1:25
+R {own}
+S T052 q § hvilemuligheder i form af repos og bænke
+{Fe}
+{We}
+E Where the recommended slope along the way cannot be kept because of existing hilly terrain, possibilities to rest in the form of landings and benches should be included, and it should be considered whether signs to alternative routes are needed.
+
+@b14 29 5.3.3
+Q Gangbanen bør være jævn og skridhæmmende – også i regn- og snevejr.
+C {th}; walking zone of footways; no value of friction is given
+R {own}
+S T194 q § jævn og skridhæmmende
+S T263 q § skridhæmmende – også i regn- og snevejr
+{W}
+{F}
+{N}
+E The walking zone should be even and slip-resistant – also in rain and snow.
+
+@b15 29 5.3.3
+Q Jo flere fuger, jo mindre bør fugerne være.
+C {th}; walking zone of footways
+R {own}
+S T194 q § Jo flere fuger, jo mindre bør fugerne være
+{W}
+{N}
+E The more joints there are, the smaller the joints should be.
+
+@b16 29 5.3.3
+Q Leret grus til rekreative formål. Anbefales ikke på gangbaner, der skal bruges hele året.
+C {th}; paths for recreation may have clayey gravel; walking zones in use all the year not
+R {own}
+S T194 q § Anbefales ikke på gangbaner, der skal bruges hele året
+{W}
+{N}
+E Clayey gravel for recreational purposes. Not recommended on walking zones that are to be used all year round.
+
+@b17 29 5.3.3
+Q Brosten og chaussésten, der er stokhuggede i grad 2 eller 3 eller savede og jetbrændte. Fokus på lille fugebredde og opfyldning med fugemateriale.
+C {th}; stone paving that can be used on a walking zone with special care
+R {own}
+S T194 q § stokhuggede i grad 2 eller 3 eller savede og jetbrændte
+{W}
+{N}
+E Cobbles and setts that are bush-hammered to grade 2 or 3 or sawn and flamed. Focus on narrow joints and on filling with jointing material.
+
+@b18 29 5.3.4
+Q Gangbanen bør være afgrænset i begge sider med en tydelig taktil kant og visuel kontrast.
+C {th}; walking zone of footways; a kerb, guard, grass verge, water channel or other uneven paving can be the edge
+R {own}
+S T217 q § afgrænset i begge sider med en tydelig taktil kant og visuel kontrast
+{V}
+{D}
+{C}
+E The walking zone should be bounded on both sides by a clear tactile edge and visual contrast.
+
+@b19 30 5.3.4
+Q Afgrænsning i niveau med anden belægning f.eks. chaussésten eller brosten, bør være minimum 30 cm bred.
+C {th}; edge of a walking zone at the same level as the ground beside it, in another paving such as setts
+R {own}
+S P147 n § 30 § cm § >=
+{V}
+E A boundary at the same level in another paving, for example setts or cobbles, should be at least 30 cm wide.
+
+@b20 30 5.3.4
+Q Kantstensopspring bør være mindst 6 cm af hensyn til synshandicappede,|bør anvendes på strækninger.
+C {th}; kerb that bounds a walking zone; a higher kerb is safer and should be used along stretches
+R {own}
+S P49 n § 6 § cm § >=
+L BLIND b210 A-NOSIGHT § n § af hensyn til synshandicappede
+E Kerb upstands should be at least 6 cm for the sake of people with a visual impairment, but larger kerb upstands increase safety and should be used along stretches.
+
+@b21 30 5.3.4
+Q Hvis gangbanen grænser op mod en husfacade, bør det sikres, at denne friholdes for parkerede cykler, butikskilte mv.
+C {th}; walking zone that runs up to the front of a house
+R {own}
+S T237 q § friholdes for parkerede cykler, butikskilte mv.
+{V}
+E If the walking zone borders on the front of a house, it should be ensured that this is kept free of parked bicycles, shop signs etc.
+
+@b22 30 5.3.5
+Q Når fliserne ligger på langs af gangretningen|mod de anbefalede 80 cm.
+C {th}; the Copenhagen footway: concrete slabs in rows between rows of setts, where the slabs lie along the way and setts bound both sides
+R {fi}
+S P145 n § 62.5 § cm § =
+L MOB d465 A-REACH § n § personer, der bruger hjælpemidler på hjul
+H an even band of 80 cm § bredden af det sammenhængende jævne areal i fortovet kun er 62,5 cm mod de anbefalede 80 cm § unnamed § unnamed
+E When the slabs lie along the direction of walking (that is, the narrow side of the slab lies across the direction of walking) and the whole walking zone is bounded by setts on both sides, it can cause difficulties for persons who use aids on wheels. This is because the width of the continuous even area in the footway is only 62.5 cm against the recommended 80 cm.
+
+@b23 32 5.3.6
+Q Løsningen bør kun anvendes ved lille trafik eller meget snævre pladsforhold.
+C {th}; path divided between people on foot and cyclists at one level
+R {own}
+S T332 q § kun anvendes ved lille trafik eller meget snævre pladsforhold
+{V}
+{D}
+{C}
+E The solution should only be used where there is little traffic or very little room.
+
+@b24 32 5.3.6
+Q Håndbogen om ”Tværprofiler i byer” tillader|jf. figur 5.5.
+C {th}; walking part of a path shared with a cycle track at one level; what another handbook allows; whether it can be wider should always be considered; the strip that divides the two comes on top
+R f § ca § - § Vejregelhåndbog Tværprofiler i byer § su § nd
+S P4 n § 1.0 § m § >=
+{V}
+{D}
+{C}
+E The handbook "Cross-sections in towns" allows a width of pedestrian areas down to 1.0 metre on divided paths. It should however always be considered whether the walking zone can be wider, cf. figure 5.5.
+
+@b25 32 5.3.6
+Q bør afgrænsningen mellem gang- og cykeldel være mindst 30 cm bred og bestå af et tydeligt taktilt materiale
+C {th}; strip between the walking and the cycling part of a divided path; it comes on top of the widths of the two parts
+R {own}
+S P147 n § 30 § cm § >=
+{V}
+{D}
+E the boundary between the walking part and the cycling part should be at least 30 cm wide and consist of a clearly tactile material
+
+@b26 32 5.3.6
+Q Den taktile adskillelse mellem gang- og cykeldel bør ikke bruges som naturlig ledelinje|svinger ud i cyklisten.
+C {th}; divided path; a natural or special guide line in the middle or at the back of the walking part is asked for instead
+R {fi}
+S T217 q § bør ikke bruges som naturlig ledelinje
+{V}
+H a guide line in the middle or at the back of the walking part § med risiko for at mobility stokken svinger ud i cyklisten § unnamed § unnamed
+E The tactile separation between the walking part and the cycling part should not be used as a natural guide line, as the person with a visual impairment comes too close to the cyclists, with the risk that the mobility cane swings out into the cyclist.
+
+@b27 32 5.3.6
+Q Fællesstier, hvor fodgængere og cyklister deler areal, bør undgås,|kognitiv funktionsnedsættelse.
+C {th}; paths where people on foot and cyclists use the same area with no division
+R {fi}
+S T332 q § Fællesstier, hvor fodgængere og cyklister deler areal, bør undgås
+L BLIND b210 A-NOSIGHT § n § synshandicappede
+{C}
+H a path of one's own for people on foot § bør undgås, da de er utrygge § unnamed § unnamed
+E Shared paths, where pedestrians and cyclists share the area, should be avoided, as they feel unsafe for, among others, people with a visual impairment and persons with a cognitive impairment.
+
+@b28 32 5.3.6
+Q Delte stier og fællesstier kan være utrygge for døve og hørehæmmede, da de ikke kan høre, når der kommer en cykel.
+C {th}; paths divided at one level or shared between people on foot and cyclists
+R {fi}
+S T332 q § utrygge for døve og hørehæmmede
+L DEAF b230 A-NOSOUND § n § døve og hørehæmmede
+H a path of one's own for people on foot § Delte stier og fællesstier kan være utrygge for døve og hørehæmmede § unnamed § unnamed
+E Divided paths and shared paths can feel unsafe for deaf and hard-of-hearing people, as they cannot hear when a bicycle is coming.
+
+@b29 33 5.3.7
+Q Personer med fysisk funktionsnedsættelse kan opleve forbedret tilgængelighed|kognitiv funktionsnedsættelse.
+C {th}; shared space
+R {fi}
+S T604 q § de samme byrum kan give problemer for synshandicappede, hørehæmmede og personer med kognitiv funktionsnedsættelse
+L BLIND b210 A-NOSIGHT § n § synshandicappede
+L DEAF b230 A-NOSOUND § n § hørehæmmede
+L ID b164 A-PLAIN § n § personer med kognitiv funktionsnedsættelse
+H a street where people on foot are kept apart § de samme byrum kan give problemer for synshandicappede, hørehæmmede § unnamed § unnamed
+E Persons with a physical impairment may experience improved accessibility and benefit from the continuous and level surfaces of shared-space areas, while the same areas can cause problems for people with a visual impairment, hard-of-hearing people and persons with a cognitive impairment.
+
+@b30 33 5.3.7
+Q Vælges en løsning med shared space, er det vigtigt, at en del af gaderummet er udformet som safe space, hvor fodgængere kun sjældent vil møde kørende trafik.
+C {th}; shared space
+R {own}
+S T604 q § en del af gaderummet er udformet som safe space
+{V}
+{D}
+{C}
+E If a solution with shared space is chosen, it is important that part of the street is designed as a safe space, where pedestrians will only seldom meet vehicle traffic.
+
+@b31 33 5.3.7
+Q Dansk Blindesamfund anbefaler generelt ikke shared space løsninger.|fra safe space.
+C shared space; the handbook reports what the Danish Association of the Blind recommends
+R f § ca § - § Dansk Blindesamfund § su § nd
+S T604 q § Dansk Blindesamfund anbefaler generelt ikke shared space løsninger
+S T010 q § særlig ledelinje i safe space kombineret med steler og andet inventar
+L BLIND b210 A-NOSIGHT § c § Dansk Blindesamfund § It is what the association of blind people asks for § REF-01270
+E The Danish Association of the Blind does not generally recommend shared-space solutions. If they are built all the same, it recommends a solution with a special guide line in the safe space combined with bollards and other furniture that physically separate the vehicle traffic from the safe space.
+
+@b32 34 5.3.7
+Q 6) Gangarealerne til bebyggelsen skal anlægges med markant taktil adskillelse til andre trafikformer.
+C walking areas that lead to buildings, on the plot of the building; the Danish building regulations BR18, section 49(2), quoted in the handbook
+R f § ca § REF-01041 § BEK nr. 1399 af 12/12/2019 (BR18) (§49 stk. 2) § su § nd
+S T332 q § markant taktil adskillelse til andre trafikformer
+{V}
+{D}
+E 6) The walking areas to the buildings must be laid out with a marked tactile separation from other forms of traffic.
+
+@b33 34 5.3.8
+Q Kanten mellem de to zoner kan udformes i ujævn belægning, som kan benyttes som naturlig ledelinje.
+C {th}; pedestrian streets split into a walking zone and a zone for shops
+R {own}
+S T217 q § ujævn belægning, som kan benyttes som naturlig ledelinje
+{V}
+E The edge between the two zones can be made in uneven paving, which can be used as a natural guide line.
+
+@b34 34 5.3.9
+Q Inventar der opstilles af butiksejere og andre private interessenter,|udført jf. anbefalingerne.
+C {th}; clothes rails, sandwich boards, chairs and tables put out on a footway that otherwise keeps to the handbook
+R {fi}
+S T237 q § kan nedsætte tilgængeligheden på et fortov
+{W}
+{V}
+H a walking zone kept free § kan nedsætte tilgængeligheden på et fortov § unnamed § unnamed
+E Furniture put out by shop owners and other private parties, for example clothes rails, sandwich boards and chairs and tables for serving outdoors, can reduce accessibility on a footway that is otherwise made according to the recommendations.
+
+@b35 34 5.3.9
+Q sikres en frihøjde på minimum 2,5 meter over længere sammenhængende stræk og minimum 2,2 meter ved kortere strækninger for eksempel skilte.
+C {th}; under traffic signs, advertising signs, plants and the like
+R {own}
+S P11 n § 2.5 § m § >= § § over longer unbroken stretches; at shorter ones, for example a sign, 2.2 m
+S P11 n § 2.2 § m § >= § § over shorter stretches, for example a sign; over longer ones 2.5 m
+{V}
+{F}
+E a clear height of at least 2.5 metres is ensured over longer continuous stretches and at least 2.2 metres over shorter stretches, for example signs.
+
+@b36 35 5.3.9
+Q Placeres tavler over fortov eller cykelsti,|over cykelsti.
+C signs over a footway or cycle track or where people often walk; the order on the use of road markings, section 26(3), quoted in the handbook
+R f § ca § - § BEK nr. 426 af 13/04/2023 (§26 stk. 3) § su § nd
+S P11 n § 2.2 § m § >= § § over a footway; from the paving to the lower edge of the sign
+{V}
+{F}
+E If signs are placed over a footway or cycle track, or where pedestrians often move, the distance from the paving to the lower edge of the sign must be at least 2.2 m over a footway and at least 2.3 m over a cycle track.
+
+@b38 35 5.3.10
+Q Vandrender langs gangbaner bør som udgangspunkt ikke benyttes som ledelinjer.
+C {th}; open channels for water along a walking zone, because they often lie close to traffic and hold water and dirt; some linear drains can be used according to the Danish Association of the Blind
+R {own}
+S T217 q § bør som udgangspunkt ikke benyttes som ledelinjer
+{V}
+E Water channels along walking zones should as a starting point not be used as guide lines.

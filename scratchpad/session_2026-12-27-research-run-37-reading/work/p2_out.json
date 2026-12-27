@@ -1,0 +1,258 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-37-reading/work/p2.json",
+ "rows": [
+  {
+   "id": 11569,
+   "ok": true
+  },
+  {
+   "id": 11570,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting extends the plain 45 cm to indoors, but for indoor stairs the handbook asks for at least 45 cm (4.2.1, p. 37: \"Se prolongarán un mínimo de 45 cm\"), turned down to the floor or run to the wall. The difference is not named.",
+     "correct": "handrail of a stair or ramp, outdoors and indoors; it must not reach out across the way of others, and it turns down to the floor; for stairs indoors the handbook asks for at least 45 cm, down to the floor or to the wall; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 11571,
+   "ok": true
+  },
+  {
+   "id": 11572,
+   "ok": true
+  },
+  {
+   "id": 11573,
+   "ok": true
+  },
+  {
+   "id": 11574,
+   "ok": true
+  },
+  {
+   "id": 11575,
+   "ok": true
+  },
+  {
+   "id": 11576,
+   "ok": true
+  },
+  {
+   "id": 11577,
+   "ok": true
+  },
+  {
+   "id": 11578,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The condition is missing: protection is asked only where the headroom of 220 cm under the stair is not kept (\"en caso contrario\").",
+     "correct": "streets and squares outdoors; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody; asked indoors and of escalators too; where the clear height under the stair is less than 220 cm"
+    }
+   ]
+  },
+  {
+   "id": 11579,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The condition is missing: the alternative stair is asked only where the ramp overcomes more than 360 cm.",
+     "correct": "ramps that overcome a level difference of more than 360 cm, outdoors and indoors; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 11580,
+   "ok": true
+  },
+  {
+   "id": 11581,
+   "ok": true
+  },
+  {
+   "id": 11582,
+   "ok": true
+  },
+  {
+   "id": 11583,
+   "ok": true
+  },
+  {
+   "id": 11584,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The buttons outside are \"on the right of the door\" everywhere only in the outdoor chapter; indoors and in stations two or more lifts have them between the lifts (pp. 38, 92).",
+     "correct": "buttons inside a lift car; the buttons outside, on the right of the door (between the lifts where there are two or more, indoors and in stations), have the same height; outdoors, indoors and in stations; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 11585,
+   "ok": true
+  },
+  {
+   "id": 11586,
+   "ok": true
+  },
+  {
+   "id": 11587,
+   "ok": true
+  },
+  {
+   "id": 11588,
+   "ok": true
+  },
+  {
+   "id": 11589,
+   "ok": true
+  },
+  {
+   "id": 11590,
+   "ok": true
+  },
+  {
+   "id": 11591,
+   "ok": true
+  },
+  {
+   "id": 11592,
+   "ok": true
+  },
+  {
+   "id": 11593,
+   "ok": true
+  },
+  {
+   "id": 11594,
+   "ok": true
+  },
+  {
+   "id": 11595,
+   "ok": true
+  },
+  {
+   "id": 11596,
+   "ok": true
+  },
+  {
+   "id": 11597,
+   "ok": true
+  },
+  {
+   "id": 11598,
+   "ok": true
+  },
+  {
+   "id": 11599,
+   "ok": true
+  },
+  {
+   "id": 11600,
+   "ok": true
+  },
+  {
+   "id": 11601,
+   "ok": true
+  },
+  {
+   "id": 11602,
+   "ok": true
+  },
+  {
+   "id": 11603,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The words kept as the value report a shortcoming of smell as a guide (\"se satura fácilmente y su poder orientador es limitado\"); they ask for nothing. The claim is the advice that follows (few species, well chosen).",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 11604,
+   "ok": true
+  },
+  {
+   "id": 11605,
+   "ok": true
+  },
+  {
+   "id": 11606,
+   "ok": true
+  },
+  {
+   "id": 11607,
+   "ok": true
+  },
+  {
+   "id": 11608,
+   "ok": true
+  },
+  {
+   "id": 11609,
+   "ok": true
+  },
+  {
+   "id": 11610,
+   "ok": true
+  },
+  {
+   "id": 11611,
+   "ok": true
+  },
+  {
+   "id": 11612,
+   "ok": true
+  },
+  {
+   "id": 11613,
+   "ok": true
+  },
+  {
+   "id": 11614,
+   "ok": true
+  },
+  {
+   "id": 11615,
+   "ok": true
+  },
+  {
+   "id": 11616,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.8 Carriles bici",
+   "page": 65,
+   "quote": "Se debe normalizar dicha diferenciación táctil (pavimento de textura muy diferente) y visual (color rojo) en contraste con el resto del pavimento",
+   "what": "cycle track told apart by texture and red colour: the favourable side of the harm finding on green (row 11587)"
+  },
+  {
+   "clause": "3.1 Zanjas",
+   "page": 75,
+   "quote": "sería conveniente que se cubriesen totalmente con elementos antideslizantes, dado el excesivo peligro que suponen",
+   "what": "open trenches and drains: excessive danger; cover them wholly or fence them (harm)"
+  },
+  {
+   "clause": "2.1 Parterres y zonas florales",
+   "page": 79,
+   "quote": "dispuestos a una altura entre 12 y 25 cm, excepto en las zonas de acceso",
+   "what": "height of the continuous edging of planted areas, 12 to 25 cm"
+  },
+  {
+   "clause": "3.3 Localización de los elementos objeto de atención",
+   "page": 82,
+   "quote": "Esta apertura debe tener una anchura entre 80 y 100 cm para una aproximación cómoda al elemento.",
+   "what": "opening in the path edging, 80 to 100 cm wide, to come up to a thing to touch or look at"
+  }
+ ]
+}

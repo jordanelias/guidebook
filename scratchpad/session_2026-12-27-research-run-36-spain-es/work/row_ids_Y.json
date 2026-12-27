@@ -1,0 +1,178 @@
+{
+"y1": {
+"extraction_id": 11503,
+"ref_id": "REF-01272",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39534,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39535,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39536,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "se priorizarán aquellas con mayor tránsito",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"y1.en": {
+"translation_id": 7003,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y2": {
+"extraction_id": 11504,
+"ref_id": "REF-01272",
+"parameter_id": null,
+"provision_term_id": "TERM-621",
+"lens": [
+{
+"link_id": 39537,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39538,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39539,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "deberá adaptarse si las dificultades cognitivas cursan con otro tipo de dificultades físicas o sensoriales",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"y2.en": {
+"translation_id": 7004,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y3": {
+"extraction_id": 11505,
+"ref_id": "REF-01272",
+"parameter_id": null,
+"provision_term_id": "TERM-622",
+"lens": [
+{
+"link_id": 39540,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39541,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39542,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "una persona de apoyo de su elección",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"y3.en": {
+"translation_id": 7005,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y4": {
+"extraction_id": 11506,
+"ref_id": "REF-01272",
+"parameter_id": null,
+"provision_term_id": "TERM-621",
+"lens": [
+{
+"link_id": 39543,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39544,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39545,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "contenido en materia de accesibilidad universal y ajustes razonables",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"y4.en": {
+"translation_id": 7006,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

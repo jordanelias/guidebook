@@ -1,0 +1,263 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-37-reading/work/p3.json",
+ "rows": [
+  {
+   "id": 11617,
+   "ok": true
+  },
+  {
+   "id": 11618,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting describes the alternative opening of row 11619. The words 'deben evitarse' are about the revolving doors, turnstiles and barriers themselves; as written the row reads as if the opening were to be avoided.",
+     "correct": "public building; revolving doors, turnstiles, barriers and other entry control, at the way in; where they exist, an opening beside them; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 11619,
+   "ok": true
+  },
+  {
+   "id": 11620,
+   "ok": true
+  },
+  {
+   "id": 11621,
+   "ok": true
+  },
+  {
+   "id": 11622,
+   "ok": true
+  },
+  {
+   "id": 11623,
+   "ok": true
+  },
+  {
+   "id": 11624,
+   "ok": true
+  },
+  {
+   "id": 11625,
+   "ok": true
+  },
+  {
+   "id": 11626,
+   "ok": true
+  },
+  {
+   "id": 11627,
+   "ok": true
+  },
+  {
+   "id": 11628,
+   "ok": true
+  },
+  {
+   "id": 11629,
+   "ok": true
+  },
+  {
+   "id": 11630,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the next sentence: for corridors used less often and in blocks of flats 150 cm is advised.",
+     "correct": "corridors and all other spaces for moving along a floor; wards of a hospital too; for corridors less used and in blocks of flats 150 cm is advised; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 11631,
+   "ok": true
+  },
+  {
+   "id": 11632,
+   "ok": true
+  },
+  {
+   "id": 11633,
+   "ok": true
+  },
+  {
+   "id": 11634,
+   "ok": true
+  },
+  {
+   "id": 11635,
+   "ok": true
+  },
+  {
+   "id": 11636,
+   "ok": true
+  },
+  {
+   "id": 11637,
+   "ok": true
+  },
+  {
+   "id": 11638,
+   "ok": true
+  },
+  {
+   "id": 11639,
+   "ok": true
+  },
+  {
+   "id": 11640,
+   "ok": true
+  },
+  {
+   "id": 11641,
+   "ok": true
+  },
+  {
+   "id": 11642,
+   "ok": true
+  },
+  {
+   "id": 11643,
+   "ok": true
+  },
+  {
+   "id": 11644,
+   "ok": true
+  },
+  {
+   "id": 11645,
+   "ok": true
+  },
+  {
+   "id": 11646,
+   "ok": true
+  },
+  {
+   "id": 11647,
+   "ok": true
+  },
+  {
+   "id": 11648,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "'picaporte' is here the door handle that the hand takes hold of (a rough texture on it warns by touch), not the latch.",
+     "correct": "they must be marked by using a rough texture on their handle, or handles of a model clearly different from that of the rest of the premises"
+    }
+   ]
+  },
+  {
+   "id": 11649,
+   "ok": true
+  },
+  {
+   "id": 11650,
+   "ok": true
+  },
+  {
+   "id": 11651,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "Filed under a place where the dog waits while its person is where the dog may not go. The source reserves space in the hall for the users of guide dogs themselves, at the seats by the aisle.",
+     "correct": "additional space for aids and assistance"
+    }
+   ]
+  },
+  {
+   "id": 11652,
+   "ok": true
+  },
+  {
+   "id": 11653,
+   "ok": true
+  },
+  {
+   "id": 11654,
+   "ok": true
+  },
+  {
+   "id": 11655,
+   "ok": true
+  },
+  {
+   "id": 11656,
+   "ok": true
+  },
+  {
+   "id": 11657,
+   "ok": true
+  },
+  {
+   "id": 11658,
+   "ok": true
+  },
+  {
+   "id": 11659,
+   "ok": true
+  },
+  {
+   "id": 11660,
+   "ok": true
+  },
+  {
+   "id": 11661,
+   "ok": true
+  },
+  {
+   "id": 11662,
+   "ok": true
+  },
+  {
+   "id": 11663,
+   "ok": true
+  },
+  {
+   "id": 11664,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.1.2 Pasillos",
+   "page": 34,
+   "quote": "No existirán desniveles que se salven con peldaños; estos deben ser sustituidos por rampas.",
+   "what": "No steps in corridors: ramps instead (only the outdoor sentence on single steps is held)."
+  },
+  {
+   "clause": "4.1.2 Pasillos",
+   "page": 34,
+   "quote": "Cuando sea necesario colocar elementos del mobiliario en el pasillo, estarán situados todos en el mismo lado para dejar el otro libre",
+   "what": "Furniture in a corridor all on one side, the other kept free."
+  },
+  {
+   "clause": "4.2.3.2 Puerta",
+   "page": 38,
+   "quote": "Se incorporarán dispositivos sensibles de detección que realicen un barrido de la totalidad de la puerta",
+   "what": "Lift doors: sensors over the whole door, so that a person or their aid is not trapped."
+  },
+  {
+   "clause": "6 Servicios higiénicos. Aseos",
+   "page": 45,
+   "quote": "Se identificarán fácilmente por el contraste de color con la superficie circundante.",
+   "what": "Washbasin, bath, shower and toilet in contrast with what is around them."
+  },
+  {
+   "clause": "7.1.1 Mobiliario adosado a la pared",
+   "page": 45,
+   "quote": "si este no llega hasta el suelo supone un peligro por la imposibilidad de ser detectado",
+   "what": "Finding of harm: things on a wall that stand out and do not reach the floor are a danger, since they cannot be detected."
+  },
+  {
+   "clause": "5.4 Piscinas",
+   "page": 43,
+   "quote": "El aumento de la profundidad, cuando sea importante, se señalizará por cambios de textura y color en los márgenes del andén y el fondo de la piscina.",
+   "what": "Pool: a marked increase in depth is shown by changes of texture and colour."
+  }
+ ]
+}

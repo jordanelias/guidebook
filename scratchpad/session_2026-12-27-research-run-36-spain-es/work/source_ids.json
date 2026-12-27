@@ -1,0 +1,187 @@
+{
+"L": {
+"ref_id": "REF-01272",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "ES-601",
+"dry_run": false
+},
+"P": {
+"ref_id": "REF-01273",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "ES-602",
+"dry_run": false
+},
+"kL": {
+"candidate_id": "996",
+"dry_run": false
+},
+"cL": {
+"candidate_id": 996,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01272",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 747 --ref-id REF-01272 --reason ... --session ..."
+},
+"lL": {
+"exec_id": 747,
+"ref_id": "REF-01272",
+"changed": true,
+"edge_added": true,
+"candidates": [
+996
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"kP": {
+"candidate_id": "997",
+"dry_run": false
+},
+"cP": {
+"candidate_id": 997,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01273",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 739 --ref-id REF-01273 --reason ... --session ..."
+},
+"lP": {
+"exec_id": 739,
+"ref_id": "REF-01273",
+"changed": true,
+"edge_added": true,
+"candidates": [
+997
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"uP": {
+"ref_id": "REF-01273",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Cooperativa Altavoz"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Belinchón, Mercedes"
+}
+],
+"dry_run": false
+},
+"sREF-01272cognitive-wayfinding-design": {
+"ref_id": "REF-01272",
+"slug": "cognitive-wayfinding-design",
+"local_ref_id": "ES-603",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It says what signs and ways in streets, stations and museums owe to people with cognitive difficulties.",
+"dry_run": false
+},
+"sREF-01272plain-language-easy-read-signage": {
+"ref_id": "REF-01272",
+"slug": "plain-language-easy-read-signage",
+"local_ref_id": "ES-604",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "It says where easy-to-read text, plain language and pictograms are owed.",
+"dry_run": false
+},
+"sREF-01273intellectual-disability-built-environment-design": {
+"ref_id": "REF-01273",
+"slug": "intellectual-disability-built-environment-design",
+"local_ref_id": "ES-605",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It is a method by which people with intellectual disability judge a building.",
+"dry_run": false
+},
+"sREF-01273cognitive-wayfinding-design": {
+"ref_id": "REF-01273",
+"slug": "cognitive-wayfinding-design",
+"local_ref_id": "ES-606",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It reports how such a team found its way to and into a museum.",
+"dry_run": false
+},
+"sREF-01273plain-language-easy-read-signage": {
+"ref_id": "REF-01273",
+"slug": "plain-language-easy-read-signage",
+"local_ref_id": "ES-607",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "It says what made signs hard or easy to understand.",
+"dry_run": false
+},
+"tREF-01272": {
+"translation_id": 6895,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tREF-01273": {
+"translation_id": 6896,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ka": {
+"candidate_id": "998",
+"dry_run": false
+},
+"kb": {
+"candidate_id": "999",
+"dry_run": false
+},
+"kc": {
+"candidate_id": "1000",
+"dry_run": false
+},
+"kd": {
+"candidate_id": "1001",
+"dry_run": false
+},
+"ke": {
+"candidate_id": "1002",
+"dry_run": false
+},
+"kf": {
+"candidate_id": "1003",
+"dry_run": false
+},
+"kg": {
+"candidate_id": "1004",
+"dry_run": false
+},
+"kh": {
+"candidate_id": "1005",
+"dry_run": false
+},
+"ki": {
+"candidate_id": "1006",
+"dry_run": false
+},
+"kj": {
+"candidate_id": "1007",
+"dry_run": false
+},
+"kk": {
+"candidate_id": "1008",
+"dry_run": false
+},
+"km": {
+"candidate_id": "1009",
+"dry_run": false
+}
+}

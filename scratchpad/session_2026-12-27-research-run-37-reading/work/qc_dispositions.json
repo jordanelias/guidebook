@@ -1,0 +1,42 @@
+{
+ "1354": {
+  "disposition": "REPAIRED",
+  "reason": "In part. The handbook's closing table (annex III, PDF p. 152, under buildings) has at most 15 cm for stairs in buildings too, so the answer is not a street figure carried indoors. The setting of 11571 and the three questions beside the answer were rewritten; they say that only 150 mm meets all three sources. The answer stays 125 to 150 mm."
+ },
+ "1355": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Thirteen rows without answers now say at least or at most: twelve because the building code the guide follows gives the same size so, 11744 because it is the depth of a free space. 11739 belongs to door width, which has live answers; it is named in GAP-1334, and the question beside that answer already says 900 mm is not a most value. The order of work in the brief was loose."
+ },
+ "1356": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The five ties to A-STABLE still live were retired, and a sixth of the same kind on 11580. The one on 11806 had been retired before the critic read."
+ },
+ "1357": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Both forward marks were lowered by hand, logged in spot-repairs.jsonl, with the reason in deferred_reason."
+ },
+ "1358": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Accepted in substance; a disposition cannot be amended. 1342 and 1343 were recorded in GAP-1383 and GAP-1389, not mended: the 2.5 m keeps its full mark and the 6 m is shown without its slope. The ground given for rejecting 1344 is wrong: the edges run to a row filed under ramp slope, the shape GAP-119 asks about, and the Brussels rows are counted in the note of the answer. All three gaps now say so. The edges stay: without them half a metre would be shown for every ramp. 1338 was mended for the answers; the older ties are owed a reading (GAP-1384)."
+ },
+ "1359": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The cell now says that the listed copy was not fetched because the session's permission check refused the request."
+ },
+ "1360": {
+  "disposition": "REPAIRED",
+  "reason": "In part. The root was taken off 11756 (5 cm against 45 to 55 mm). On 11749 the figure is the same, 90 cm; only its direction was missing and is now set."
+ },
+ "1361": {
+  "disposition": "REPAIRED",
+  "reason": "In part. The rationale now gives the whole sentence. The direction stands: the source says that a smaller platform shuts out wheelchair users."
+ },
+ "1362": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Notes on search 754 and in GAP-1395 corrected; also search 756, whose theses are not named as being of occupational therapy."
+ },
+ "1363": {
+  "disposition": "REPAIRED",
+  "reason": "In part. New reasons on 11597 and 11605; aliases 4112 and 4132 retyped. 11606 and 11607 belong to quantities with live answers and were left. 11538 and 11597 are not misfiled: the quantity is the clear width of a route and already holds footways and gaps between bollards. For the other rows the reason is general but true: every page is written for blind and low-vision people."
+ }
+}

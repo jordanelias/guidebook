@@ -1,0 +1,609 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-35-circulation-stairs-da/work/p6.json",
+ "rows": [
+  {
+   "id": 11199,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word and drops the word that tells felt from seen, so it reads the same as its sister row",
+     "correct": "følbart af- grænset gangbane"
+    }
+   ]
+  },
+  {
+   "id": 11200,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word and drops the word that tells felt from seen, so it reads the same as its sister row",
+     "correct": "synligt af- grænset gangbane"
+    }
+   ]
+  },
+  {
+   "id": 11201,
+   "ok": true
+  },
+  {
+   "id": 11202,
+   "ok": true
+  },
+  {
+   "id": 11203,
+   "ok": true
+  },
+  {
+   "id": 11204,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word and drops the word that tells felt from seen, so it reads the same as its sister row",
+     "correct": "følbart af- grænset gangareal mod cykelsti på delte stier"
+    }
+   ]
+  },
+  {
+   "id": 11205,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word and drops the word that tells felt from seen, so it reads the same as its sister row",
+     "correct": "synligt af- grænset gangareal mod cykelsti på delte stier"
+    }
+   ]
+  },
+  {
+   "id": 11206,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word and drops the word that tells felt from seen, so it reads the same as its sister row",
+     "correct": "følbart af- grænset ’safe space’ mod ’shared space’"
+    }
+   ]
+  },
+  {
+   "id": 11207,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word and drops the word that tells felt from seen, so it reads the same as its sister row",
+     "correct": "synligt af- grænset ’safe space’ mod ’shared space’"
+    }
+   ]
+  },
+  {
+   "id": 11208,
+   "ok": true
+  },
+  {
+   "id": 11209,
+   "ok": true
+  },
+  {
+   "id": 11210,
+   "ok": true
+  },
+  {
+   "id": 11211,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "opmærksom- hedsfelt ud for busstoppesteder"
+    }
+   ]
+  },
+  {
+   "id": 11212,
+   "ok": true
+  },
+  {
+   "id": 11213,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "opmærksom- hedsfelt ved nedsænket kantsten"
+    }
+   ]
+  },
+  {
+   "id": 11214,
+   "ok": true
+  },
+  {
+   "id": 11215,
+   "ok": true
+  },
+  {
+   "id": 11216,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "opmærksom- hedsfelt på midterheller"
+    }
+   ]
+  },
+  {
+   "id": 11217,
+   "ok": true
+  },
+  {
+   "id": 11218,
+   "ok": true
+  },
+  {
+   "id": 11219,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "følbar marke- ring før sideveje med svag hældning til nedsænket kantsten"
+    }
+   ]
+  },
+  {
+   "id": 11220,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "opmærksom- hedsfelt ved nedsænket kantsten i rundkørsler"
+    }
+   ]
+  },
+  {
+   "id": 11221,
+   "ok": true
+  },
+  {
+   "id": 11222,
+   "ok": true
+  },
+  {
+   "id": 11223,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "opmærksom- hedsfelt på midterhelle i rundkørsler"
+    }
+   ]
+  },
+  {
+   "id": 11224,
+   "ok": true
+  },
+  {
+   "id": 11225,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "opmærksom- hedsfelt ovenfor trapper"
+    }
+   ]
+  },
+  {
+   "id": 11226,
+   "ok": true
+  },
+  {
+   "id": 11227,
+   "ok": true
+  },
+  {
+   "id": 11228,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "retningsgi- vende lys på gangarealer"
+    }
+   ]
+  },
+  {
+   "id": 11229,
+   "ok": true
+  },
+  {
+   "id": 11230,
+   "ok": true
+  },
+  {
+   "id": 11231,
+   "ok": true
+  },
+  {
+   "id": 11232,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "stillads mar- keret med kontrastfarve"
+    }
+   ]
+  },
+  {
+   "id": 11233,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "krydsning af cy- kelsti ved busstoppested UDEN bushelle"
+    }
+   ]
+  },
+  {
+   "id": 11234,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "krydsning af cy- kelsti ved busstoppested MED bushelle"
+    }
+   ]
+  },
+  {
+   "id": 11235,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell starts in the middle of a word (minor)",
+     "correct": "krydsning af cy- kelshunt"
+    }
+   ]
+  },
+  {
+   "id": 11236,
+   "ok": true
+  },
+  {
+   "id": 11237,
+   "ok": true
+  },
+  {
+   "id": 11238,
+   "ok": true
+  },
+  {
+   "id": 11239,
+   "ok": true
+  },
+  {
+   "id": 11240,
+   "ok": true
+  },
+  {
+   "id": 11241,
+   "ok": true
+  },
+  {
+   "id": 11242,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "The passage (p. 30) names no cane; it says only that 16 blind people were tested with and without the field",
+     "correct": "device_class: not_device_scoped"
+    }
+   ]
+  },
+  {
+   "id": 11243,
+   "ok": true
+  },
+  {
+   "id": 11244,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the crossing had the new direction field (ribs along the way of walking) laid for the test, that the results spread widely, and that Malmö was a second test with 13 people. Read beside 11242 it seems a crossing without a field",
+     "correct": "Denmark, Viborg: 15 blind or blindfolded people at a rebuilt junction that is not square and slopes, with the new direction field whose ribs lie along the way of walking; the results spread widely; in Malmö 85 % of 13 people kept the direction at a squarer, flatter junction where the sound beacons could not be turned off; reported in the survey of 2020, one of whose authors made the test"
+    }
+   ]
+  },
+  {
+   "id": 11245,
+   "ok": true
+  },
+  {
+   "id": 11246,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is by its definition a route \"through a building used for horizontal movement between spaces\"; the source speaks of going out into town in Oslo",
+     "correct": "a provision for streets and outdoor surroundings as a whole, not \"circulation route\""
+    }
+   ]
+  },
+  {
+   "id": 11247,
+   "ok": true
+  },
+  {
+   "id": 11248,
+   "ok": true
+  },
+  {
+   "id": 11249,
+   "ok": true
+  },
+  {
+   "id": 11250,
+   "ok": true
+  },
+  {
+   "id": 11251,
+   "ok": true
+  },
+  {
+   "id": 11252,
+   "ok": true
+  },
+  {
+   "id": 11253,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The sentence says that too many guide lines confuse people with a visual impairment; the favourable half has its own row (11254)",
+     "correct": "harm_finding: 1"
+    }
+   ]
+  },
+  {
+   "id": 11254,
+   "ok": true
+  },
+  {
+   "id": 11255,
+   "ok": true
+  },
+  {
+   "id": 11256,
+   "ok": true
+  },
+  {
+   "id": 11257,
+   "ok": true
+  },
+  {
+   "id": 11258,
+   "ok": true
+  },
+  {
+   "id": 11259,
+   "ok": true
+  },
+  {
+   "id": 11260,
+   "ok": true
+  },
+  {
+   "id": 11261,
+   "ok": true
+  },
+  {
+   "id": 11262,
+   "ok": true
+  },
+  {
+   "id": 11263,
+   "ok": true
+  },
+  {
+   "id": 11264,
+   "ok": true
+  },
+  {
+   "id": 11265,
+   "ok": true
+  },
+  {
+   "id": 11266,
+   "ok": true
+  },
+  {
+   "id": 11267,
+   "ok": true
+  },
+  {
+   "id": 11268,
+   "ok": true
+  },
+  {
+   "id": 11269,
+   "ok": true
+  },
+  {
+   "id": 11270,
+   "ok": true
+  },
+  {
+   "id": 11271,
+   "ok": true
+  },
+  {
+   "id": 11272,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is by its definition a route \"through a building used for horizontal movement between spaces\"; the source speaks of 34 elements of streets, paths and squares in traffic",
+     "correct": "a provision for streets and outdoor surroundings as a whole, not \"circulation route\""
+    }
+   ]
+  },
+  {
+   "id": 11273,
+   "ok": true
+  },
+  {
+   "id": 11274,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The quote names people with reduced feeling in the feet; no group stands for them",
+     "correct": "add b250–b279 (named_in_text): \"personer med nedsat følelse i fødderne\""
+    }
+   ]
+  },
+  {
+   "id": 11275,
+   "ok": true
+  },
+  {
+   "id": 11276,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The quote itself says the safe space is \"som anbefalet i ’Færdselsarealer for alle’\"; the cell is empty",
+     "correct": "Færdselsarealer for alle – Universelt design og tilgængelighed (Vejdirektoratet 2017)"
+    }
+   ]
+  },
+  {
+   "id": 11277,
+   "ok": true
+  },
+  {
+   "id": 11278,
+   "ok": true
+  },
+  {
+   "id": 11279,
+   "ok": true
+  },
+  {
+   "id": 11280,
+   "ok": true
+  },
+  {
+   "id": 11281,
+   "ok": true
+  },
+  {
+   "id": 11282,
+   "ok": true
+  },
+  {
+   "id": 11283,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is that disabled people plan a building together with its designer. The source asks only that they be told (orienteres) of the design of new and rebuilt streets, so that these are used as meant and people can ask for mobility training",
+     "correct": "a provision for informing blind and partially sighted people of new and rebuilt layouts, not \"consult with designers\""
+    }
+   ]
+  },
+  {
+   "id": 11284,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is by its definition a route \"through a building used for horizontal movement between spaces\"; the source lists elements of streets (shared space, walking zone, guide lines, roundabouts)",
+     "correct": "a provision for streets and outdoor surroundings as a whole, not \"circulation route\""
+    },
+    {
+     "field": "groups",
+     "problem": "The sentence is about blind people with a further impairment and the list names reduced hearing and cognitive impairments; rows 11265 and 11266 link these groups, this row links blind people only",
+     "correct": "add DEAFBLIND, b230 (context: \"hørenedsættelse\") and ID, b164 (context: \"kognitive funktionsnedsættelser\")"
+    }
+   ]
+  },
+  {
+   "id": 11285,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.3",
+   "page": 30,
+   "quote": "Uden retningsfelt mislykkes det for 17.9 % at finde det rigtige sted at stå og kun 52.1 % kan holde retningen over krydset.",
+   "what": "The unfavourable half of row 11242 (Bentzen et al. 2017), which is a finding with the harm mark; 11242 carries only the favourable half as its value and no mark"
+  },
+  {
+   "clause": "2.3",
+   "page": 30,
+   "quote": "De 6 grader betyder, at mange ender udenfor fodgængerfeltet, før de er nået over vejen.",
+   "what": "Harm finding, Scott et al. 2011: 20 blind people strayed about 6 degrees over a junction even with the best direction fields"
+  },
+  {
+   "clause": "2.3.1",
+   "page": 31,
+   "quote": "Det viser sig, at 85 % kan holde retningen over fodgængerfelterne.",
+   "what": "Favourable figure beside row 11244 (Malmö, 13 people, square junction, sound beacons on); it stands only in the setting of 11244"
+  },
+  {
+   "clause": "2.4",
+   "page": 33,
+   "quote": "Et eksempel er når retningsfliser lægges forkert, hermed mister de deres funktion og kan i mange tilfælde udgøre en uheldsrisiko for den synshandicappede.",
+   "what": "Harm finding, Feldthaus 2019: direction tiles laid wrongly are an accident risk"
+  },
+  {
+   "clause": "4.3.1",
+   "page": 54,
+   "quote": "Det vigtigste er, at der er en følbar kantsten.",
+   "what": "Remark of teachers on junctions: a kerb that can be felt matters most"
+  },
+  {
+   "clause": "4.3.1",
+   "page": 55,
+   "quote": "Retningsgivende lys må ikke placeres for højt.",
+   "what": "Remark of teachers: lights that show the way must not be placed too high"
+  },
+  {
+   "clause": "5.1",
+   "page": 62,
+   "quote": "Endvidere vil vi opfordre til, at også personer med hørenedsættelse kan anvende lydfyret ved hjælp af følbare elementer, som fx roterer eller vibrerer, som det ses i mange lande.",
+   "what": "The authors' own claim (again in 6.1, p. 72); row 11262 holds only the remark of a teacher"
+  },
+  {
+   "clause": "5.1",
+   "page": 62,
+   "quote": "Sammenfattende er det altså vigtigt, at lydfyr vedligeholdes med et tilstrækkeligt lydniveau for at fungere efter hensigten.",
+   "what": "The authors' own claim: sound beacons kept in repair and loud enough"
+  },
+  {
+   "clause": "5.2",
+   "page": 64,
+   "quote": "De er vanskelige eller umulige at høre, hvorved risikoen for blinde personer øges de steder, hvor det er nødvendigt at detektere ophold i trafikken ved vejkrydsninger",
+   "what": "Harm finding, Norgate 2012: electric and hybrid cars cannot be heard at crossings"
+  },
+  {
+   "clause": "Appendix 5",
+   "page": 131,
+   "quote": "Fri gangbane for blinde borgere 3,9 24 4,6 34",
+   "what": "Free walking zone marked higher (3.9 to 4.6) by teachers of blind people with physical impairments; no row holds a figure for blind people with mobility impairments on obstacles"
+  }
+ ]
+}

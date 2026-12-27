@@ -1,0 +1,959 @@
+{
+"O o13 ancho mínimo de paso libre de obstáculos.obs": {
+"observation_id": 2051,
+"created": true,
+"verbatim": "scoped"
+},
+"O o13 ancho mínimo de paso libre de obstáculos.adj": {
+"adjudication_id": 2081,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o13 ancho mínimo de paso libre de obstáculos.al": {
+"term_id": "TERM-002",
+"alias": "ancho mínimo de paso libre de obstáculos",
+"language": "es",
+"route": "observation",
+"form_id": 4112,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o15 altura mínima de paso libre de obstáculos.obs": {
+"observation_id": 2052,
+"created": true,
+"verbatim": "scoped"
+},
+"O o15 altura mínima de paso libre de obstáculos.adj": {
+"adjudication_id": 2082,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o15 altura mínima de paso libre de obstáculos.al": {
+"term_id": "TERM-061",
+"alias": "altura mínima de paso libre de obstáculos",
+"language": "es",
+"route": "observation",
+"form_id": 4113,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o47 gálibo vertical.obs": {
+"observation_id": 2053,
+"created": true,
+"verbatim": "scoped"
+},
+"O o47 gálibo vertical.adj": {
+"adjudication_id": 2083,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o47 gálibo vertical.al": {
+"term_id": "TERM-061",
+"alias": "gálibo vertical",
+"language": "es",
+"route": "observation",
+"form_id": 4114,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o17 pendiente longitudinal.obs": {
+"observation_id": 2054,
+"created": true,
+"verbatim": "scoped"
+},
+"O o17 pendiente longitudinal.adj": {
+"adjudication_id": 2084,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o17 pendiente longitudinal.al": {
+"term_id": "TERM-199",
+"alias": "pendiente longitudinal",
+"language": "es",
+"route": "observation",
+"form_id": 4115,
+"alias_type": "BROADER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o18 altura máxima de los bordillos.obs": {
+"observation_id": 2055,
+"created": true,
+"verbatim": "scoped"
+},
+"O o18 altura máxima de los bordillos.adj": {
+"adjudication_id": 2085,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o18 altura máxima de los bordillos.al": {
+"term_id": "TERM-172",
+"alias": "altura máxima de los bordillos",
+"language": "es",
+"route": "observation",
+"form_id": 4116,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o19 escalones aislados.obs": {
+"observation_id": 2056,
+"created": true,
+"verbatim": "scoped"
+},
+"O o19 escalones aislados.adj": {
+"adjudication_id": 2086,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o19 escalones aislados.al": {
+"term_id": "TERM-090",
+"alias": "escalones aislados",
+"language": "es",
+"route": "observation",
+"form_id": 4117,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o35 franja señalizadora.obs": {
+"observation_id": 2057,
+"created": true,
+"verbatim": "scoped"
+},
+"O o35 franja señalizadora.adj": {
+"adjudication_id": 2087,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o35 franja señalizadora.al": {
+"term_id": "TERM-010",
+"alias": "franja señalizadora",
+"language": "es",
+"route": "observation",
+"form_id": 613,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o57 franja-guía de dirección.obs": {
+"observation_id": 2058,
+"created": true,
+"verbatim": "scoped"
+},
+"O o57 franja-guía de dirección.adj": {
+"adjudication_id": 2088,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o57 franja-guía de dirección.al": {
+"term_id": "TERM-010",
+"alias": "franja-guía de dirección",
+"language": "es",
+"route": "observation",
+"form_id": 4118,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o34 isletas.obs": {
+"observation_id": 2059,
+"created": true,
+"verbatim": "scoped"
+},
+"O o34 isletas.adj": {
+"adjudication_id": 2089,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o34 isletas.al": {
+"term_id": "TERM-197",
+"alias": "isletas",
+"language": "es",
+"route": "observation",
+"form_id": 4119,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o38 doble pasamanos continuo.obs": {
+"observation_id": 2060,
+"created": true,
+"verbatim": "scoped"
+},
+"O o38 doble pasamanos continuo.adj": {
+"adjudication_id": 2090,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o38 doble pasamanos continuo.al": {
+"term_id": "TERM-134",
+"alias": "doble pasamanos continuo",
+"language": "es",
+"route": "observation",
+"form_id": 4120,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o41 altura máxima de la tabica.obs": {
+"observation_id": 2061,
+"created": true,
+"verbatim": "scoped"
+},
+"O o41 altura máxima de la tabica.adj": {
+"adjudication_id": 2091,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o41 altura máxima de la tabica.al": {
+"term_id": "TERM-207",
+"alias": "altura máxima de la tabica",
+"language": "es",
+"route": "observation",
+"form_id": 4121,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o44 bocel.obs": {
+"observation_id": 2062,
+"created": true,
+"verbatim": "scoped"
+},
+"O o44 bocel.adj": {
+"adjudication_id": 2092,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O o44 bocel.al": {
+"term_id": "TERM-116",
+"alias": "bocel",
+"language": "es",
+"route": "observation",
+"form_id": 4122,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O o45 escaleras sin contrahuella.obs": {
+"observation_id": 2063,
+"created": true,
+"verbatim": "scoped"
+},
+"O o45 escaleras sin contrahuella.adj": {
+"adjudication_id": 2093,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"O o49 peldaños enrasados.obs": {
+"observation_id": 2064,
+"created": true,
+"verbatim": "scoped"
+},
+"O o49 peldaños enrasados.adj": {
+"adjudication_id": 2094,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"O i4 mecanismo de retorno de cierre automático.obs": {
+"observation_id": 2065,
+"created": true,
+"verbatim": "scoped"
+},
+"O i4 mecanismo de retorno de cierre automático.adj": {
+"adjudication_id": 2095,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O i4 mecanismo de retorno de cierre automático.al": {
+"term_id": "TERM-132",
+"alias": "mecanismo de retorno de cierre automático",
+"language": "es",
+"route": "observation",
+"form_id": 4123,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O i8 torniquetes.obs": {
+"observation_id": 2066,
+"created": true,
+"verbatim": "scoped"
+},
+"O i8 torniquetes.adj": {
+"adjudication_id": 2096,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O i8 torniquetes.al": {
+"term_id": "TERM-136",
+"alias": "torniquetes",
+"language": "es",
+"route": "observation",
+"form_id": 4124,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O i8 puertas giratorias.obs": {
+"observation_id": 2067,
+"created": true,
+"verbatim": "scoped"
+},
+"O i8 puertas giratorias.adj": {
+"adjudication_id": 2097,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O i8 puertas giratorias.al": {
+"term_id": "TERM-129",
+"alias": "puertas giratorias",
+"language": "es",
+"route": "observation",
+"form_id": 4125,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O i11 plano del edificio por plantas, en relieve.obs": {
+"observation_id": 2068,
+"created": true,
+"verbatim": "scoped"
+},
+"O i11 plano del edificio por plantas, en relieve.adj": {
+"adjudication_id": 2098,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O i11 plano del edificio por plantas, en relieve.al": {
+"term_id": "TERM-222",
+"alias": "plano del edificio por plantas, en relieve",
+"language": "es",
+"route": "observation",
+"form_id": 4126,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O i14 mostrador de atención.obs": {
+"observation_id": 2069,
+"created": true,
+"verbatim": "scoped"
+},
+"O i14 mostrador de atención.adj": {
+"adjudication_id": 2099,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O i14 mostrador de atención.al": {
+"term_id": "TERM-226",
+"alias": "mostrador de atención",
+"language": "es",
+"route": "observation",
+"form_id": 4127,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O i15 esquinas ochavadas.obs": {
+"observation_id": 2070,
+"created": true,
+"verbatim": "scoped"
+},
+"O i15 esquinas ochavadas.adj": {
+"adjudication_id": 2100,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O i15 esquinas ochavadas.al": {
+"term_id": "TERM-249",
+"alias": "esquinas ochavadas",
+"language": "es",
+"route": "observation",
+"form_id": 4128,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O i38 perros-guía.obs": {
+"observation_id": 2071,
+"created": true,
+"verbatim": "scoped"
+},
+"O i38 perros-guía.adj": {
+"adjudication_id": 2101,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"O i56 monomando.obs": {
+"observation_id": 2072,
+"created": true,
+"verbatim": "scoped"
+},
+"O i56 monomando.adj": {
+"adjudication_id": 2102,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O i56 monomando.al": {
+"term_id": "TERM-191",
+"alias": "monomando",
+"language": "es",
+"route": "observation",
+"form_id": 4129,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"O s12 señal táctil.obs": {
+"observation_id": 2073,
+"created": true,
+"verbatim": "scoped"
+},
+"O s12 señal táctil.adj": {
+"adjudication_id": 2103,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O s12 señal táctil.al": {
+"term_id": "TERM-499",
+"alias": "señal táctil",
+"language": "es",
+"route": "observation",
+"form_id": 4130,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-069"
+],
+"seed_matches": [
+{
+"term_id": "TERM-069",
+"form_id": 1742
+}
+],
+"dry_run": false
+},
+"O s18 señalización sonora.obs": {
+"observation_id": 2074,
+"created": true,
+"verbatim": "scoped"
+},
+"O s18 señalización sonora.adj": {
+"adjudication_id": 2104,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"O s18 señalización sonora.al": {
+"term_id": "TERM-272",
+"alias": "señalización sonora",
+"language": "es",
+"route": "observation",
+"form_id": 4131,
+"alias_type": "BROADER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e1 Itinerario accesible.obs": {
+"observation_id": 2075,
+"created": true,
+"verbatim": "scoped"
+},
+"E e1 Itinerario accesible.adj": {
+"adjudication_id": 2105,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"E e1 Itinerario accesible.al": {
+"term_id": "TERM-048",
+"alias": "Itinerario accesible",
+"language": "es",
+"route": "observation",
+"form_id": 4132,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e2 Espacios para el giro.obs": {
+"observation_id": 2076,
+"created": true,
+"verbatim": "scoped"
+},
+"E e2 Espacios para el giro.adj": {
+"adjudication_id": 2106,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"E e2 Espacios para el giro.al": {
+"term_id": "TERM-003",
+"alias": "Espacios para el giro",
+"language": "es",
+"route": "observation",
+"form_id": 4133,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e8 Mostradores.obs": {
+"observation_id": 2077,
+"created": true,
+"verbatim": "scoped"
+},
+"E e8 Mostradores.adj": {
+"adjudication_id": 2107,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"E e8 Mostradores.al": {
+"term_id": "TERM-226",
+"alias": "Mostradores",
+"language": "es",
+"route": "observation",
+"form_id": 4134,
+"alias_type": "BROADER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e23 Altura libre inferior.obs": {
+"observation_id": 2078,
+"created": true,
+"verbatim": "scoped"
+},
+"E e23 Altura libre inferior.adj": {
+"adjudication_id": 2108,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"E e23 Altura libre inferior.al": {
+"term_id": "TERM-111",
+"alias": "Altura libre inferior",
+"language": "es",
+"route": "observation",
+"form_id": 4135,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e28 barras auxiliares.obs": {
+"observation_id": 2079,
+"created": true,
+"verbatim": "scoped"
+},
+"E e28 barras auxiliares.adj": {
+"adjudication_id": 2109,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"E e28 barras auxiliares.al": {
+"term_id": "TERM-008",
+"alias": "barras auxiliares",
+"language": "es",
+"route": "observation",
+"form_id": 4136,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e36 Asiento de ducha abatible.obs": {
+"observation_id": 2080,
+"created": true,
+"verbatim": "scoped"
+},
+"E e36 Asiento de ducha abatible.adj": {
+"adjudication_id": 2110,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"E e36 Asiento de ducha abatible.al": {
+"term_id": "TERM-254",
+"alias": "Asiento de ducha abatible",
+"language": "es",
+"route": "observation",
+"form_id": 4137,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e40 sistema de solicitud de ayuda.obs": {
+"observation_id": 2081,
+"created": true,
+"verbatim": "scoped"
+},
+"E e40 sistema de solicitud de ayuda.adj": {
+"adjudication_id": 2111,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"E e40 sistema de solicitud de ayuda.al": {
+"term_id": "TERM-417",
+"alias": "sistema de solicitud de ayuda",
+"language": "es",
+"route": "observation",
+"form_id": 4138,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d1 desniveles.obs": {
+"observation_id": 2082,
+"created": true,
+"verbatim": "scoped"
+},
+"D d1 desniveles.adj": {
+"adjudication_id": 2112,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d1 desniveles.al": {
+"term_id": "TERM-090",
+"alias": "desniveles",
+"language": "es",
+"route": "observation",
+"form_id": 4139,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d7 mesetas intermedias.obs": {
+"observation_id": 2083,
+"created": true,
+"verbatim": "scoped"
+},
+"D d7 mesetas intermedias.adj": {
+"adjudication_id": 2113,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d7 mesetas intermedias.al": {
+"term_id": "TERM-092",
+"alias": "mesetas intermedias",
+"language": "es",
+"route": "observation",
+"form_id": 4140,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d7 mesetas de cambio de dirección.obs": {
+"observation_id": 2084,
+"created": true,
+"verbatim": "scoped"
+},
+"D d7 mesetas de cambio de dirección.adj": {
+"adjudication_id": 2114,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d7 mesetas de cambio de dirección.al": {
+"term_id": "TERM-092",
+"alias": "mesetas de cambio de dirección",
+"language": "es",
+"route": "observation",
+"form_id": 4141,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d12 espacios de giro.obs": {
+"observation_id": 2085,
+"created": true,
+"verbatim": "scoped"
+},
+"D d12 espacios de giro.adj": {
+"adjudication_id": 2115,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d12 espacios de giro.al": {
+"term_id": "TERM-003",
+"alias": "espacios de giro",
+"language": "es",
+"route": "observation",
+"form_id": 4142,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d16 estrechamientos puntuales.obs": {
+"observation_id": 2086,
+"created": true,
+"verbatim": "scoped"
+},
+"D d16 estrechamientos puntuales.adj": {
+"adjudication_id": 2116,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d16 estrechamientos puntuales.al": {
+"term_id": "TERM-002",
+"alias": "estrechamientos puntuales",
+"language": "es",
+"route": "observation",
+"form_id": 4143,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d18 zonas de refugio.obs": {
+"observation_id": 2087,
+"created": true,
+"verbatim": "scoped"
+},
+"D d18 zonas de refugio.adj": {
+"adjudication_id": 2117,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d18 zonas de refugio.al": {
+"term_id": "TERM-554",
+"alias": "zonas de refugio",
+"language": "es",
+"route": "observation",
+"form_id": 4144,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d20 plataforma elevadora inclinada.obs": {
+"observation_id": 2088,
+"created": true,
+"verbatim": "scoped"
+},
+"D d20 plataforma elevadora inclinada.adj": {
+"adjudication_id": 2118,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d20 plataforma elevadora inclinada.al": {
+"term_id": "TERM-481",
+"alias": "plataforma elevadora inclinada",
+"language": "es",
+"route": "observation",
+"form_id": 4145,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d22 orugas motorizadas.obs": {
+"observation_id": 2089,
+"created": true,
+"verbatim": "scoped"
+},
+"D d22 orugas motorizadas.adj": {
+"adjudication_id": 2119,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d22 orugas motorizadas.al": {
+"term_id": "TERM-140",
+"alias": "orugas motorizadas",
+"language": "es",
+"route": "observation",
+"form_id": 4146,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d23 sillas de evacuación manuales.obs": {
+"observation_id": 2090,
+"created": true,
+"verbatim": "scoped"
+},
+"D d23 sillas de evacuación manuales.adj": {
+"adjudication_id": 2120,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d23 sillas de evacuación manuales.al": {
+"term_id": "TERM-591",
+"alias": "sillas de evacuación manuales",
+"language": "es",
+"route": "observation",
+"form_id": 4147,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d24 tapices móviles.obs": {
+"observation_id": 2091,
+"created": true,
+"verbatim": "scoped"
+},
+"D d24 tapices móviles.adj": {
+"adjudication_id": 2121,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d24 tapices móviles.al": {
+"term_id": "TERM-418",
+"alias": "tapices móviles",
+"language": "es",
+"route": "observation",
+"form_id": 4148,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d42 espacio de transferencia al inodoro.obs": {
+"observation_id": 2092,
+"created": true,
+"verbatim": "scoped"
+},
+"D d42 espacio de transferencia al inodoro.adj": {
+"adjudication_id": 2122,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d42 espacio de transferencia al inodoro.al": {
+"term_id": "TERM-168",
+"alias": "espacio de transferencia al inodoro",
+"language": "es",
+"route": "observation",
+"form_id": 4149,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D d44 barra vertical de sujeción y apoyo.obs": {
+"observation_id": 2093,
+"created": true,
+"verbatim": "scoped"
+},
+"D d44 barra vertical de sujeción y apoyo.adj": {
+"adjudication_id": 2123,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D d44 barra vertical de sujeción y apoyo.al": {
+"term_id": "TERM-008",
+"alias": "barra vertical de sujeción y apoyo",
+"language": "es",
+"route": "observation",
+"form_id": 4150,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

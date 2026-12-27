@@ -1,0 +1,71 @@
+{
+"GAP-1369": {
+"closed": "GAP-1369",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 00:44",
+"resolved_by_session": "session_2026-12-27-research-run-36-spain-es",
+"resolution_kind": "reason",
+"resolution_ref": "The verb needs the number of the source; the call left it out.",
+"dry_run": false
+},
+"GAP-1370": {
+"closed": "GAP-1370",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 00:44",
+"resolved_by_session": "session_2026-12-27-research-run-36-spain-es",
+"resolution_kind": "reason",
+"resolution_ref": "The word is not in the column's own list; PARTIAL was written.",
+"dry_run": false
+},
+"GAP-1371": {
+"closed": "GAP-1371",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 00:44",
+"resolved_by_session": "session_2026-12-27-research-run-36-spain-es",
+"resolution_kind": "reason",
+"resolution_ref": "The gap was new matter and was filed with --distinct-from.",
+"dry_run": false
+},
+"GAP-1372": {
+"closed": "GAP-1372",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 00:44",
+"resolved_by_session": "session_2026-12-27-research-run-36-spain-es",
+"resolution_kind": "reason",
+"resolution_ref": "The gap was new matter and was filed with --distinct-from.",
+"dry_run": false
+},
+"GAP-1373": {
+"closed": "GAP-1373",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 00:44",
+"resolved_by_session": "session_2026-12-27-research-run-36-spain-es",
+"resolution_kind": "reason",
+"resolution_ref": "The word is not in the column's own list; incidental was written.",
+"dry_run": false
+},
+"GAP-1374": {
+"closed": "GAP-1374",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 00:44",
+"resolved_by_session": "session_2026-12-27-research-run-36-spain-es",
+"resolution_kind": "reason",
+"resolution_ref": "A mistake of this session's own command, undone before anything was saved; no tool of the project is at fault.",
+"dry_run": false
+},
+"GAP-1377": {
+"closed": "GAP-1377",
+"status": "CLOSED-DUPLICATE",
+"resolved_at": "2026-12-27 00:44",
+"resolved_by_session": "session_2026-12-27-research-run-36-spain-es",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-1376",
+"dry_run": false
+},
+"n1376": {
+"gap_id": "GAP-1376",
+"appended": true,
+"status": "OPEN",
+"chars": 536
+}
+}

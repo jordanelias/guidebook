@@ -1,0 +1,202 @@
+{
+"rows": [
+{
+"id": 11519,
+"ref": "REF-01161",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"claimed_value": "på lengre strekk enn 6 meter selv om man ikke har hvileareal",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors; the testers' conclusion from people in manual chairs, helpers pushing a chair and people with a rollator; no powered chair; one of 21 gave up in the first climb at 1:10 and four after two climbs",
+"quote": "Ut fra våre resultater er det mulig å ha 1:10 \nstigning på lengre strekk enn 6 meter selv om man ikke har hvileareal.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, printed p. 67 (PDF p. 68)",
+"english": "By our results it is possible to have a 1:10 slope over longer stretches than 6 metres even if there is no place to rest.",
+"groups": [
+"MOB (heading): 'rullator'",
+"d465 (heading): 'rullator'",
+"d450 (heading): 'rullator'",
+"A-EFFORT (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 11520,
+"ref": "REF-01161",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"claimed_value": "Det har lite med om kjørestrekket er 5 \nmeter for hvert hvileareal eller om det er 10 meter",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors; the testers' view of the danger of slipping; not of how tiring the way is",
+"quote": "Risikoen for å skli er eksisterende. Det har lite med om kjørestrekket er 5 \nmeter for hvert hvileareal eller om det er 10 meter. Risikoen handler om \nfart, og det er selvbestemt.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, Utendørs stigningsforhold, printed p. 65 (PDF p. 66)",
+"english": "The risk of slipping exists. It has little to do with whether the stretch travelled is 5 metres for each place to rest or whether it is 10 metres. The risk is about speed, and that is up to oneself.",
+"groups": [
+"MOB (heading): 'rullator'",
+"d465 (heading): 'rullator'",
+"d450 (heading): 'rullator'",
+"A-EFFORT (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 242,
+"ref": "REF-01040",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"claimed_value": "600",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "ramp of at most 6 % in or at a building open to the public, Germany (standard of 2010, part 1); part 2 asks the same for homes; a longer ramp takes landings of at least 150 cm between its runs",
+"quote": "Die Länge der einzelnen Rampenläufe darf höchstens 600 cm betragen. Bei längeren Rampen und bei Richtungsänderungen sind Zwischenpodeste mit einer nutzbaren Länge von mindestens 150 cm erforderlich.",
+"where": "DIN 18040-1:2010-10, 4.3.8.2",
+"english": "The length of the individual ramp flights may be at most 600 cm. For longer ramps and at changes of direction, intermediate landings with a usable length of at least 150 cm are required.",
+"groups": [
+"MOB (context): 'Rampenläufe' -- How far a person in a wheelchair or with a rollator goes up a slope without a rest was measured in the Norwegian test, and some gave up; the rule limits that stretch [source that joins group and measure: REF-01161]",
+"d465 (context): 'Rampenläufe' -- How far a person in a wheelchair or with a rollator goes up a slope without a rest was measured in the Norwegian test, and some gave up; the rule limits that stretch [source that joins group and measure: REF-01161]",
+"A-EFFORT (context): 'Rampenläufe' -- How far a person in a wheelchair or with a rollator goes up a slope without a rest was measured in the Norwegian test, and some gave up; the rule limits that stretch [source that joins group and measure: REF-01161]",
+"d450 (context): 'Rampenläufe' -- How far a person in a wheelchair or with a rollator goes up a slope without a rest was measured in the Norwegian test, and some gave up; the rule limits that stretch [source that joins group and measure: REF-01161]"
+],
+"relations": [
+{
+"relation": "same_case_as",
+"to_extraction_id": 9168,
+"to_label": null,
+"stated": "inferred",
+"quote": "Die Länge der einzelnen Rampenläufe darf höchstens 600 cm betragen."
+},
+{
+"relation": "same_case_as",
+"to_extraction_id": 9168,
+"to_label": null,
+"stated": "inferred",
+"quote": "Die Länge der einzelnen Rampenläufe darf höchstens 600 cm betragen."
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01040",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 11116,
+"ref": "REF-01270",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"claimed_value": "150",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "stairs outdoors on public ways; riser and tread should also keep the rule that tread and twice the riser make 61 to 63 cm; advice, not a rule",
+"quote": "Trinhøjde (lodrette højde på trinnet) maksimalt 150 mm.",
+"where": "5.13.2, p. 72",
+"english": "Height of step (vertical height of the step) at most 150 mm.",
+"groups": [
+"MOB (context): 'personer med fysisk funktionsnedsættelse uden behov for hjælpemidler' -- The section says that its advice is above all for these people [source that joins group and measure: REF-01270]",
+"d450 (context): 'personer med fysisk funktionsnedsættelse uden behov for hjælpemidler' -- The section says that its advice is above all for these people [source that joins group and measure: REF-01270]",
+"A-STABLE (context): 'personer med fysisk funktionsnedsættelse uden behov for hjælpemidler' -- The section says that its advice is above all for these people [source that joins group and measure: REF-01270]",
+"BLIND (context): 'synshandicappede' -- The section on stairs says that its advice is above all for people with a physical impairment who use no aid and for people with a visual impairment [source that joins group and measure: REF-01270]",
+"b210 (context): 'synshandicappede' -- The section on stairs says that its advice is above all for people with a physical impairment who use no aid and for people with a visual impairment [source that joins group and measure: REF-01270]",
+"A-NOSIGHT (context): 'synshandicappede' -- The section on stairs says that its advice is above all for people with a physical impairment who use no aid and for people with a visual impairment [source that joins group and measure: REF-01270]"
+],
+"relations": [
+{
+"relation": "same_case_as",
+"to_extraction_id": 5430,
+"to_label": null,
+"stated": "inferred",
+"quote": "maksimalt 150 mm"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01270",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8433,
+"ref": "REF-00995",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"claimed_value": "2.30",
+"claimed_unit": "m",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "free height after finishing, except at entrances and doorways, and where it would cause a problem of construction on storeys above on which no works were planned; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule",
+"quote": "in alle delen van een constructie waarop dit besluit van toepassing is, een vrije doorgangshoogte, na afwerking, van minstens 2,30 meter gegarandeerd worden. Deze verplichting geldt niet als de realisatie ervan tot een constructieprobleem leidt op bovenliggende verdiepingen waar geen werken aan gepland waren.",
+"where": "Artikel 12 §2",
+"english": "in all parts of a construction to which this decree applies, a free passage height of at least 2.30 metres, after finishing, shall be guaranteed. This obligation does not apply if carrying it out leads to a construction problem on storeys above on which no works were planned.",
+"groups": [
+"BLIND (context): 'zij niet het risico lopen hun hoofd te stoten' -- The report to the rule says that blind people must be able to trust that they do not strike their heads [source that joins group and measure: REF-00995]",
+"b210 (context): 'zij niet het risico lopen hun hoofd te stoten' -- The report to the rule says that blind people must be able to trust that they do not strike their heads [source that joins group and measure: REF-00995]",
+"A-NOSIGHT (context): 'zij niet het risico lopen hun hoofd te stoten' -- The report to the rule says that blind people must be able to trust that they do not strike their heads [source that joins group and measure: REF-00995]",
+"TALL (context): 'grote mensen' -- The report to the rule says that the height matters to tall people [source that joins group and measure: REF-00995]",
+"A-SIZE (context): 'grote mensen' -- The report to the rule says that the height matters to tall people [source that joins group and measure: REF-00995]"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00995",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8757,
+"ref": "REF-01254",
+"subject": "path slope along its length",
+"definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp.",
+"claimed_value": "2",
+"claimed_unit": "%",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; slope along the way, only where an existing difference of level makes it necessary; ideal; where this cannot be done a ramp of at most 5 % is described (p. 65)",
+"quote": "Indien een helling in de looprichting echt noodzakelijk is (namelijk om een bestaand niveauverschil op te vangen), dan mag deze idealiter niet meer bedragen dan 2 cm/ meter.",
+"where": "Criterium 3 - Zonder treden noch drempels, p. 35",
+"english": "If a slope in the direction of travel is really necessary (namely to take up an existing difference in level), then this may ideally not be more than 2 cm/ metre.",
+"groups": [
+"MOB (context): 'rolstoelgebruiker' -- A slope costs a person who pushes a wheelchair effort and is hard to control [source that joins group and measure: REF-01161]",
+"d465 (context): 'rolstoelgebruiker' -- A slope costs a person who pushes a wheelchair effort and is hard to control [source that joins group and measure: REF-01161]",
+"A-EFFORT (context): 'rolstoelgebruiker' -- A slope costs a person who pushes a wheelchair effort and is hard to control [source that joins group and measure: REF-01161]",
+"d450 (context): 'wandelstok, krukken of een looprek' -- Going up a slope is harder for people who walk with difficulty: people with multiple sclerosis who walk without an aid felt it as harder than walking on the level, and harder than other people did || CORRECTED 2026-12-26 by session_2026-12-26-value-session-3: rewritten: Critic of value session 3: the reason said that they tire sooner, which the study does not report [source that joins group and measure: REF-01035]",
+"A-REACH (context): 'rolstoelgebruikers' -- The Norwegian test of wheelchairs on a ramp set up indoors, meant to stand for slopes outdoors, found it harder the steeper it was || CORRECTED 2026-12-27 by session_2026-12-27-value-session-4: rewritten: Critic of value session 4: the test was held indoors (section 2.7) [source that joins group and measure: REF-01161]",
+"BLIND (context): 'personen met een visuele' -- The guide writes this rule for people with a motor impairment and people with a visual impairment in particular; the criteria of Québec limit the slope of a path for people with a visual impairment too [source that joins group and measure: REF-01139]",
+"b210 (context): 'personen met een visuele' -- The guide writes this rule for people with a motor impairment and people with a visual impairment in particular; the criteria of Québec limit the slope of a path for people with a visual impairment too [source that joins group and measure: REF-01139]",
+"A-NOSIGHT (context): 'personen met een visuele' -- The guide writes this rule for people with a motor impairment and people with a visual impairment in particular; the criteria of Québec limit the slope of a path for people with a visual impairment too [source that joins group and measure: REF-01139]"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01254",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

@@ -1,0 +1,267 @@
+{
+"y1": {
+"extraction_id": 11864,
+"ref_id": "REF-01275",
+"parameter_id": null,
+"provision_term_id": "TERM-585",
+"lens": [
+{
+"link_id": 40746,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 40747,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 40748,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "zócalo protector en puerta a una altura de 40 cm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"y1.en": {
+"translation_id": 7364,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y2": {
+"extraction_id": 11865,
+"ref_id": "REF-01275",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40749,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 40750,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 40751,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"y2.en": {
+"translation_id": 7365,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y3": {
+"extraction_id": 11866,
+"ref_id": "REF-01275",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40752,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 40753,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 40754,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "85 to 120",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"y3.en": {
+"translation_id": 7366,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y4": {
+"extraction_id": 11867,
+"ref_id": "REF-01275",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 40755,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 40756,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 40757,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "lo más cortos posible",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"y4.en": {
+"translation_id": 7367,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y5": {
+"extraction_id": 11868,
+"ref_id": "REF-01275",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 40758,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 40759,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 40760,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "pavimentos no resbaladizos",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"y5.en": {
+"translation_id": 7368,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y6": {
+"extraction_id": 11869,
+"ref_id": "REF-01275",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 40761,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 40762,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 40763,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "en las proximidades de su centro educativo",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"y6.en": {
+"translation_id": 7369,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,71 @@
+{
+"GAP-1396": {
+"closed": "GAP-1396",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 02:37",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The text of the source had not been derived yet; the same call succeeded once it was.",
+"dry_run": false
+},
+"GAP-1397": {
+"closed": "GAP-1397",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 02:37",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The gaps were new matter and were filed with --distinct-from.",
+"dry_run": false
+},
+"GAP-1399": {
+"closed": "GAP-1399",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 02:37",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"resolution_kind": "reason",
+"resolution_ref": "A trial call with names that do not exist, made to print the columns the verb reaches.",
+"dry_run": false
+},
+"GAP-1400": {
+"closed": "GAP-1400",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 02:37",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"resolution_kind": "reason",
+"resolution_ref": "A trial call with a name that does not exist, made to print the columns the verb reaches.",
+"dry_run": false
+},
+"GAP-1401": {
+"closed": "GAP-1401",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-27 02:37",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The session's permission check refused the request and by standing order it was not tried another way; no tool of the project is at fault. The source is marked paywalled and its ledger says why.",
+"dry_run": false
+},
+"GAP-1398": {
+"closed": "GAP-1398",
+"status": "CLOSED-DUPLICATE",
+"resolved_at": "2026-12-27 02:37",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-1376",
+"dry_run": false
+},
+"GAP-1402": {
+"closed": "GAP-1402",
+"status": "CLOSED-DUPLICATE",
+"resolved_at": "2026-12-27 02:37",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-1376",
+"dry_run": false
+},
+"n1285": {
+"gap_id": "GAP-1285",
+"appended": true,
+"status": "OPEN",
+"chars": 1067
+}
+}

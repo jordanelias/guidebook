@@ -1,0 +1,82 @@
+{
+"a_sr": {
+"exec_id": 750,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-27-research-run-37-reading/3eb2fbafde10ec42.json"
+},
+"a_eb": {
+"exec_id": 751,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-27-research-run-37-reading/45660b200ca83ac1.json"
+},
+"a_cl": {
+"exec_id": 752,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-27-research-run-37-reading/1c9d69a3d8166c2d.json"
+},
+"b_co1": {
+"exec_id": 753,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-27-research-run-37-reading/223d49b18df6d1cf.json"
+},
+"b_sr": {
+"exec_id": 754,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-27-research-run-37-reading/14cda8a30ea0e986.json"
+},
+"b_eb": {
+"exec_id": 755,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-27-research-run-37-reading/c44b5b34377618f6.json"
+},
+"b_co2": {
+"exec_id": 756,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-27-research-run-37-reading/9bb6613e635e0ba1.json"
+},
+"b_cl": {
+"exec_id": 757,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-27-research-run-37-reading/da3664e602dab521.json"
+}
+}

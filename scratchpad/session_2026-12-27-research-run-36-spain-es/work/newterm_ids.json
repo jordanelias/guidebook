@@ -1,0 +1,184 @@
+{
+"ostaff": {
+"observation_id": 2021,
+"created": true,
+"verbatim": "scoped"
+},
+"tstaff": {
+"term_id": "TERM-621",
+"canonical_en": "staff trained to help disabled people",
+"adjudication_id": 2051,
+"from_surface_form": "personal de atención suficiente y adecuadamente formado",
+"from_ref_id": "REF-01273",
+"form_id": 4090,
+"form": "personal de atención suficiente y adecuadamente formado",
+"form_language": "es",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dstaff": {
+"term_id": "TERM-621",
+"canonical_en": "staff trained to help disabled people",
+"declined": true,
+"reason": "Whether there are such people; no quantity is stated.",
+"created_by_session": "session_2026-12-27-research-run-36-spain-es",
+"dry_run": false
+},
+"osupport": {
+"observation_id": 2022,
+"created": true,
+"verbatim": "scoped"
+},
+"tsupport": {
+"term_id": "TERM-622",
+"canonical_en": "support person let in with a disabled person",
+"adjudication_id": 2052,
+"from_surface_form": "personas de apoyo",
+"from_ref_id": "REF-01272",
+"form_id": 4091,
+"form": "personas de apoyo",
+"form_language": "es",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dsupport": {
+"term_id": "TERM-622",
+"canonical_en": "support person let in with a disabled person",
+"declined": true,
+"reason": "Whether it is allowed; no quantity.",
+"created_by_session": "session_2026-12-27-research-run-36-spain-es",
+"dry_run": false
+},
+"oprior": {
+"observation_id": 2023,
+"created": true,
+"verbatim": "scoped"
+},
+"tprior": {
+"term_id": "TERM-623",
+"canonical_en": "word in advance of light, noise and other conditions in a place",
+"adjudication_id": 2053,
+"from_surface_form": "información de forma anticipada sobre las condiciones ambientales",
+"from_ref_id": "REF-01272",
+"form_id": 4092,
+"form": "información de forma anticipada sobre las condiciones ambientales",
+"form_language": "es",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dprior": {
+"term_id": "TERM-623",
+"canonical_en": "word in advance of light, noise and other conditions in a place",
+"declined": true,
+"reason": "Whether it is given; no quantity.",
+"created_by_session": "session_2026-12-27-research-run-36-spain-es",
+"dry_run": false
+},
+"olandmark": {
+"observation_id": 2024,
+"created": true,
+"verbatim": "scoped"
+},
+"tlandmark": {
+"term_id": "TERM-624",
+"canonical_en": "landmark that shows where one is",
+"adjudication_id": 2054,
+"from_surface_form": "elementos arquitectónicos reconocibles",
+"from_ref_id": "REF-01273",
+"form_id": 4093,
+"form": "elementos arquitectónicos reconocibles",
+"form_language": "es",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dlandmark": {
+"term_id": "TERM-624",
+"canonical_en": "landmark that shows where one is",
+"declined": true,
+"reason": "Whether there is one; no quantity.",
+"created_by_session": "session_2026-12-27-research-run-36-spain-es",
+"dry_run": false
+},
+"oprep": {
+"observation_id": 2025,
+"created": true,
+"verbatim": "scoped"
+},
+"tprep": {
+"term_id": "TERM-625",
+"canonical_en": "information to prepare a visit",
+"adjudication_id": 2055,
+"from_surface_form": "Información previa",
+"from_ref_id": "REF-01273",
+"form_id": 4094,
+"form": "Información previa",
+"form_language": "es",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dprep": {
+"term_id": "TERM-625",
+"canonical_en": "information to prepare a visit",
+"declined": true,
+"reason": "Whether it is given; no quantity.",
+"created_by_session": "session_2026-12-27-research-run-36-spain-es",
+"dry_run": false
+},
+"ochain": {
+"observation_id": 2026,
+"created": true,
+"verbatim": "scoped"
+},
+"tchain": {
+"term_id": "TERM-626",
+"canonical_en": "unbroken chain of access",
+"adjudication_id": 2056,
+"from_surface_form": "cadena de accesibilidad",
+"from_ref_id": "REF-01273",
+"form_id": 4095,
+"form": "cadena de accesibilidad",
+"form_language": "es",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dchain": {
+"term_id": "TERM-626",
+"canonical_en": "unbroken chain of access",
+"declined": true,
+"reason": "It is a principle; no quantity.",
+"created_by_session": "session_2026-12-27-research-run-36-spain-es",
+"dry_run": false
+},
+"osafety": {
+"observation_id": 2027,
+"created": true,
+"verbatim": "scoped"
+},
+"tsafety": {
+"term_id": "TERM-627",
+"canonical_en": "safety information that everyone can understand",
+"adjudication_id": 2057,
+"from_surface_form": "información relativa a la seguridad y protección de la integridad física",
+"from_ref_id": "REF-01272",
+"form_id": 4096,
+"form": "información relativa a la seguridad y protección de la integridad física",
+"form_language": "es",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dsafety": {
+"term_id": "TERM-627",
+"canonical_en": "safety information that everyone can understand",
+"declined": true,
+"reason": "Whether it is understood; no quantity.",
+"created_by_session": "session_2026-12-27-research-run-36-spain-es",
+"dry_run": false
+}
+}

@@ -1,0 +1,31 @@
+{
+"rows": [
+{
+"id": 11500,
+"ref": "REF-01272",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "señalización accesible de los locales electorales para asegurar la comprensión del entorno",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; polling places on the day of a vote; all signs of the polling place, with special attention to notices and ways set up for that day",
+"quote": "Se garantizará la señalización accesible de los locales electorales para asegurar la comprensión del entorno y los pasos a seguir durante el proceso de votación. La señalización accesible prestará especial atención a la cartelería y recorridos temporales habilitados específicamente para la jornada electoral, procurando facilitar la orientación progresiva de la persona electora a lo largo de todo el proceso de votación.",
+"where": "Third final provision, new art. 3.6, p. 11",
+"english": "Accessible signage of polling places shall be guaranteed, to ensure that the surroundings and the steps to follow during the voting process are understood. The accessible signage shall pay special attention to the notices and temporary routes set up specifically for election day, seeking to help the voter find their way step by step throughout the whole voting process.",
+"groups": [
+"ID (context): 'personas con dificultades cognitivas' -- The regulation is made for people with cognitive difficulties; article 3 defines intellectual disability among what they come from; the passage is about finding the way",
+"b114 (context): 'personas con dificultades cognitivas' -- The regulation is made for people with cognitive difficulties; article 3 defines intellectual disability among what they come from; the passage is about finding the way",
+"A-PLAIN (context): 'personas con dificultades cognitivas' -- The regulation is made for people with cognitive difficulties; article 3 defines intellectual disability among what they come from; the passage is about finding the way"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01272",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

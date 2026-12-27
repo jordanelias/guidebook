@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+ "artifact": "sessions/session_2026-12-26-research-run-35-circulation-stairs-da.md",
+ "doctrine_sha": "f76d69d",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-35-circulation-stairs-da.md",
+   "reason": "The record covers one research run in Danish: fifteen searches, the road directorate's handbook of 2023 (92 pages) and a survey of teachers of blind people of 2020 (145 pages) read whole and judged, the 2017 edition of the handbook set aside, 29 live answers worked out again once with no shown difference, every row read by another instance, one independent critic (adversarial pass 64), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The queue's first source, REF-00984, was not read: the publisher and the free copy's repository both refused the request, and the session's permission check denied the request to the Internet Archive."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The survey was fetched from an earlier list about twenty seconds before the lists of the five searches on visual impairment were saved, so what was expected of those searches was not written before their subject was in hand. Nothing had been admitted yet."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The 2017 handbook is set aside whole, though parts of it moved to another handbook that is not held."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The reasons the adjudicator rewrote on the links of 32 rows were read by nobody after the adjudicator."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Row 10317, of run 32, stays preliminary: the decree it quotes has not been read whole for that slope."
+  }
+ ],
+ "bias_direction": "Blind people were not asked in the survey: their teachers judged for them, and people who never had a teacher are absent. The handbook is a state directorate's advice. The Danish sources held share makers.",
+ "independent_reviewer_counterclaim": "The strongest objection was that disabled people's organisations with seats in the handbook's group stood uncredited, and that the Danish sources share makers with no record of it, so their agreement could be taken for that of separate makers. Both are mended.",
+ "verdict": "DEVIATION-LOGGED"
+}

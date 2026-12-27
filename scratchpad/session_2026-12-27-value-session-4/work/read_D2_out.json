@@ -1,0 +1,36 @@
+{
+ "packet": "scratchpad/session_2026-12-27-value-session-4/work/read_D2.json",
+ "rows": [
+  {
+   "id": 11519,
+   "ok": true
+  },
+  {
+   "id": 11520,
+   "ok": true
+  }
+ ],
+ "questions": [
+  {
+   "key": "q11t",
+   "ok": true,
+   "faults": []
+  },
+  {
+   "key": "q12w",
+   "ok": true,
+   "faults": []
+  },
+  {
+   "key": "q71",
+   "ok": true,
+   "faults": []
+  },
+  {
+   "key": "q71b",
+   "ok": true,
+   "faults": []
+  }
+ ],
+ "missing": []
+}

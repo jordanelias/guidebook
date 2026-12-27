@@ -1,0 +1,1361 @@
+@o1 17 2.3.2_Fotópica
+Q En las personas con deficiencia visual, ambos tipos de adaptación pueden suponer|diferencia de intensidades luminosas.
+C {li}; the eye getting used to light and to dark; no level is given
+R {fi}
+S T170 q § en algunos casos, períodos extremadamente largos
+L BLIND b210 - § n § personas con deficiencia visual
+H constantes adaptaciones por la diferencia de intensidades luminosas § constantes adaptaciones por la diferencia de intensidades luminosas § own_sample § named
+E In people with visual impairment, both kinds of adaptation can take, in some cases, extremely long periods and, in others, may even never be achieved, so that they suffer night blindness or function as blind people in very brightly lit surroundings or in ones that demand constant adaptation because of the difference in light intensities.
+
+@o2 19 3.1_Adaptaciones_en_cuanto_a_la_iluminación
+Q Las personas con deficiencia visual pueden necesitar niveles altos, medios o bajos de iluminación; ser muy sensibles al brillo y al contraste
+C {li}; which light suits a person has to be found out for each one
+R {fi}
+S T213 q § pueden necesitar niveles altos, medios o bajos de iluminación
+L BLIND b210 - § n § personas con deficiencia visual
+E People with visual impairment may need high, medium or low levels of light; they may be very sensitive to brightness and to contrast
+
+@o3 20 3.1_Adaptaciones_en_cuanto_a_la_iluminación
+Q no existen evidencias objetivas que determinen la conveniencia o no de utilizar sistemas de iluminación determinados con carácter general, que puedan ser considerados elementos de accesibilidad para personas con deficiencia visual
+C {li}; what the handbook found in 2003 about the lighting of rooms and other spaces
+R {fi}
+S T511 q § no existen evidencias objetivas
+L BLIND b210 - § n § personas con deficiencia visual
+E there is no objective evidence that settles whether or not it is advisable to use particular lighting systems in general, which could be regarded as elements of accessibility for people with visual impairment
+
+@o4 21 3.1.1_Elección_de_lámparas_y_luminarias
+Q se considera el método más práctico el poder disponer de sistemas de regulación de intensidad, que permitan un control flexible y auto-ajustable
+C {li}; because no one level or kind of light can be advised for all people with low vision
+R {own}
+S T159 q § sistemas de regulación de intensidad
+{L}
+E the most practical method is considered to be having systems that regulate the intensity, which allow flexible control that people can adjust themselves
+
+@o5 21 3.1.2_Ubicación_de_las_luminarias
+Q habrá de cuidarse la posición de las luces, de forma que no produzcan "efectos cebra"|inseguridad en los desplazamientos
+C {li}; entrances and the spaces from which one goes on; "zebra effects" are stretches of shade and stretches of light in turn
+R {fi}
+S T511 q § esto desorienta a las personas con deficiencia visual
+L BLIND b210 - § n § personas con deficiencia visual
+H "efectos cebra" (zonas en sombra, zonas iluminadas) § "efectos cebra" (zonas en sombra, zonas iluminadas), pues esto desorienta a las personas con deficiencia visual § own_sample § named
+E care must be taken over the position of the lights, so that they do not produce "zebra effects" (areas in shade, areas in light), since this disorientates people with visual impairment, producing great confusion and insecurity as they move about
+
+@o6 21 3.1.2_Ubicación_de_las_luminarias
+Q En pasillos largos, una línea de tubos fluorescentes en el centro o en un lateral puede ser una buena guía para una persona con deficiencia visual.
+C {bu}; long corridors
+R {own}
+S T214 q § una línea de tubos fluorescentes en el centro o en un lateral
+L BLIND b210 - § n § una persona con deficiencia visual
+E In long corridors, a line of fluorescent tubes down the middle or along one side can be a good guide for a person with visual impairment.
+
+@o7 22 3.1.2_Ubicación_de_las_luminarias
+Q Las escaleras, peldaños y rampas deben tener una iluminación uniforme que cubra todo el área (300 lx).
+C {li}; stairs, steps and ramps
+R {own}
+S T213 q § una iluminación uniforme que cubra todo el área (300 lx)
+{L}
+E Stairs, steps and ramps must have uniform lighting that covers the whole area (300 lx).
+
+@o8 22 3.1.3_Evitación_de_reflejos
+Q TECHOS 70-90% PAREDES 40-60% SUELOS 30-50%
+C {li}; to avoid glare; percentages in general, which the handbook takes from Kaufman (1981)
+R c § un § - § Kaufman, 1981 § su § nd
+S P79 r § 70 to 90 § % § between § § ceilings
+S P79 r § 40 to 60 § % § between § § walls
+S P79 r § 30 to 50 § % § between § § floors
+{L}
+E CEILINGS 70-90% WALLS 40-60% FLOORS 30-50%
+
+@o9 23 3.1.4_Facilitación_de_la_adaptación
+Q The Canadian National Institute for the Blind (CNIB) recomienda que este cambio no exceda en un rango de 100 a 300 lx de un espacio al contiguo.
+C {bu}; change of light between places that people pass through one after the other, such as hall, stair, lift and office; as the handbook reports the Canadian institute
+R f § un § - § The Canadian National Institute for the Blind (CNIB) § su § nd
+S T170 q § no exceda en un rango de 100 a 300 lx
+{L}
+E The Canadian National Institute for the Blind (CNIB) recommends that this change not exceed a range of 100 to 300 lx from one space to the next.
+
+@o10 23 3.2_Adecuación_del_tamaño
+Q TAMAÑO DISTANCIA MÍNIMO RECOMENDABLE (5 m 7,0 cm 14 cm 4 m 5,6 cm 11 cm 3 m 4,2 cm 8,4 cm 2 m 2,8 cm 5,6 cm 1 m 1,4 cm 2,8 cm
+C letters on signs, for a person whose sight is about ten percent; height measured on the letter "e" of a Snellen chart; the table goes on in proportion for the distances between and for 50 cm; in the digital copy a sign is lost before "5 m"{HB}
+R {own}
+S P15 n § 7.0 § cm § >= § § read from 5 m; the least
+S P15 n § 14 § cm § = § § read from 5 m; advised
+S P15 n § 1.4 § cm § >= § § read from 1 m; the least
+S P15 n § 2.8 § cm § = § § read from 1 m; advised
+{L}
+E SIZE DISTANCE LEAST ADVISABLE (5 m 7.0 cm 14 cm 4 m 5.6 cm 11 cm 3 m 4.2 cm 8.4 cm 2 m 2.8 cm 5.6 cm 1 m 1.4 cm 2.8 cm
+
+@o11 25 3.3_Adecuación_de_color/contraste
+Q El mejor contraste para los carteles es el realizado con letras claras y fondo oscuro.
+C {co}
+R {own}
+S T378 q § letras claras y fondo oscuro
+{L}
+E The best contrast for signs is that made with light letters and a dark background.
+
+@o12 25 3.3_Adecuación_de_color/contraste
+Q Los pomos y picaportes contrasten igualmente con el color de la puerta donde se encuentran. La ubicación de los mismos se establecerá y mantendrá, con carácter general, igual en todas las dependencias.
+C {bu}; door knobs and latches
+R {own}
+S T152 q § igual en todas las dependencias
+{V}
+E Knobs and latches should likewise contrast with the colour of the door they are on. Their position is to be fixed and kept, as a general rule, the same in all rooms.
+
+@o13 54 1.1.1.1_Ancho_mínimo_libre_peatonal
+Q El ancho mínimo de paso libre de obstáculos se fija en 200 cm.
+C footway or way for people on foot; paths in parks and squares are to be as wide{HB}
+R {own}
+S P4 n § 200 § cm § >=
+{V}
+E The minimum width of passage free of obstacles is set at 200 cm.
+
+@o14 54 1.1.1.1_Ancho_mínimo_libre_peatonal
+Q Se permitirá el ancho mínimo de 150 cm en zonas especiales, itinerarios provisionales por obras, cascos antiguos u otras situaciones análogas.
+C footway or way for people on foot; only as an exception to 200 cm: special areas, provisional ways past works, old town centres and the like{HB}
+R {own}
+S P4 n § 150 § cm § >=
+{V}
+E The minimum width of 150 cm will be allowed in special areas, provisional routes because of works, old town centres or other similar situations.
+
+@o15 54 1.1.1.2_Altura_mínima_libre_peatonal
+Q La altura mínima de paso libre de obstáculos se fija en 220 cm en cualquier punto del itinerario.
+C footway or way for people on foot, at any point of it; the handbook asks the same under branches, awnings, signs, stairs and things fixed to walls, indoors too{HB}
+R {own}
+S P11 n § 220 § cm § >=
+{V}
+E The minimum height of passage free of obstacles is set at 220 cm at any point of the route.
+
+@o16 54 1.1.1.2_Altura_mínima_libre_peatonal
+Q Cualquier elemento de urbanización que se instale o tenga salientes a menor altura, debe prolongarse en vertical hasta el suelo o a una altura máxima de 25 cm del mismo, en toda su superficie.
+C things in the street that stand out below 220 cm: they are to come down to the ground or to this height; the same is asked of railings, telephones, bus shelters, signs on posts and things on walls indoors{HB}
+R {own}
+S P78 n § 25 § cm § <=
+{V}
+E Any street element that is installed or has projections at a lower height must be extended vertically down to the ground or to a maximum height of 25 cm from it, over its whole surface.
+
+@o17 54 1.1.1.3_Pendiente_longitudinal_y_transversal
+Q La pendiente longitudinal máxima será del 6%. La pendiente transversal máxima será del 1,5%.
+C footway or way for people on foot{HB}
+R {own}
+S P66 n § 6 § % § <=
+S P34 n § 1.5 § % § <=
+{V}
+E The maximum longitudinal slope shall be 6%. The maximum cross slope shall be 1.5%.
+
+@o18 54 1.1.1.4_Altura_máxima_de_los_bordillos
+Q La altura máxima de los bordillos en caso de aceras será de 12 cm. Su canto será redondeado o achaflanado.
+C kerb of a footway away from crossings; edge rounded or bevelled{HB}
+R {own}
+S P49 n § 12 § cm § <=
+{V}
+E The maximum height of kerbs in the case of footways shall be 12 cm. Their edge shall be rounded or bevelled.
+
+@o19 54 1.1.1.5_Escalones_aislados
+Q En los itinerarios peatonales no deben existir escalones aislados. En su caso, debe resolverse según la pendiente aconsejada.
+C {st}; single steps in a way for people on foot
+R {own}
+S T090 q § no deben existir escalones aislados
+{V}
+E On pedestrian routes there must be no isolated steps. Where there would be one, it must be solved with the slope advised.
+
+@o20 55 1.2.1_Requisitos
+Q Deben ser antideslizantes en seco y en mojado, duros, regulares, compactos, firmemente fijados y sin cejas ni resaltes entre piezas.
+C {st}; paving
+R {own}
+S T263 q § antideslizantes en seco y en mojado
+S T194 q § duros, regulares, compactos, firmemente fijados y sin cejas ni resaltes entre piezas
+{V}
+E They must be slip-resistant when dry and when wet, hard, even, compact, firmly fixed and without lips or ridges between pieces.
+
+@o21 55 1.2.3_Elementos_anejos_al_pavimento
+Q los elementos que se utilicen para cubrirlos no deben dejar huecos superiores a 2 cm
+C covers round street trees, flush with the paving{HB}
+R {own}
+S P39 n § 2 § cm § <=
+{V}
+E the elements used to cover them must not leave gaps larger than 2 cm
+
+@o22 55 1.2.3_Elementos_anejos_al_pavimento
+Q Las proyectadas en las aceras deberán delimitarse claramente en todo su perímetro con elementos contrastados cromáticamente (vallas, muretes o setos) de una altura mínima de 25 cm, sin aristas ni salientes.
+C planted areas on footways: fence, low wall or hedge round them{HB}
+R {own}
+S P49 n § 25 § cm § >=
+{V}
+E Those laid out on footways must be clearly bounded round their whole perimeter with elements that contrast in colour (fences, low walls or hedges) of a minimum height of 25 cm, without sharp edges or projections.
+
+@o23 56 1.2.3_Elementos_anejos_al_pavimento
+Q La holgura entre sus barras o mallas será menor o igual a 2 cm, preferiblemente en cuadrícula.
+C gratings in streets; they should be kept off ways for people on foot, above all off crossings{HB}
+R {own}
+S P39 n § 2 § cm § <=
+{V}
+E The gap between their bars or meshes shall be 2 cm or less, preferably in a grid.
+
+@o24 56 1.3.1.1_Ancho_mínimo
+Q Se debe proyectar en acera con un ancho igual al del paso peatonal trazado en calzada, respetando siempre el ancho mínimo libre peatonal fijado en 200 cm.
+C place to cross, on the side of the footway: as wide as the crossing marked on the road, and at least this; 150 cm in special areas and old town centres{HB}
+R {own}
+S P90 n § 200 § cm § >=
+{V}
+E It must be laid out on the footway with a width equal to that of the pedestrian crossing marked on the road, always respecting the minimum free pedestrian width set at 200 cm.
+
+@o25 56 1.3.1.2_Ubicación:_acera-calzada
+Q se proyectará de forma que queden siempre enfrentados con su contrario para que el cruce se realice en línea recta, con la dirección de la marcha perpendicular al bordillo
+C {st}; places to cross; never in the angle of a corner, nor one dropped kerb for two crossings
+R {own}
+S T436 q § el cruce se realice en línea recta, con la dirección de la marcha perpendicular al bordillo
+{V}
+E shall be laid out so that they always face their counterpart, so that the crossing is made in a straight line, with the direction of walking perpendicular to the kerb
+
+@o26 56 1.3.1.2_Ubicación:_acera-calzada
+Q Estas prolongaciones, también llamadas "penínsulas" u "orejones" por su diseño o trazado imprevisible, provocan desorientación.
+C {st}; footways widened with an irregular outline where people cross
+R {fi}
+S T232 q § por su diseño o trazado imprevisible, provocan desorientación
+{V}
+H "penínsulas" u "orejones" § "penínsulas" u "orejones" por su diseño o trazado imprevisible, provocan desorientación § own_sample § named
+E These extensions, also called "peninsulas" or "big ears", because of their unpredictable design or layout, cause disorientation.
+
+@o27 57 1.3.1.3_Pendiente:_longitudinal_y_transversal
+Q La pendiente máxima longitudinal será del 8% y la transversal del 2%, siempre referida a la zona de paso peatonal resuelto con vado.
+C dropped kerb at a place to cross{HB}
+R {own}
+S P3 n § 8 § % § <=
+S P34 n § 2 § % § <=
+{V}
+E The maximum longitudinal slope shall be 8% and the cross slope 2%, always referring to the area of a pedestrian crossing resolved with a dropped kerb.
+
+@o28 57 1.3.1.4_Desnivel_mínimo:_acera-calzada
+Q debe contemplar siempre una altura mínima de 2 cm, con canto redondeado o achaflanado
+C kerb where footway and road meet at a place to cross, over the whole width of the crossing, dropped kerbs and refuge islands included; edge rounded or bevelled{HB}
+R {own}
+S P49 n § 2 § cm § >=
+{V}
+E must always include a minimum height of 2 cm, with a rounded or bevelled edge
+
+@o29 57 1.3.1.4_Desnivel_mínimo:_acera-calzada
+Q es necesario para evitar el peligro que supone al peatón con deficiencia visual invadir la calzada sin cerciorarse, y permitirle al tiempo alinearse físicamente de forma previa a la realización del cruce en línea recta
+C {st}; why the kerb at a place to cross is to be at least 2 cm high and never flush with the road
+R {fi}
+S P49 q § el peligro que supone al peatón con deficiencia visual invadir la calzada sin cerciorarse
+L BLIND b210 A-NOSIGHT § n § peatón con deficiencia visual
+H a footway flush with the road § el peligro que supone al peatón con deficiencia visual invadir la calzada sin cerciorarse § unnamed § unnamed
+E is necessary to avoid the danger to a pedestrian with visual impairment of entering the road without noticing, and at the same time to let them line up physically before making the crossing in a straight line
+
+@o30 57 1.3.2.1_Acera
+Q Se señalizará la presencia de paso peatonal en la acera mediante franja señalizadora de 120 cm de anchura.
+C strip of tactile studs across the footway that leads to the middle of a crossing, from the house front to the kerb; where the footway is under 200 cm, all of it is laid with studs{HB}
+R {own}
+S P120 n § 120 § cm § =
+{V}
+E The presence of a pedestrian crossing shall be marked on the footway by a signalling strip 120 cm wide.
+
+@o31 57 1.3.2.1_Acera
+Q cubriendo igualmente todo el ancho del paso de peatones en el tramo de acera contiguo al bordillo, con una longitud mínima de 120 cm
+C field of tactile studs along the kerb, over the whole width of the crossing; a dropped kerb is laid with studs over its whole slope{HB}
+R {own}
+S P121 n § 120 § cm § >=
+{V}
+E likewise covering the whole width of the pedestrian crossing in the stretch of footway next to the kerb, with a minimum length of 120 cm
+
+@o32 58 1.3.2.1_Acera
+Q Botones de 2,5 cm de diámetro exterior y 2 cm de diámetro interior, 0,5 cm de altura y separación de 5 cm entre sus centros.
+C tactile studs that mark a crossing on the footway{HB}
+R c § ca § - § UNE 127029 § su § nd
+S P20 n § 0.5 § cm § =
+S P18 n § 5 § cm § = § § from centre to centre
+{V}
+E Studs of 2.5 cm outer diameter and 2 cm inner diameter, 0.5 cm high and 5 cm apart between their centres.
+
+@o33 59 1.3.3_Isletas_intermedias
+Q Deben contar con un fondo mínimo de 200 cm y con un desnivel mínimo con la calzada de 2 cm, con canto redondeado o achaflanado.
+C refuge island, in line with the crossings on both sides{HB}
+R {own}
+S P122 n § 200 § cm § >=
+{V}
+E They must have a minimum depth of 200 cm and a minimum difference in level with the road of 2 cm, with a rounded or bevelled edge.
+
+@o34 59 1.3.3_Isletas_intermedias
+Q Las isletas no deben quedar nunca totalmente enrasadas con el pavimento de la calzada por la desprotección que esto supone al peatón.
+C {st}
+R {own}
+S T197 q § no deben quedar nunca totalmente enrasadas con el pavimento de la calzada
+{V}
+E Islands must never be completely flush with the surface of the road, because of the lack of protection this means for the pedestrian.
+
+@o35 60 1.4.1_Señalización
+Q En el acceso de la escalera o rampa se deberá situar una franja señalizadora de 120 cm de ancho ubicada en la acera, perpendicular a la dirección de la marcha, cubriendo la totalidad del itinerario peatonal. Deberá emplazarse inmediatamente antes de la escalera
+C strip of tactile ribs before a stair or ramp outdoors, over the whole width of the way, directly before the first step{HB}
+R {own}
+S P53 n § 120 § cm § =
+{V}
+E At the access to the stair or ramp a signalling strip 120 cm wide must be placed on the footway, perpendicular to the direction of walking, covering the whole of the pedestrian route. It must be placed immediately before the stair
+
+@o36 60 1.4.1_Señalización
+Q 0,5 cm de altura y separación de 5 cm entre ejes de dos bandas longitudinales consecutivas
+C tactile ribs that mark stairs, ramps and guide strips outdoors; indoors the ribs are to be lower, yet easy to feel with foot and cane{HB}
+R c § ca § - § UNE 127029 § su § nd
+S P19 n § 0.5 § cm § =
+{V}
+E 0.5 cm high and 5 cm apart between the axes of two consecutive longitudinal bands
+
+@o37 61 1.4.2_Pasamanos
+Q Su sección será igual o funcionalmente equivalente a la de un tubo de sección circular de 4 a 5 cm de diámetro.
+C handrail of a stair or ramp{HB}
+R {own}
+S P51 r § 4 to 5 § cm § between
+{V}
+E Its section shall be equal or functionally equivalent to that of a tube of circular section 4 to 5 cm in diameter.
+
+@o38 61 1.4.2_Pasamanos
+Q Se debe instalar doble pasamanos continuo a ambos lados de escaleras o rampas, a una altura de 70 cm y 90 cm, medidos en los rellanos y en la arista del peldaño en caso de escaleras.
+C stairs and ramps, outdoors; the handbook asks the same indoors, in pools and in stations; rails on both sides, unbroken{HB}
+R {own}
+S P32 n § 70 § cm § = § § the lower rail
+S P32 n § 90 § cm § = § § the upper rail
+{V}
+E A continuous double handrail must be installed on both sides of stairs or ramps, at a height of 70 cm and 90 cm, measured on the landings and at the edge of the step in the case of stairs.
+
+@o39 61 1.4.2_Pasamanos
+Q estarán separados del paramento o de cualquier otro elemento como mínimo 4 cm en el plano horizontal y 10 cm en el vertical
+C handrail of a stair or ramp; and 10 cm clear above and below it{HB}
+R {own}
+S P69 n § 4 § cm § >=
+{V}
+E they shall be separated from the wall or from any other element by at least 4 cm in the horizontal plane and 10 cm in the vertical
+
+@o40 61 1.4.2_Pasamanos
+Q Los pasamanos deben prolongarse 45 cm en los extremos de los tramos de escaleras y rampas como indicación de percepción manual que advierta del comienzo y final de las mismas.
+C handrail of a stair or ramp, outdoors and indoors; it must not reach out across the way of others, and it turns down to the floor{HB}
+R {own}
+S P50 n § 45 § cm § =
+{V}
+E Handrails must be extended by 45 cm at the ends of flights of stairs and ramps, as an indication perceived by hand that warns of their beginning and end.
+
+@o41 61 1.4.3_Especificaciones_para_escaleras
+Q La altura máxima de la tabica será de 15 cm.
+C stairs outdoors; twice the riser and the tread together are to make 62 to 64 cm; indoors the riser is to come close to 15 cm{HB}
+R {own}
+S P71 n § 15 § cm § <=
+{V}
+E The maximum height of the riser shall be 15 cm.
+
+@o42 61 1.4.3_Especificaciones_para_escaleras
+Q En el caso de que su directriz sea curva deberán tener una dimensión mínima de huella de 30 cm.
+C curved stairs, outdoors; indoors and in stations the handbook asks the same of fan-shaped stairs; straight stairs are preferred{HB}
+R {own}
+S P70 n § 30 § cm § >=
+{V}
+E Where their line is curved, they must have a minimum tread dimension of 30 cm.
+
+@o43 61 1.4.3_Especificaciones_para_escaleras
+Q No se permitirán las mesetas en ángulo o partidas, las escaleras compensadas ni los peldaños aislados.
+C {st}; a stair is "compensada" when its steps reach into the landing
+R {own}
+S T198 q § No se permitirán las mesetas en ángulo o partidas, las escaleras compensadas ni los peldaños aislados
+{V}
+E Angled or split landings, stairs whose steps run into the landing, and isolated steps shall not be allowed.
+
+@o44 61 1.4.3_Especificaciones_para_escaleras
+Q La huella se construirá en material antideslizante en seco y en mojado, sin resaltes sobre la contrahuella; en cualquier caso, los escalones no contarán con bocel.
+C {st}; the front edge of a step; the handbook asks the same indoors, against stumbling on the way up
+R {own}
+S P33 q § los escalones no contarán con bocel
+{V}
+E The tread shall be built in material that is slip-resistant when dry and when wet, without overhang over the riser; in any case, the steps shall have no nosing.
+
+@o45 61 1.4.3_Especificaciones_para_escaleras
+Q Deben prohibirse las escaleras sin contrahuella.
+C {st}; asked indoors too
+R {own}
+S T135 q § Deben prohibirse las escaleras sin contrahuella
+{V}
+E Stairs without risers must be prohibited.
+
+@o46 61 1.4.3_Especificaciones_para_escaleras
+Q En los bordes de los escalones, se colocarán, en toda su longitud y empotradas en la huella, unas pequeñas bandas antideslizantes de 5 cm de anchura a 3 cm del borde. Estas serán de textura y coloración diferentes y bien contrastadas y enrasadas con el resto del pavimento del escalón.
+C strip on the tread of every step, 3 cm from the edge, along its whole length; outdoors, indoors and in stations{HB}
+R {own}
+S P52 n § 5 § cm § =
+S T381 q § de textura y coloración diferentes y bien contrastadas
+{V}
+E At the edges of the steps, small slip-resistant strips 5 cm wide shall be placed 3 cm from the edge, along their whole length and set into the tread. These shall be of different texture and colour, well contrasted and flush with the rest of the paving of the step.
+
+@o47 61 1.4.3_Especificaciones_para_escaleras
+Q Deberá garantizarse un gálibo vertical mínimo de 220 cm; en caso contrario|cubriendo su prolongación más externa.
+C {st}; asked indoors and of escalators too
+R {own}
+S T547 q § los espacios existentes bajo las escaleras deberán estar protegidos
+{V}
+E A minimum vertical clearance of 220 cm must be guaranteed; otherwise, the spaces under the stairs must be protected, either by extending them down to the floor or by means of ornamental elements that cover their outermost extension.
+
+@o48 62 1.4.4_Especificaciones_para_rampas
+Q Deben ir acompañadas de una escalera alternativa, siempre que la diferencia de cota que salve sea superior a 360 cm
+C ramps, outdoors and indoors{HB}
+R {own}
+S T089 q § acompañadas de una escalera alternativa
+{V}
+E They must be accompanied by an alternative stair whenever the difference in level they overcome is greater than 360 cm
+
+@o49 63 1.5.2_Especificaciones_para_escaleras_mecánicas_o_tapices_rodantes
+Q El número de peldaños enrasados, tanto a la entrada como a la salida, será de tres, para facilitar el acceso tanto a las personas con deficiencia visual, como a las personas mayores y/o con algún problema en su movilidad.
+C escalators, outdoors, indoors and in stations{HB}
+R {own}
+S T418 q § será de tres
+L BLIND b210 A-NOSIGHT § n § personas con deficiencia visual
+L MOB d450 A-STABLE § n § algún problema en su movilidad
+E The number of level steps, both at the entry and at the exit, shall be three, to make access easier both for people with visual impairment and for older people and/or people with some problem in their mobility.
+
+@o50 63 1.5.2_Especificaciones_para_escaleras_mecánicas_o_tapices_rodantes
+Q La velocidad lineal no será superior a 50 cm/s.
+C escalators, outdoors, indoors and in stations{HB}
+R {own}
+S T418 q § no será superior a 50 cm/s
+{V}
+E The linear speed shall not be greater than 50 cm/s.
+
+@o51 63 1.5.2_Especificaciones_para_escaleras_mecánicas_o_tapices_rodantes
+Q Se recomienda que la coloración sea en color amarillo fosforescente|dicha coloración con una señal de aviso.
+C escalators and moving walkways; band along the edge and the sides of each step{HB}
+R {own}
+S T223 q § amarillo fosforescente
+L BLIND b210 - § n § personas con problemas visuales
+E It is recommended that the colouring be phosphorescent yellow, since it gives a good colour contrast with the metallic colour of the escalator, and people with visual problems associate this colouring with a warning sign.
+
+@o52 63 1.5.3_Especificaciones_para_ascensores
+Q Instalación de un pasamanos continuo, rodeando el interior de la cabina a una altura de 85 cm
+C handrail inside a lift car, outdoors and in stations; in the chapter on buildings the handbook has 90 cm{HB}
+R {own}
+S P32 n § 85 § cm § =
+{V}
+E Installation of a continuous handrail, going round the inside of the car at a height of 85 cm
+
+@o53 64 1.5.3_Especificaciones_para_ascensores
+Q La botonera interior se colocará a una altura de la rasante del pavimento de la cabina entre 90 cm y 120 cm
+C buttons inside a lift car; the buttons outside, on the right of the door, have the same height; outdoors, indoors and in stations{HB}
+R {own}
+S P25 r § 90 to 120 § cm § between
+{V}
+E The inside button panel shall be placed at a height from the floor of the car of between 90 cm and 120 cm
+
+@o54 64 1.5.3_Especificaciones_para_ascensores
+Q en la jamba, deberá existir un número, en altorrelieve contrastado, que identifique la planta, con una dimensión mínima de 10x10 cm y a una altura de 140 cm, medida desde el pavimento
+C raised number of the floor on both sides of a lift door; the chapter on signs says the same, the chapter on buildings puts it at 160 cm{HB}
+R {own}
+S P17 n § 10 § cm § >=
+S P16 n § 140 § cm § =
+{V}
+E on the jamb there must be a number, in contrasting high relief, that identifies the floor, with a minimum dimension of 10x10 cm and at a height of 140 cm, measured from the paving
+
+@o55 65 1.8_Itinerarios_mixtos:_peatones-vehículos
+Q Se ha comprobado que el color verde en los carriles bici atrae a los peatones y provoca mayor invasión de los mismos que el color rojo, que, en cierto modo, indica peligro.
+C {st}; cycle tracks beside a way for people on foot; how it was found out is not said
+R {fi}
+S T332 q § el color verde en los carriles bici atrae a los peatones
+{V}
+H el color verde § el color verde en los carriles bici atrae a los peatones y provoca mayor invasión de los mismos que el color rojo § own_sample § named
+E It has been found that the colour green on cycle lanes attracts pedestrians and causes them to stray onto them more than the colour red, which, in a way, indicates danger.
+
+@o56 66 1.9_Especificaciones_para_cascos_antiguos_y_calles_peatonales
+Q el uso de bolardos en calles peatonales, con el objeto de impedir el estacionamiento o paso de vehículos, debe reducirse al mínimo posible, ya que supone excesiva molestia por tropiezo al peatón en general y especialmente a las personas mayores con leves problemas visuales
+C {st}; streets for people on foot and streets shared with vehicles; large planters, folding posts or benches keep vehicles out without tripping people
+R {fi}
+S T237 q § excesiva molestia por tropiezo
+L BLIND b210 A-NOSIGHT § n § personas mayores con leves problemas visuales
+H bolardos § el uso de bolardos en calles peatonales § own_sample § named
+E the use of bollards in pedestrian streets, with the aim of preventing the parking or passage of vehicles, must be reduced to the least possible, since it means excessive nuisance through stumbling for pedestrians in general and especially for older people with slight visual problems
+
+@o57 67 1.10.2_Plazas_urbanas
+Q existirá una franja-guía de dirección que conduzca a los lugares de cruce
+C {st}; squares where open paving prevails and nothing marks the ways for people on foot, and boulevards
+R {own}
+S T010 q § una franja-guía de dirección que conduzca a los lugares de cruce
+{V}
+E there shall be a directional guide strip that leads to the places to cross
+
+@o58 68 2.1_Diseño:_universal_y_ergonómico
+Q Si presentan superficies transparentes, deben señalizarse con 2 bandas horizontales de 20 cm de ancho, contrastadas visualmente con el entorno, a una altura de 100 cm y 150 cm, medidas desde el suelo hasta el borde inferior de ambas.
+C glass in street furniture and bus shelters, and glazed doors indoors; lower edge of each band; for bus shelters the chapter on transport puts the lower band at 85 cm{HB}
+R {own}
+S P37 n § 20 § cm § =
+S P38 n § 100 § cm § = § § the lower band
+S P38 n § 150 § cm § = § § the upper band
+{L}
+E If they have transparent surfaces, these must be marked with 2 horizontal bands 20 cm wide, visually contrasted with the surroundings, at a height of 100 cm and 150 cm, measured from the ground to the lower edge of both.
+
+@o59 69 2.3.1_Semáforos
+Q Deben disponer de sistema de emisión de sonidos con mando a distancia a petición del usuario.
+C {st}; signals at crossings
+R {own}
+S T336 q § sistema de emisión de sonidos con mando a distancia a petición del usuario
+{V}
+E They must have a system that emits sounds, with a remote control, at the request of the user.
+
+@o60 70 2.3.1_Semáforos
+Q 5 segundos de reacción desde el comienzo del ciclo en verde. * La velocidad máxima de paso será de 50 cm por segundo.|dependiendo de la longitud del cruce.
+C {st}; how the time to cross at signals is worked out
+R {own}
+S T342 q § La velocidad máxima de paso será de 50 cm por segundo
+{V}
+E 5 seconds of reaction from the beginning of the green cycle. * The maximum walking speed shall be 50 cm per second. * 5 seconds, at least, of visual and audible flashing before the change to red for pedestrians, depending on the length of the crossing.
+
+@o61 71 2.3.6_Bolardos
+Q su altura mínima será de 90 cm y su diámetro mínimo de 20 cm
+C bollard, of one single shaft and in contrast with what is around it; to be avoided where possible{HB}
+R {own}
+S P123 n § 90 § cm § >= § § height
+S P123 n § 20 § cm § >= § § diameter
+{V}
+E their minimum height shall be 90 cm and their minimum diameter 20 cm
+
+@o62 71 2.3.6_Bolardos
+Q La separación mínima entre ellos será de 150 cm y deben instalarse alineados.
+C free width between two bollards, set in line{HB}
+R {own}
+S P4 n § 150 § cm § >=
+{V}
+E The minimum separation between them shall be 150 cm and they must be installed in line.
+
+@o63 71 2.3.3_Buzones
+Q La altura de las bocas estará entre 90 cm y 120 cm medidos desde el pavimento. Su coloración
+C slot of a post box in the street; the same height is asked for litter bins, recycling containers, telephones and the parts of vending machines that are worked by hand{HB}
+R {own}
+S P25 r § 90 to 120 § cm § between
+{V}
+E The height of the slots shall be between 90 cm and 120 cm measured from the paving. Their colouring
+
+@o64 72 2.3.9_Mostradores_y_ventanillas
+Q La altura se fija en 110 cm, medidos desde el pavimento.
+C counters and ticket windows in the street; the table at the end of the handbook has 90 to 110 cm{HB}
+R {own}
+S P29 n § 110 § cm § =
+{V}
+E The height is set at 110 cm, measured from the paving.
+
+@o65 72 2.3.11_Fuentes_y_bebederos
+Q Tanto este, como la salida de agua deben ubicarse a una altura comprendida entre 90 cm y 110 cm.
+C drinking fountain in the street: the control and the outlet of the water{HB}
+R {own}
+S P25 r § 90 to 110 § cm § between
+{V}
+E Both this and the water outlet must be placed at a height of between 90 cm and 110 cm.
+
+@o66 75 3_Protección_y_señalización_de_elementos_provisionales_por_obras
+Q No se permitirá la sustitución de vallas por cuerdas, cables, mallas, cintas o similares.
+C {st}; works on footway or road; fences stand at least 50 cm from what sticks out furthest and leave a way 150 cm wide
+R {own}
+S T420 q § No se permitirá la sustitución de vallas por cuerdas, cables, mallas, cintas o similares
+{V}
+E The replacement of fences by ropes, cables, nets, tapes or similar shall not be allowed.
+
+@o67 79 2.1_Especificaciones_técnicas_generales
+Q En el diseño de estos espacios se utilizarán los estímulos sensoriales y la ubicación de los mismos como puntos de referencia sonoros, olfativos, táctiles y visuales
+C {pk}; for example water, leaves that rustle, scented plants, textures of the paving and colour
+R {own}
+S T624 q § puntos de referencia sonoros, olfativos, táctiles y visuales
+{V}
+E In the design of these spaces, sensory stimuli and their placing shall be used as points of reference for hearing, smell, touch and sight
+
+@o68 79 2.1_Especificaciones_técnicas_generales
+Q teniendo en cuenta que el olfato se satura fácilmente y su poder orientador es limitado, por lo que se aconseja utilizar pocas especies y bien escogidas
+C {pk}; scented plants as a help in finding the way, beside other information
+R {fi}
+S T231 q § el olfato se satura fácilmente y su poder orientador es limitado
+{V}
+H smell as a guide § el olfato se satura fácilmente y su poder orientador es limitado § unnamed § unnamed
+E bearing in mind that the sense of smell is easily saturated and its power to orientate is limited, so that it is advised to use few species, well chosen
+
+@o69 82 3.3_Localización_de_los_elementos_objeto_de_atención
+Q 60-70 cm para adultos y 40 cm para niños
+C raised planters whose plants are to be touched, in nature parks; for adults; 40 cm for children{HB}
+R {own}
+S P25 r § 60 to 70 § cm § between
+{V}
+E 60-70 cm for adults and 40 cm for children
+
+@o70 84 4.2_Itinerario_al_mar
+Q Anchura libre mínima de 150cm (Norma UNE 41512). * Pendiente máxima longitudinal del 6% (Norma UNE 41512). * Pendiente máxima transversal del 1% (Norma UNE 41512).
+C way to the water on a beach, firm, slip-resistant and in contrast with the sand{HB}
+R c § ca § - § Norma UNE 41512 § su § nd
+S P4 n § 150 § cm § >=
+S P66 n § 6 § % § <=
+S P34 n § 1 § % § <=
+{V}
+E Minimum clear width of 150cm (Standard UNE 41512). * Maximum longitudinal slope of 6% (Standard UNE 41512). * Maximum cross slope of 1% (Standard UNE 41512).
+
+@o71 85 4.4_Zona_de_baño
+Q Se dispondrá de una línea de balizas flotantes de un color contrastado (amarillo o naranja) de unos 50 m de largo, con una boya cada 4 m. Esta línea de boyas se iniciará próxima a la plataforma de acceso al mar para facilitar su localización.
+C {be}; buoys are numbered in raised characters and braille
+R {own}
+S T421 q § una línea de balizas flotantes de un color contrastado
+{V}
+E There shall be a line of floating markers in a contrasting colour (yellow or orange) some 50 m long, with a buoy every 4 m. This line of buoys shall begin close to the platform giving access to the sea, to make it easier to find.
+
+@i1 30 2.1.3_Porteros_automáticos
+Q La línea central de la botonera estará a 140 cm de altura.
+C entry telephone of a block of flats, middle of the buttons; buttons between 120 and 160 cm, beside the door{HB}
+R {own}
+S P25 n § 140 § cm § =
+{V}
+E The centre line of the button panel shall be at a height of 140 cm.
+
+@i2 31 2.2_Puertas_de_acceso_exteriores
+Q En edificios públicos, la puerta tendrá como mínimo 120 cm de anchura libre (100 cm en edificios de viviendas). De esta forma permitirá el paso de dos personas simultáneamente (guía) o de una persona y un perro guía.
+C outside entrance door, so that a blind person passes together with a guide or a guide dog{HB}
+R {own}
+S P9 n § 120 § cm § >= § § public building
+S P9 n § 100 § cm § >= § § block of flats
+L BLIND b210 A-NOSIGHT § c § una persona y un perro guía § The width is asked for so that a person passes beside a guide or a guide dog, whom blind people use § REF-01274
+E In public buildings, the door shall have a clear width of at least 120 cm (100 cm in residential buildings). In this way it will allow two people to pass at once (guide) or a person and a guide dog.
+
+@i3 31 2.2_Puertas_de_acceso_exteriores
+Q Se situarán entre 90 y 110 cm. El diseño de las manillas será ergonómico.
+C handles of outside doors, and of doors inside a building; they contrast with what is around them{HB}
+R {own}
+S P25 r § 90 to 110 § cm § between
+{V}
+E They shall be placed between 90 and 110 cm. The design of the handles shall be ergonomic.
+
+@i4 31 2.2.2_Puertas_no_automáticas
+Q Deben disponer de un mecanismo de retorno de cierre automático de lenta operatividad, para que estén siempre cerradas.
+C {bu}; doors that are not automatic; one that has to stand open is held fully open against the wall, never ajar
+R {own}
+S T132 q § un mecanismo de retorno de cierre automático de lenta operatividad
+{V}
+E They must have a slow-acting automatic closing mechanism, so that they are always closed.
+
+@i5 31 2.2.2_Puertas_no_automáticas
+Q Las puertas no serán de vaivén ni giratorias.
+C {bu}; doors that are not automatic
+R {own}
+S T129 q § no serán de vaivén ni giratorias
+{V}
+E The doors shall be neither swing doors nor revolving doors.
+
+@i6 31 2.2.3_Puertas_y_superficies_acristaladas
+Q la primera, a una altura entre 100 y 120 cm y, la segunda, entre 150 y 170 cm
+C glazed entrance door or large pane in a building; two bands 20 cm wide in marked contrast; and a plinth at least 25 cm high{HB}
+R {own}
+S P38 r § 100 to 120 § cm § between § § the first band
+S P38 r § 150 to 170 § cm § between § § the second band
+{L}
+E the first, at a height between 100 and 120 cm and, the second, between 150 and 170 cm
+
+@i7 31 2.2.3_Puertas_y_superficies_acristaladas
+Q grandes superficies acristaladas que, al ser difícilmente detectables e identificables, pueden producir accidentes
+C {bu}; large panes of glass
+R {fi}
+S T253 q § difícilmente detectables e identificables, pueden producir accidentes
+{L}
+H grandes superficies acristaladas § grandes superficies acristaladas que, al ser difícilmente detectables e identificables, pueden producir accidentes § own_sample § named
+E large glazed surfaces which, being hard to detect and identify, can cause accidents
+
+@i8 32 2.3_Torniquetes,_barreras_u_otros_elementos
+Q deben evitarse las puertas giratorias, así como los torniquetes, barreras u otros elementos de control de entrada. En caso de que existan, deben acompañarse de huecos alternativos de paso con una anchura libre mínima de 100 cm.
+C public building; opening beside a revolving door, turnstile or barrier, where these exist at all{HB}
+R {own}
+S T136 q § deben evitarse
+S P9 n § 100 § cm § >=
+{V}
+E revolving doors must be avoided, as well as turnstiles, barriers or other elements of entry control. Where they exist, they must be accompanied by alternative openings to pass through with a minimum clear width of 100 cm.
+
+@i9 32 2.4.2_Interruptores
+Q dispondrán de un piloto luminoso que permita localizarlos en la oscuridad
+C {bu}; switches for light, doors and other things; they contrast with the wall
+R {own}
+S T284 q § un piloto luminoso que permita localizarlos en la oscuridad
+{L}
+E they shall have a pilot light that makes it possible to find them in the dark
+
+@i10 32 2.4.2_Interruptores
+Q De esta forma permitirá que se pueda identificar mediante el tacto si el interruptor esta encendido o apagado.
+C {bu}; switch that stays in the position chosen until it is worked again
+R {own}
+S T471 q § identificar mediante el tacto si el interruptor esta encendido o apagado
+{V}
+E In this way it will make it possible to tell by touch whether the switch is on or off.
+
+@i11 33 2.4.4_Vestíbulo-recepción_de_edificios_públicos
+Q es muy útil colocar un plano del edificio por plantas, en relieve y con colores contrastados (figura-fondo)
+C {bu}; entrance hall of a public building, as near the door as possible; never behind glass
+R {own}
+S T222 q § un plano del edificio por plantas, en relieve y con colores contrastados
+{V}
+E it is very useful to place a plan of the building floor by floor, in relief and with contrasting colours (figure-ground)
+
+@i12 33 2.4.4_Vestíbulo-recepción_de_edificios_públicos
+Q Las franjas-guía deben tener una anchura de 120 cm. Tendrán un pavimento táctil de acanaladura, paralelo a la dirección de la marcha
+C guide strip in a public building, from the entrance to reception and lifts, and in stations and airports; the chapter on signs lets it be narrower indoors{HB}
+R {own}
+S P120 n § 120 § cm § =
+{V}
+E The guide strips must be 120 cm wide. They shall have a ribbed tactile paving, parallel to the direction of walking
+
+@i13 33 2.4.4_Vestíbulo-recepción_de_edificios_públicos
+Q Se evitará la utilización de materiales metálicos para estas franjas ya que son deslizantes.
+C {bu}; guide strips to be followed by foot or cane; the same is said of stations; before escalators and lifts outdoors the handbook itself describes metal surfaces
+R {own}
+S T010 q § Se evitará la utilización de materiales metálicos
+{V}
+E The use of metallic materials for these strips shall be avoided, since they are slippery.
+
+@i14 33 2.4.4_Vestíbulo-recepción_de_edificios_públicos
+Q El mostrador de atención se colocará a una altura de 90-110 cm. Tendrá los cantos romos para evitar accidentes.
+C reception counter of a public building; ticket windows have the same height{HB}
+R {own}
+S P29 r § 90 to 110 § cm § between
+{V}
+E The service counter shall be placed at a height of 90-110 cm. It shall have blunt edges to avoid accidents.
+
+@i15 34 3_Estructura,_distribución_general_y_tabiquería
+Q Las intersecciones de pasillos deben realizarse siempre en ángulo recto (no utilizar las esquinas ochavadas ni las superficies curvas, ya que dificultan la orientación).
+C {bu}; where corridors meet
+R {own}
+S T249 q § no utilizar las esquinas ochavadas ni las superficies curvas
+S T232 q § Las intersecciones de pasillos deben realizarse siempre en ángulo recto
+{V}
+E Intersections of corridors must always be made at a right angle (do not use splayed corners or curved surfaces, since they make orientation difficult).
+
+@i16 34 3_Estructura,_distribución_general_y_tabiquería
+Q se deben delimitar los grandes espacios, puesto que en ellos es más difícil orientarse y determinar una línea de desplazamiento
+C {bu}; large open spaces, as far as possible
+R {own}
+S T232 q § se deben delimitar los grandes espacios
+{V}
+E large spaces must be marked off, since in them it is harder to orientate oneself and settle on a line to walk
+
+@i17 34 3_Estructura,_distribución_general_y_tabiquería
+Q Es muy útil reproducir la misma distribución en las diferentes plantas
+C {bu}; above all stairs, ramps, toilets, telephones and information points
+R {own}
+S T218 q § reproducir la misma distribución en las diferentes plantas
+{V}
+E It is very useful to repeat the same layout on the different floors
+
+@i18 34 4.1.2_Pasillos
+Q deben tener un ancho libre mínimo de 180 cm para permitir el paso simultáneo de varios usuarios
+C corridors and all other spaces for moving along a floor; wards of a hospital too{HB}
+R {own}
+S P4 n § 180 § cm § >=
+{V}
+E must have a minimum clear width of 180 cm to allow several users to pass at once
+
+@i19 34 4.1.2_Pasillos
+Q En pasillos utilizados con menor frecuencia o en edificios de viviendas es recomendable una anchura mínima de 150 cm.
+C corridors that are less used, and corridors in blocks of flats; recommended{HB}
+R {own}
+S P4 n § 150 § cm § >=
+{V}
+E In corridors used less often or in residential buildings a minimum width of 150 cm is advisable.
+
+@i20 34 4.1.2_Pasillos
+Q El color del pavimento debe contrastar con el de las paredes para facilitar la toma de direcciones.
+C {bu}; corridors and entrance halls
+R {own}
+S T450 q § El color del pavimento debe contrastar con el de las paredes
+{L}
+E The colour of the floor must contrast with that of the walls to make it easier to take directions.
+
+@i21 35 4.1.2_Pasillos
+Q Los pasamanos a lo largo de los pasillos y vestíbulos no son necesarios para las personas con ceguera o deficiencia visual, aunque pueden ser útiles para otros colectivos (minusvalías físicas, ancianos, etc.).
+C {bu}; corridors and halls; in homes for old people the handbook asks for them on both walls
+R {fi}
+S T134 q § no son necesarios para las personas con ceguera o deficiencia visual
+L BLIND b210 A-NOSIGHT § n § personas con ceguera o deficiencia visual
+E Handrails along corridors and halls are not necessary for people with blindness or visual impairment, although they can be useful for other groups (physical disabilities, old people, etc.).
+
+@i22 35 4.1.2_Pasillos
+Q Se situarán a una altura entre 85-95 cm del pavimento.
+C handrail along a corridor, where there is one; in hospitals and homes for old people it is asked for{HB}
+R {own}
+S P32 r § 85 to 95 § cm § between
+{V}
+E They shall be placed at a height of between 85-95 cm from the floor.
+
+@i23 35 4.1.3_Puertas
+Q Las puertas no deben abrir hacia una zona de tránsito de personas.
+C {bu}; one that must do so, such as an emergency door, closes by itself
+R {own}
+S T251 q § no deben abrir hacia una zona de tránsito de personas
+{V}
+E Doors must not open towards an area where people pass.
+
+@i24 35 4.1.3_Puertas
+Q La anchura libre mínima de paso de las puertas debe ser de 90 cm.
+C doors inside a building{HB}
+R {own}
+S P9 n § 90 § cm § >=
+{V}
+E The minimum clear passage width of doors must be 90 cm.
+
+@i25 36 4.2.1_Escaleras
+Q Anchura libre mínima de 120 cm.
+C stairs in a building, in a station and in a pool{HB}
+R {own}
+S P72 n § 120 § cm § >=
+{V}
+E Minimum clear width of 120 cm.
+
+@i26 37 4.2.1_Escaleras
+Q Los arranques y finales de escaleras no deben invadir la circulación transversal para evitar que supongan un obstáculo para las personas que circulan por los pasillos.
+C {bu}; top and foot of a stair beside a corridor
+R {own}
+S T198 q § no deben invadir la circulación transversal
+{V}
+E The starts and ends of stairs must not intrude on the cross circulation, to avoid their being an obstacle for people who move along the corridors.
+
+@i27 38 4.2.3.1_Zona_de_embarque
+Q Deberá tener un espacio libre delante de la puerta del ascensor de 120 x 120 cm., señalizado mediante un pavimento táctil de acanaladuras paralelas a la puerta del ascensor.
+C field before a lift door, 120 cm each way; in stations too, where the chapter on transport has the ribs run at right angles to an inside lift door{HB}
+R {own}
+S P121 n § 120 § cm § =
+{V}
+E There must be a free space in front of the lift door of 120 x 120 cm., marked by a tactile paving of ribs parallel to the lift door.
+
+@i28 38 4.2.3.2_Puerta
+Q El ancho mínimo recomendable de la puerta es de 100 cm.
+C lift door; recommended{HB}
+R {own}
+S P9 n § 100 § cm § >=
+{V}
+E The minimum advisable width of the door is 100 cm.
+
+@i29 38 4.2.3.2_Puerta
+Q Dicha información se situará centrada a 160 cm del suelo
+C raised number and braille of the floor beside a lift door on each floor; the chapters on streets and on signs put them at 140 cm{HB}
+R {own}
+S P16 n § 160 § cm § =
+{V}
+E This information shall be placed centred at 160 cm from the floor
+
+@i30 38 4.2.3.1_Zona_de_embarque
+Q No son adecuados ni los pulsadores en bajorrelieve ni los pulsadores térmicos, ya que son difícilmente detectables.
+C {bu}; buttons inside and outside a lift; stations too
+R {own}
+S T479 q § No son adecuados ni los pulsadores en bajorrelieve ni los pulsadores térmicos
+{V}
+E Neither recessed push buttons nor heat-sensitive push buttons are suitable, since they are hard to detect.
+
+@i31 39 4.2.3.3_Cabina
+Q Alrededor de la cabina se instalará un pasamanos continuo a 90 cm de altura que estará rematado hacia la pared.
+C handrail inside a lift car, in a building; the chapters on streets and on transport have 85 cm{HB}
+R {own}
+S P32 n § 90 § cm § =
+{V}
+E Around the car a continuous handrail shall be installed at a height of 90 cm, which shall be finished towards the wall.
+
+@i32 39 4.2.3.3_Cabina
+Q Deberá disponer de indicación sonora de parada tanto hacia el interior como hacia el exterior de la cabina. De igual forma, debe contar con un sistema de información verbal de la planta.
+C {bu}; lifts outdoors and in stations too
+R {own}
+S T220 q § indicación sonora de parada tanto hacia el interior como hacia el exterior de la cabina
+S T219 q § un sistema de información verbal de la planta
+{V}
+E It must have a sound indication of stopping both towards the inside and towards the outside of the car. Likewise, it must have a system of spoken information of the floor.
+
+@i33 39 4.3.1_Escaleras_mecánicas
+Q Su luz libre será como mínimo de 120 cm.
+C {bu}; escalators; moving walkways are to be as wide
+R {own}
+S T418 q § como mínimo de 120 cm
+{V}
+E Its clear width shall be at least 120 cm.
+
+@i34 41 5.1.3_Información_accesible
+Q Sus puertas estarán compuestas de un material de textura diferente al resto. La señalización de emergencia deberá contemplar señales visuales y sonoras normalizadas.
+C {bu}; ways out in an emergency; stations too
+R {own}
+S T598 q § Sus puertas estarán compuestas de un material de textura diferente al resto
+{V}
+E Their doors shall be made of a material of a different texture from the rest. The emergency signalling must include standard visual and audible signals.
+
+@i35 41 5.1.3_Información_accesible
+Q deberán señalizarse mediante la utilización de una textura rugosa en el picaporte de las mismas, o de picaportes de un modelo claramente diferente al del resto de la instalación
+C {bu}; doors to dangerous places or places closed to the public that can be opened
+R {own}
+S T471 q § una textura rugosa en el picaporte
+{V}
+E they must be marked by using a rough texture on their latch, or latches of a model clearly different from that of the rest of the premises
+
+@i36 42 5.1.4_Atención_al_usuario
+Q es esencial que el personal que trabaja al servicio del público tenga conocimientos básicos en el trato y la atención a los diversos tipos de usuarios
+C {bu}; places open to the public
+R {own}
+S T621 q § tenga conocimientos básicos en el trato y la atención a los diversos tipos de usuarios
+{V}
+E it is essential that the staff who work in the service of the public have basic knowledge of how to treat and attend to the various kinds of users
+
+@i37 42 5.2.1_Accesibilidad_para_los_espectadores
+Q Los recorridos posibles por la sala tendrán un ancho mínimo de 120 cm.
+C ways through the seating of a theatre or hall{HB}
+R {own}
+S P4 n § 120 § cm § >=
+{V}
+E The possible routes through the hall shall have a minimum width of 120 cm.
+
+@i38 42 5.2.1_Accesibilidad_para_los_espectadores
+Q Reserva de un espacio para los usuarios de perros-guía, preferentemente en las butacas próximas al pasillo.
+C {bu}; theatre or hall
+R {own}
+S T142 q § un espacio para los usuarios de perros-guía
+L BLIND b210 A-NOSIGHT § c § usuarios de perros-guía § Guide dogs lead people who see little or nothing § REF-01274
+E Reservation of a space for users of guide dogs, preferably at the seats next to the aisle.
+
+@i39 42 5.2.2_Accesibilidad_para_los_actores,_conferenciantes
+Q Esta banda tendrá 5 cm de ancho y estará situada a 10 cm del borde.
+C edge of a stage: strip to be seen and felt, 10 cm from the edge{HB}
+R {own}
+S P130 n § 5 § cm § =
+{V}
+E This band shall be 5 cm wide and shall be placed 10 cm from the edge.
+
+@i40 43 5.4_Piscinas
+Q tendrán una anchura mínima de 180 cm libre de obstáculos
+C surround of a swimming pool; firm, slip-resistant and without glare{HB}
+R {own}
+S P4 n § 180 § cm § >=
+{V}
+E shall have a minimum width of 180 cm free of obstacles
+
+@i41 43 5.4_Piscinas
+Q sus juntas deben tener una anchura máxima de 6 mm, con color diferente y contrastado con el vaso de la piscina y el pavimento circundante
+C gratings beside a swimming pool{HB}
+R {own}
+S P39 n § 6 § mm § <=
+{V}
+E their joints must have a maximum width of 6 mm, with a colour different from and contrasting with the pool basin and the surrounding paving
+
+@i42 43 5.4_Piscinas
+Q Todo el perímetro de la piscina se señalizará con una franja de 50 cm de textura y color contrastados con el pavimento circundante
+C strip round a swimming pool{HB}
+R {own}
+S P130 n § 50 § cm § =
+{V}
+E The whole perimeter of the pool shall be marked with a strip of 50 cm in texture and colour contrasting with the surrounding paving
+
+@i43 44 5.5_Vestuarios_y_duchas
+Q Su altura será de 45-50 cm y su fondo de 40-45 cm.
+C bench in a changing room, in contrast with what is around it{HB}
+R {own}
+S P115 r § 45 to 50 § cm § between § § height
+S P115 r § 40 to 45 § cm § between § § depth
+{V}
+E Their height shall be 45-50 cm and their depth 40-45 cm.
+
+@i44 44 5.5_Vestuarios_y_duchas
+Q Dispondrá de perchas de color contrastado con la paredes a una altura de 140 cm (Norma UNE 41523).
+C coat hooks in a changing room{HB}
+R c § ca § - § Norma UNE 41523 § su § nd
+S P25 n § 140 § cm § =
+{V}
+E It shall have coat hooks in a colour contrasting with the walls at a height of 140 cm (Standard UNE 41523).
+
+@i45 44 5.5_Vestuarios_y_duchas
+Q Existirá una barra de apoyo vertical y otras horizontales situadas a 75 cm de altura.
+C shared showers: horizontal grab bars, beside an upright one{HB}
+R {own}
+S P87 n § 75 § cm § =
+{V}
+E There shall be a vertical grab bar and other horizontal ones placed at a height of 75 cm.
+
+@i46 44 5.5_Vestuarios_y_duchas
+Q La grifería estará a una altura entre 70 cm y 120 cm (Norma UNE 41523).
+C taps in shared showers; a line of tiles in contrast leads up to each{HB}
+R c § ca § - § Norma UNE 41523 § su § nd
+S P25 r § 70 to 120 § cm § between
+{V}
+E The taps shall be at a height between 70 cm and 120 cm (Standard UNE 41523).
+
+@i47 45 6_Servicios_higiénicos._Aseos
+Q El lavabo debe situarse en una zona poco transitada, lejos de la zona de movimiento más habitual dentro del aseo, ya que es uno de los elementos que más frecuentemente ocasiona golpes.
+C {bu}; toilet rooms open to the public
+R {fi}
+S T009 q § es uno de los elementos que más frecuentemente ocasiona golpes
+{V}
+H El lavabo § El lavabo debe situarse en una zona poco transitada, lejos de la zona de movimiento más habitual dentro del aseo, ya que es uno de los elementos que más frecuentemente ocasiona golpes § own_sample § named
+E The washbasin must be placed in an area where few people pass, away from the most usual area of movement within the toilet room, since it is one of the elements that most often causes knocks.
+
+@i48 46 7.1.2_Zonas_de_espera
+Q con un pasillo libre de 100 cm de ancho que comunique fácilmente estas zonas con las diferentes instalaciones del edificio. Si es necesario colocar varias filas de asientos, la distancia mínima entre ellas será de 80 cm.
+C waiting area in a building{HB}
+R {own}
+S P4 n § 100 § cm § = § § free way that joins it to the rest of the building
+S P4 n § 80 § cm § >= § § between two rows of seats
+{V}
+E with a free passage 100 cm wide that easily connects these areas with the different facilities of the building. If several rows of seats have to be placed, the minimum distance between them shall be 80 cm.
+
+@i49 46 7.3_Sistemas_de_alarma_y_emergencia
+Q Los sistemas de alarma serán tanto visuales como acústicos.
+C {bu}; alarms
+R {own}
+S T128 q § tanto visuales como acústicos
+E Alarm systems shall be both visual and acoustic.
+
+@i50 47 8.1.1.1_Habitaciones
+Q Evitar los estampados en alfombras y colchas porque crean confusión y dificultan el encontrar objetos o prendas de vestir que hayan quedado sobre los mismos.
+C {bu}; bedrooms of hotels; in homes for old people plain table linen and towels and no pastel shades
+R {fi}
+S T153 q § crean confusión y dificultan el encontrar objetos
+{L}
+H los estampados en alfombras y colchas § los estampados en alfombras y colchas porque crean confusión y dificultan el encontrar objetos § own_sample § named
+E Avoid patterns on carpets and bedspreads because they create confusion and make it difficult to find objects or clothes that have been left on them.
+
+@i51 47 8.1.1.1_Habitaciones
+Q Las puertas de los armarios serán correderas para evitar riesgos al olvidar cerrarlas.
+C {bu}; wardrobes in bedrooms of hotels; in kitchens of homes sliding doors of cupboards are praised for the same reason
+R {own}
+S T250 q § serán correderas para evitar riesgos al olvidar cerrarlas
+{V}
+E The doors of wardrobes shall be sliding ones, to avoid risks from forgetting to close them.
+
+@i52 48 8.2_Centros_sanitarios
+Q La anchura mínima de los pasillos será de 180 cm si se trata de áreas de hospitalización, 220 cm si son servicios centrales.
+C corridors of hospitals and health centres: central services; 180 cm in wards{HB}
+R {own}
+S P4 n § 220 § cm § >=
+{V}
+E The minimum width of the corridors shall be 180 cm in the case of wards, 220 cm if they are central services.
+
+@i53 49 8.4_Centros_culturales
+Q la altura de la cartela estará entre 90 cm y 110 cm
+C label on a stand beside a thing on show, on a plane sloping 30 to 45 degrees; models and raised plans stand at the same height, and labels along a nature trail too{HB}
+R {own}
+S P64 r § 90 to 110 § cm § between
+{V}
+E the height of the label shall be between 90 cm and 110 cm
+
+@i54 49 9.1.1_Espacios_de_uso_comunitario
+Q Estarán a una altura entre 90 y 140 cm.
+C letter boxes in the hall of a block of flats, let into the wall where possible{HB}
+R {own}
+S P25 r § 90 to 140 § cm § between
+{V}
+E They shall be at a height between 90 and 140 cm.
+
+@i55 50 9.1.2.1_Cocina
+Q Es necesario contar con luces adicionales que enfoquen directamente la zona de trabajo, sin que produzcan sombras ni deslumbramiento, y puedan seleccionarse según la tarea.
+C {bu}; kitchen of a home; best under the wall cupboards
+R {own}
+S T160 q § luces adicionales que enfoquen directamente la zona de trabajo
+{L}
+E It is necessary to have additional lights that focus directly on the work area, without producing shadows or glare, and that can be selected according to the task.
+
+@i56 50 9.1.2.1_Cocina
+Q Las griferías serán monomando, mezcladoras, en las que la apertura, cierre y mezcla del agua se efectúa mediante una sola manecilla.
+C {bu}; kitchen and bathroom of a home
+R {own}
+S T191 q § se efectúa mediante una sola manecilla
+{V}
+E The taps shall be single-lever mixers, in which opening, closing and mixing the water is done by means of a single handle.
+
+@i57 51 9.1.2.1_Cocina
+Q Evitar aquellos en que la información aparece solo visualmente. * Indicación auditiva de pulsación. * Todos los pulsadores deben ser de presión y estar sobreelevados.
+C {bu}; controls of household appliances
+R {own}
+S T471 q § Todos los pulsadores deben ser de presión y estar sobreelevados
+{V}
+E Avoid those in which the information appears only visually. * Audible indication of pressing. * All push buttons must be of the pressure kind and be raised.
+
+@i58 51 9.2_Residencias_para_personas_mayores
+Q Su centro estará a una altura de 150 cm del suelo
+C name plate beside the door of a room in a home for old people, on the right; 135 to 165 cm in all; 10 cm lower than in other buildings, because many who live there are about 160 cm tall{HB}
+R {own}
+S P64 n § 150 § cm § =
+{V}
+L - - A-SIZE § c § población que reside en estos edificios § A note says that the sign hangs lower because many who live there are shorter § REF-01274
+E Its centre shall be at a height of 150 cm from the floor
+
+@i59 53 9.2_Residencias_para_personas_mayores
+Q Si se realizan obras, reparación de averías, remodelaciones, etc., que impliquen cambiar muebles u objetos de sitio (aunque sea provisionalmente), se avisará a los residentes.
+C {bu}; homes for old people
+R {own}
+S T619 q § se avisará a los residentes
+{V}
+E If works, repairs, remodelling, etc. are carried out that involve moving furniture or objects (even provisionally), the residents shall be told.
+
+@m1 86 1.1.1.1_Características
+Q se accederá mediante un desnivel cuya pendiente máxima no sobrepase el 6% y su pendiente transversal se sitúe en el 1,5%
+C way into a metro station, only where it cannot be level with the street{HB}
+R {own}
+S P3 n § 6 § % § <=
+{V}
+E access shall be by a change of level whose maximum slope does not exceed 6% and whose cross slope is 1.5%
+
+@m2 93 1.2.3.1_Diseño
+Q Se debe controlar la reverberación del sonido utilizando materiales absorbentes de sonido en los techos o paneles aislantes sobre los muros.
+C {me}; halls of metro stations
+R {own}
+S T049 q § materiales absorbentes de sonido en los techos
+{V}
+E The reverberation of sound must be controlled by using sound-absorbing materials on the ceilings or insulating panels on the walls.
+
+@m3 93 1.2.3.1_Diseño
+Q Distinta coloración o decoración en cada planta.
+C {me}; halls of metro stations
+R {own}
+S T233 q § Distinta coloración o decoración en cada planta
+{L}
+E Different colouring or decoration on each floor.
+
+@m4 94 1.2.3.5_Señalización
+Q Instalación de un bucle magnético que convierta las señales sonoras en magnéticas y puedan ser captadas por un audífono.
+C {me}; hall of a metro station; at the ticket window too
+R {own}
+S T006 q § un bucle magnético
+{D}
+E Installation of an induction loop that converts sound signals into magnetic ones that can be picked up by a hearing aid.
+
+@m5 94 1.2.3.5_Señalización
+Q Colocación de los altavoces de megafonía siguiendo un orden concreto e idéntico en todas las zonas, recomendándose su ubicación en las esquinas y sobre las taquillas. Su funcionamiento debe ser constante y permanente, de esta forma se facilita la orientación dentro del vestíbulo de la estación.
+C {me}; hall of a metro station
+R {own}
+S T272 q § altavoces de megafonía siguiendo un orden concreto e idéntico en todas las zonas
+{V}
+E Placing of the public address loudspeakers following a definite and identical order in all areas, with the recommendation to locate them at the corners and above the ticket windows. They must work constantly and permanently; in this way orientation within the station hall is made easier.
+
+@m6 97 1.3.2.4_Señalización
+Q mediante una franja de 50 cm de anchura, de textura y coloración diferentes y bien contrastadas con el pavimento circundante
+C strip along the edge of a platform, metro and railway; phosphorescent yellow is advised{HB}
+R {own}
+S P130 n § 50 § cm § =
+{V}
+E by means of a strip 50 cm wide, of different texture and colour, well contrasted with the surrounding paving
+
+@m7 98 1.4.1_Suelo_de_los_coches
+Q El suelo o piso de los coches debe quedar al mismo nivel que el pavimento del andén
+C {me}; metro train and platform
+R {own}
+S T022 q § al mismo nivel que el pavimento del andén
+{V}
+E The floor of the carriages must be at the same level as the surface of the platform
+
+@s1 113 3_Señalización
+Q siempre que sea posible se realizará simultáneamente de forma visual, táctil y sonora
+C {co}; signs and signals
+R {own}
+S T128 q § simultáneamente de forma visual, táctil y sonora
+{V}
+E whenever possible it shall be done simultaneously in visual, tactile and audible form
+
+@s2 115 3.1.1.2_Características_de_la_rotulación
+Q The Canadian National Institute for the Blind (CNIB) en su Access Guidelines (1989) recomienda que el contraste entre la letra y el fondo sea, como mínimo, de un 70%.
+C {co}; as the handbook reports the Canadian institute; how the contrast is measured is not said, so it is not put beside the differences of light reflectance held
+R f § un § - § The Canadian National Institute for the Blind (CNIB), Access Guidelines (1989) § su § nd
+S T378 q § como mínimo, de un 70%
+{L}
+E The Canadian National Institute for the Blind (CNIB) in its Access Guidelines (1989) recommends that the contrast between the letter and the background be at least 70%.
+
+@s3 115 3.1.1.2_Características_de_la_rotulación
+Q El material del soporte de la rotulación será mate o, al menos, con un factor de pulimento inferior al 15%, y esto se aplicará tanto al fondo como a los caracteres o pictogramas.
+C {co}; signs
+R {own}
+S T139 q § mate o, al menos, con un factor de pulimento inferior al 15%
+{L}
+E The material of the sign's support shall be matt or, at least, have a gloss factor below 15%, and this shall apply both to the background and to the characters or pictograms.
+
+@s4 116 3.1.1.2_Características_de_la_rotulación
+Q Toda la información puede tener que ser leída a distancias muy cortas (lo ideal sería que la persona pudiese acercarse hasta 5 cm)
+C signs, plans and directories: nothing stands before them, so that one can come so near; the ideal{HB}
+R {own}
+S P154 n § 5 § cm § <=
+{L}
+E All the information may have to be read at very short distances (ideally the person would be able to come as close as 5 cm)
+
+@s5 116 3.1.2.1_Adosados_a_paramentos_verticales
+Q La altura, medida desde el pavimento, estará entre 145-175 cm, centrado a 160 cm.
+C sign on a wall, middle at 160 cm, on the right of a door; street number, floor and room signs, labels in exhibitions, bus stops; homes for old people 10 cm lower{HB}
+R {own}
+S P64 r § 145 to 175 § cm § between
+{V}
+E The height, measured from the paving, shall be between 145-175 cm, centred at 160 cm.
+
+@s6 116 3.1.2.1_Adosados_a_paramentos_verticales
+Q habrá una doble señalización, ubicándose esta segunda entre 95-125 cm, centrada a 110 cm
+C second sign, lower, where many children come: schools, nurseries, playgrounds; middle at 110 cm{HB}
+R {own}
+S P64 r § 95 to 125 § cm § between
+{V}
+E there shall be double signing, the second being located between 95-125 cm, centred at 110 cm
+
+@s7 116 3.1.2.1_Adosados_a_paramentos_verticales
+Q la altura estará entre 120 y 180 cm del suelo, con la línea central a 160 cm
+C map, directory or other sign on a wall that holds much information, indoors and outdoors{HB}
+R {own}
+S P64 r § 120 to 180 § cm § between
+{V}
+E the height shall be between 120 and 180 cm from the floor, with the centre line at 160 cm
+
+@s8 117 3.1.2.2_Colgantes
+Q Deben evitarse, por la imposibilidad de acercarse e interactuar con ellos, por lo que resultan inaccesibles para las personas con visión muy reducida o nula.
+C {co}; signs that hang from the ceiling
+R {fi}
+S T524 q § por la imposibilidad de acercarse e interactuar con ellos
+L BLIND b210 A-NOSIGHT § n § personas con visión muy reducida o nula
+H signs that hang from the ceiling § resultan inaccesibles para las personas con visión muy reducida o nula § unnamed § unnamed
+E They must be avoided, because it is impossible to come close to them and interact with them, so that they are inaccessible for people with very reduced or no vision.
+
+@s9 118 3.1.3_Pictogramas
+Q Su tamaño debe guardar la proporción 10 x 5 y será, como mínimo, de 10 cm de alto y 5 cm de ancho.
+C pictogram on a sign: its width, the shorter side; 10 cm high{HB}
+R {own}
+S P22 n § 5 § cm § >=
+{V}
+E Its size must keep the proportion 10 x 5 and shall be at least 10 cm high and 5 cm wide.
+
+@s10 118 3.1.4.1_Contraste_de_color
+Q A menudo, colores que parecen muy diferentes entre sí, como verde y marrón, gris y rosa, son muy similares tonalmente y tienen poco contraste para ser útiles
+C {li}; the handbook advises to copy colours in black and white and to compare the greys
+R {fi}
+S T466 q § son muy similares tonalmente y tienen poco contraste para ser útiles
+{L}
+H verde y marrón, gris y rosa § verde y marrón, gris y rosa, son muy similares tonalmente y tienen poco contraste para ser útiles § own_sample § named
+E Often, colours that seem very different from each other, such as green and brown, grey and pink, are very similar in tone and have too little contrast to be useful
+
+@s11 121 3.2.1_Señales_táctiles
+Q La altura del relieve debe medir entre 1 mm y 1,5 mm; el ancho del trazo debe ser de 1,5-2 mm; los bordes deben estar suavemente redondeados (una sección medio redondeada no es aceptable). La altura mínima del carácter debe ser de 15 mm y máxima de 50 mm.
+C raised letters and symbols to be read by touch; strokes 1.5 to 2 mm wide with gently rounded edges{HB}
+R {own}
+S P23 r § 1 to 1.5 § mm § between
+S P17 r § 15 to 50 § mm § between
+{V}
+E The height of the relief must measure between 1 mm and 1.5 mm; the width of the stroke must be 1.5-2 mm; the edges must be gently rounded (a half-rounded section is not acceptable). The minimum height of the character must be 15 mm and the maximum 50 mm.
+
+@s12 121 3.2.1_Señales_táctiles
+Q una señal táctil debe ser realizada en altorrelieve, y no grabada
+C {co}; braille for those who see hardly anything, large raised letters for those who see a little or do not read braille
+R {own}
+S T499 q § realizada en altorrelieve, y no grabada
+{V}
+E a tactile sign must be made in high relief, and not engraved
+
+@s13 121 3.2.2_Sistema_braille
+Q Distancia entre puntos adyacentes del mismo cajetín (horizontal o vertical): 2,5 mm. * Distancia entre el punto 1 de una celdilla y el punto 1 de la celdilla adyacente: 6 mm. * Espacio interlineal: 10 mm.
+C {co}; braille as the Spanish organisation of the blind has standardised it
+R {own}
+S T221 q § Distancia entre puntos adyacentes del mismo cajetín (horizontal o vertical): 2,5 mm
+{V}
+E Distance between adjacent dots of the same cell (horizontal or vertical): 2.5 mm. * Distance between dot 1 of one cell and dot 1 of the adjacent cell: 6 mm. * Space between lines: 10 mm.
+
+@s14 122 3.2.3_Franjas_señalizadoras_(pavimentos_táctiles)
+Q Si, por el contrario, se utilizan de una manera excesiva o inadecuada, lo único que producirán será el efecto contrario, generando confusión (el sentido del tacto se satura fácilmente).
+C {co}; tactile paving
+R {fi}
+S T010 q § generando confusión (el sentido del tacto se satura fácilmente)
+{V}
+H tactile paving used too much or in the wrong way § lo único que producirán será el efecto contrario, generando confusión § unnamed § unnamed
+E If, on the contrary, they are used in an excessive or unsuitable way, all they will produce is the opposite effect, creating confusion (the sense of touch is easily saturated).
+
+@s15 123 3.2.3.3_Franja-guía_de_dirección
+Q La franja-guía debe tener, en exteriores, una anchura de 120 cm para que pueda ser fácilmente detectada y seguida, pudiendo ser de una anchura menor en interiores.
+C guide strip outdoors, over squares and boulevards to the places to cross{HB}
+R {own}
+S P120 n § 120 § cm § =
+{V}
+E The guide strip must have, outdoors, a width of 120 cm so that it can easily be detected and followed, and may be narrower indoors.
+
+@s16 124 3.2.3.3_Franja-guía_de_dirección
+Q Las dimensiones de estos puntos será de 150x150 cm.
+C field where guide strips meet, laid with ribs aslant or crossed{HB}
+R {own}
+S P121 n § 150 § cm § =
+{V}
+E The dimensions of these points shall be 150x150 cm.
+
+@s17 126 3.2.4.1_Modelos_o_maquetas
+Q Se ubicarán preferiblemente sobre un soporte horizontal o inclinado entre 30º-45º de la horizontal. La altura del soporte será de 90-110 cm, medida desde el pavimento.
+C {co}; models of a building or place, to be read by touch
+R {own}
+S T222 q § un soporte horizontal o inclinado entre 30º-45º de la horizontal
+{V}
+E They shall preferably be located on a horizontal support or one inclined between 30º-45º from the horizontal. The height of the support shall be 90-110 cm, measured from the paving.
+
+@s18 128 3.3_Señalización_sonora
+Q Se recomienda una utilización moderada de la señalización sonora específica, dado el alto nivel de contaminación acústica de los entornos urbanos y las edificaciones.
+C {co}; sounds that help to find the way, outdoors and indoors
+R {own}
+S T272 q § una utilización moderada de la señalización sonora específica
+{V}
+E Moderate use of specific audible signalling is recommended, given the high level of noise pollution of urban surroundings and buildings.
+
+@s19 129 3.3.2_Semáforos_sonoros
+Q El volumen de la emisión sonora del semáforo se regulará mediante sensores que adecuen su intensidad con respecto al ruido ambiental en cada momento
+C {co}; signals at crossings
+R {own}
+S T336 q § mediante sensores que adecuen su intensidad con respecto al ruido ambiental
+{V}
+E The volume of the sound emitted by the signal shall be regulated by sensors that adapt its intensity to the ambient noise at each moment
+
+@s20 130 3.3.2_Semáforos_sonoros
+Q Otros sistemas de activación por el usuario (pulsador en el poste del semáforo) no son adecuados. Si el semáforo no puede ser activado mediante sistema Ciber o similar, deberá activarse automáticamente en cada ciclo verde.
+C {co}; signals at crossings; the "Ciber" is a remote control that the person carries
+R {own}
+S T336 q § pulsador en el poste del semáforo) no son adecuados
+{V}
+E Other systems of activation by the user (push button on the signal post) are not suitable. If the signal cannot be activated by the Ciber system or similar, it must be activated automatically in each green cycle.
+
+@s21 132 4.2.1_Mandos_directos
+Q Para las personas con deficiencia visual puede ser muy difícil localizar el mando e imposible saber si se ha activado, a menos que haya una señal auditiva de confirmación.
+C {co}; touch switch, which asks for the finger to be placed with precision
+R {fi}
+S T471 q § muy difícil localizar el mando e imposible saber si se ha activado
+L BLIND b210 A-NOSIGHT § n § personas con deficiencia visual
+H a touch switch without a sound § muy difícil localizar el mando e imposible saber si se ha activado, a menos que haya una señal auditiva de confirmación § unnamed § unnamed
+E For people with visual impairment it can be very difficult to find the control and impossible to know whether it has been activated, unless there is an audible signal of confirmation.
+
+@s22 137 4.3_Máquinas_expendedoras
+Q las teclas deben ser discernibles visual y táctilmente. Las teclas deberán sobresalir ( 2 mm de la superficie y estarán separadas entre sí un mínimo de 3 mm.
+C {co}; keys of vending machines and cash points; in the digital copy a sign is lost before "2 mm"
+R {own}
+S T471 q § discernibles visual y táctilmente
+{V}
+E the keys must be discernible by sight and by touch. The keys must project ( 2 mm from the surface and be separated from each other by a minimum of 3 mm.
+
+@s23 137 4.3_Máquinas_expendedoras
+Q De existir pantalla de visualización, se situará entre 100 y 140 cm, con una ligera inclinación (15-30º).
+C screen of a vending machine or cash point; to be seen from at least 100 cm away{HB}
+R {own}
+S P64 r § 100 to 140 § cm § between
+{L}
+E If there is a display screen, it shall be located between 100 and 140 cm, with a slight inclination (15-30º).
+
+@s24 137 4.3_Máquinas_expendedoras
+Q Los caracteres deben ser de palo recto, sin adornos, de 4,8 mm de alto (medida basada en la ele mayúscula, "L").
+C characters on the screen of a vending machine{HB}
+R {own}
+S P15 n § 4.8 § mm § =
+{L}
+E The characters must be sans serif, without ornament, 4.8 mm high (measurement based on the capital L, "L").
+
+@s25 139 4.4.2_Localización_y_utilización_de_los_elementos_interactivos
+Q El tamaño mínimo de las teclas será de 10 x 10 mm y el de la numeración sobre ellas de 5 mm.
+C keys of a cash point; public telephones are given the same sizes{HB}
+R {own}
+S P74 n § 10 § mm § >=
+S P15 n § 5 § mm § >= § § numbers on the keys
+{V}
+E The minimum size of the keys shall be 10 x 10 mm and that of the numbering on them 5 mm.
+
+@s26 137 4.4.1_Localización_del_terminal
+Q se señalizará su presencia y posición mediante pavimento diferenciado táctil y visualmente de 120 x 120 cm, delante del cajero
+C field before a cash point in a large public place, 120 cm each way; not of ribs, which are kept for guide strips and changes of level{HB}
+R {own}
+S P121 n § 120 § cm § =
+{V}
+E its presence and position shall be marked by paving distinguished by touch and by sight, of 120 x 120 cm, in front of the cash point
+
+@s27 139 4.4.3_Acceso_a_la_información_ofrecida_por_pantalla
+Q Es imprescindible para garantizar el acceso a la información que sale en pantalla. El usuario dispondrá de un auricular personal que debe conectar al terminal
+C {co}; spoken information at a cash point
+R {own}
+S T380 q § imprescindible para garantizar el acceso a la información que sale en pantalla
+{V}
+E It is essential in order to guarantee access to the information that appears on screen. The user shall have a personal earphone that must be connected to the terminal
+
+@s28 140 4.5_Atención_a_través_de_ticket_de_turno
+Q Este sistema plantea grandes dificultades a las personas con deficiencia visual, que se ven obligadas a depender de la buena voluntad de otro usuario.
+C {co}; queue tickets whose number is called on a screen alone
+R {fi}
+S T311 q § plantea grandes dificultades a las personas con deficiencia visual
+L BLIND b210 A-NOSIGHT § n § personas con deficiencia visual
+H queue numbers shown on a screen alone § plantea grandes dificultades a las personas con deficiencia visual, que se ven obligadas a depender de la buena voluntad de otro usuario § unnamed § unnamed
+E This system poses great difficulties for people with visual impairment, who find themselves forced to depend on the good will of another user.

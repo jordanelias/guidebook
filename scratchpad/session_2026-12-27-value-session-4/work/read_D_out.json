@@ -1,0 +1,92 @@
+{
+ "packet": "scratchpad/session_2026-12-27-value-session-4/work/read_D.json",
+ "rows": [
+  {
+   "id": 11519,
+   "ok": true
+  },
+  {
+   "id": 11520,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Slipping was not tested on the 12 m ramp: section 2.2 (printed p. 12-13) says the main ramp's rough surface made that impossible, so a separate short ramp with smooth Pergo flooring was used, at 1:10 and 1:8.57 only, with people braking hard on the way down; powered chairs were in that test too (section 3.1.2, 'Testing av sklirisiko i kortrampe'). No length of stretch was varied for slipping.",
+     "correct": "the testers' view of the danger of slipping, in their discussion; slipping was tested on a separate short, smooth ramp indoors at 1:10 and 1:8.57, with manual and powered wheelchairs and rollators braking hard on the way down, not on the 12 m ramp; stretches of 5 and 10 m were not compared; not of how tiring the way is"
+    },
+    {
+     "field": "groups",
+     "problem": "A-EFFORT is the need for a way that costs little energy; the passage is about slipping and speed, and the row's own setting says it is not about how tiring the way is.",
+     "correct": "MOB, d465, d450 only (no A-EFFORT)"
+    }
+   ]
+  },
+  {
+   "id": 242,
+   "ok": true,
+   "judgment": {
+    "ok": true,
+    "why": "Each statement in the new reason was checked and holds: the two figures' cases (DIN 18040-1 4.3.8.2, at most 6 %; Belgian guide p. 65, 5 % over 10 m), the Irish sentence (row 11516), the American report (table 11 and text on PDF p. 52 and 55: 25 of 57 did not reach the 30 to 40 ft class at 1:12, 17 of 57 went under 5 ft; '1:16 slope for 20 feet ... at least 95 percent'), the Norwegian 10 m at 1:20 to 1:10 (p. 24), and the 10 m between landings on footpaths (DIN 18040-1). No finding on this measure in the database calls a shorter stretch worse. That the findings were looked through is the session's own account and cannot be checked from a source."
+   }
+  },
+  {
+   "id": 11116,
+   "ok": true
+  },
+  {
+   "id": 8433,
+   "ok": true
+  },
+  {
+   "id": 8757,
+   "ok": true
+  }
+ ],
+ "questions": [
+  {
+   "key": "q11",
+   "ok": true,
+   "faults": []
+  },
+  {
+   "key": "q11t",
+   "ok": false,
+   "faults": [
+    "The 2.30 m is from the Flemish building rule and holds in every part of a building open to the public: too wide: it holds only in the parts built, altered or extended with a permit, and article 12 section 2 lifts it where it would cause a problem of construction on storeys above on which no works were planned (row 8433): say 'holds in the parts of a building open to the public that are built, altered or extended, unless it would cause a problem of construction on a storey above where no works are planned'",
+    "A European concept of 1996, which says that tall people constantly have to stoop under low-hanging things: the source says they 'constantly have to be on the look out and need to stoop to avoid low-hanging objects': 'constantly' belongs to being on the look-out: say 'constantly have to watch out for low-hanging things and stoop to avoid them'"
+   ]
+  },
+  {
+   "key": "q12",
+   "ok": true,
+   "faults": []
+  },
+  {
+   "key": "q12w",
+   "ok": true,
+   "faults": []
+  },
+  {
+   "key": "q71",
+   "ok": false,
+   "faults": [
+    "The lower figures are not shown as the answer, because each is for another kind of stair: not true of the Japanese 160 mm: that is for ordinary stairs used by many people in a building and for steps on paths on its plot (rows 8125 and 8180); what sets it apart is that it is a higher standard for owners who ask to have a plan approved, not the kind of stair: say 'because each is for another kind of stair or, in Japan, a higher standard that an owner chooses'"
+   ]
+  },
+  {
+   "key": "q71b",
+   "ok": false,
+   "faults": [
+    "a blind person with a cane in Scotland says that a very shallow kerb is harder to find than a higher one: firmer than the words: the source has 'might not be as easily identifiable as some as a steeper or higher one' (row 7412): say 'may be harder to find'"
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Ramp, Table 11 B (REF-01005)",
+   "page": 55,
+   "quote": "Distance Traveled by All Others ... 30 [to] 40 [ft] 1:12 65 (98)",
+   "what": "Of the 67 disabled people without a wheelchair, 65 went 30 to 40 ft (9 to 12 m) up the ramp at 1:12, one stopped at 21 to 29 ft and one is missing data. No row read here holds it. The group includes the semi-ambulant and ambulant subjects; q12w, which quotes the report only for 'may have difficulty with steep ramps', would be fairer with it."
+  }
+ ]
+}

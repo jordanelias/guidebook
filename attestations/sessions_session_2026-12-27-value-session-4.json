@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-27-value-session-4",
+ "artifact": "sessions/session_2026-12-27-value-session-4.md",
+ "doctrine_sha": "1ff0e00",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-27-value-session-4.md",
+   "reason": "The record covers one value session: five measures given an answer, ramp slope worked out again, every changed row and question read by another instance, one independent critic and the repairs it led to."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author wrote that the findings on ramp length had been looked through; the critic found American tests of it filed under ramp slope, which the author had not met."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author published answers for tall people and for people whose need is about dizziness from sources that do not speak of them; both were taken back after the critic."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author adjudicated the critic's findings; no further instance did, though another instance read the repaired rows and questions."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic was an instance of the same model as the author, and no critic has read this session's repairs."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The long tables of the rendered pages were not read through."
+  }
+ ],
+ "bias_direction": "The answers lean on guides from Belgium, Britain, Denmark and Québec that name no tests. The tests held are of wheelchair users and people with rollators on ramps; nobody has been measured on stairs.",
+ "independent_reviewer_counterclaim": "The strongest objection is that at most 6 m is shown in large type for every ramp although it holds only up to 6 percent, and steeper ramps have to be far shorter.",
+ "verdict": "DEVIATION-LOGGED"
+}

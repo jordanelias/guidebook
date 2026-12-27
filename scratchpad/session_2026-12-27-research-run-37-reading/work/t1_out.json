@@ -1,0 +1,31 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-37-reading/work/t1.json",
+ "rows": [
+  {
+   "id": 11845,
+   "ok": true
+  }
+ ],
+ "missing": [],
+ "titles": [
+  {
+   "ref": "REF-01274",
+   "ok": true,
+   "correct": "Accessibility for people with blindness and visual impairment"
+  },
+  {
+   "ref": "REF-01275",
+   "ok": true,
+   "correct": "Basic accessibility guide for educational centres"
+  },
+  {
+   "ref": "REF-01276",
+   "ok": true,
+   "correct": "DA DB-SUA / 2 Effective adaptation of the accessibility conditions in existing buildings"
+  }
+ ],
+ "direction": {
+  "ok": true,
+  "why": "Note 1 hangs on the heading 'Dimensiones mínimas de plataforma' (width x depth) and says platforms smaller than those sizes would not be usable by wheelchair users, only by other people with reduced mobility, and must carry a sign forbidding wheelchair use. So smaller shuts wheelchair users out and larger serves them. Limits: it speaks of vertical lifting platforms only (inclined ones are table A.2, with no such note), of wheelchair users, and of falling below the minimum; it does not say that growth beyond the minimum brings further benefit."
+ }
+}

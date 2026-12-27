@@ -1,0 +1,98 @@
+{
+"specs": [
+472,
+473,
+474,
+475,
+519,
+520,
+521,
+522
+],
+"rs472": {
+"specification_id": 472,
+"parameter_id": 5,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs473": {
+"specification_id": 473,
+"parameter_id": 5,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs474": {
+"specification_id": 474,
+"parameter_id": 5,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs475": {
+"specification_id": 475,
+"parameter_id": 5,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs519": {
+"specification_id": 519,
+"parameter_id": 12,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs520": {
+"specification_id": 520,
+"parameter_id": 12,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs521": {
+"specification_id": 521,
+"parameter_id": 12,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs522": {
+"specification_id": 522,
+"parameter_id": 12,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"cmp": {
+"extraction_id": 11742,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"sc": {
+"relation_id": 1636,
+"from_extraction_id": 242,
+"relation": "same_case_as",
+"dry_run": false
+},
+"d95": {
+"parameter_id": 95,
+"canonical_en": "clear dimensions of the platform",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "Note 1 to table A.1: platforms smaller than the sizes given would not be usable by wheelchair users. It speaks of platforms that go straight up; how far a platform larger than the least helps is not said.",
+"direction_ref_id": "REF-01276",
+"dry_run": false
+}
+}

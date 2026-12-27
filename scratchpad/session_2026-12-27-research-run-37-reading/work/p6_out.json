@@ -1,0 +1,357 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-37-reading/work/p6.json",
+ "rows": [
+  {
+   "id": 11778,
+   "ok": true
+  },
+  {
+   "id": 11779,
+   "ok": true
+  },
+  {
+   "id": 11780,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out the alternative 'o se dispongan medidas compensatorias que reduzcan el riesgo'",
+     "correct": "stairs open to the public, difference in height between the risers of one flight; a greater difference is accepted if measures are taken that reduce the risk; elsewhere any difference that exists is accepted; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+    }
+   ]
+  },
+  {
+   "id": 11781,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out the condition 'En el caso de que la prolongación del pasamanos interfiera con la circulación'; and the source does not limit this line to stairs open to the public",
+     "correct": "stair where the run-on of the handrail would get in the way of people passing; the building code asks for the handrail to run on beyond the ends; the same is accepted of ramps; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+    }
+   ]
+  },
+  {
+   "id": 11782,
+   "ok": true
+  },
+  {
+   "id": 11783,
+   "ok": true
+  },
+  {
+   "id": 11784,
+   "ok": true
+  },
+  {
+   "id": 11785,
+   "ok": true
+  },
+  {
+   "id": 11786,
+   "ok": true
+  },
+  {
+   "id": 11787,
+   "ok": true
+  },
+  {
+   "id": 11788,
+   "ok": true
+  },
+  {
+   "id": 11789,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "note 3 also asks 'que permitan el acceso a los mismos servicios'; left out",
+     "correct": "entrance; one much like the main one, in regular use and not locked, giving access to the same services, and signed at the main entrance with the distance to it; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+    }
+   ]
+  },
+  {
+   "id": 11790,
+   "ok": true
+  },
+  {
+   "id": 11791,
+   "ok": true
+  },
+  {
+   "id": 11792,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out both conditions: counter under 3 m and tables in accessible areas",
+     "correct": "bar counters less than 3 m long in bars and cafés, if there are tables in accessible areas; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+    }
+   ]
+  },
+  {
+   "id": 11793,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out the second exception: 'y en la terraza del alojamiento las condiciones existentes'",
+     "correct": "rooms and flats for guests in wheelchairs, in hotels and the like; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; other than in kitchens (1.50 m) and on the terrace, where what exists is accepted"
+    }
+   ]
+  },
+  {
+   "id": 11794,
+   "ok": true
+  },
+  {
+   "id": 11795,
+   "ok": true
+  },
+  {
+   "id": 11796,
+   "ok": true
+  },
+  {
+   "id": 11797,
+   "ok": true
+  },
+  {
+   "id": 11798,
+   "ok": true
+  },
+  {
+   "id": 11799,
+   "ok": true
+  },
+  {
+   "id": 11800,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "the provision is defined as a touch sign on the wall beside the door; the source speaks of the free distance from the door handle to the corner",
+     "correct": "handle-side door clearance"
+    }
+   ]
+  },
+  {
+   "id": 11801,
+   "ok": true
+  },
+  {
+   "id": 11802,
+   "ok": true
+  },
+  {
+   "id": 11803,
+   "ok": true
+  },
+  {
+   "id": 11804,
+   "ok": true
+  },
+  {
+   "id": 11805,
+   "ok": true
+  },
+  {
+   "id": 11806,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d450 and A-STABLE rest on 'The passage is about people with reduced mobility who walk'; the passage is about evacuation chairs, for people who cannot walk down, and says nothing of people who walk",
+     "correct": "MOB (context), d465 (context), A-REACH or no access need: annex A is about 'usuarios de silla de ruedas y personas con movilidad reducida'; drop d450 and A-STABLE"
+    }
+   ]
+  },
+  {
+   "id": 11807,
+   "ok": true
+  },
+  {
+   "id": 11808,
+   "ok": true
+  },
+  {
+   "id": 11809,
+   "ok": true
+  },
+  {
+   "id": 11810,
+   "ok": true
+  },
+  {
+   "id": 11811,
+   "ok": true
+  },
+  {
+   "id": 11812,
+   "ok": true
+  },
+  {
+   "id": 11813,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "page image p. 8: 80 x 125 cm stands in the row 'Con una puerta o dos enfrentadas', not under 'Con puertas adyacentes'",
+     "correct": "platform that goes straight up, one door or two facing each other; wheelchair user without a helper, in a hand-pushed or small powered chair (type A); only in blocks of flats with no flat for wheelchair users and in buildings under 1000 m2; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; width"
+    }
+   ]
+  },
+  {
+   "id": 11814,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "page image p. 8: 80 x 125 cm stands in the row 'Con una puerta o dos enfrentadas', not under 'Con puertas adyacentes'",
+     "correct": "platform that goes straight up, one door or two facing each other; wheelchair user without a helper, in a hand-pushed or small powered chair (type A); only in blocks of flats with no flat for wheelchair users and in buildings under 1000 m2; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; depth"
+    }
+   ]
+  },
+  {
+   "id": 11815,
+   "ok": true
+  },
+  {
+   "id": 11816,
+   "ok": true
+  },
+  {
+   "id": 11817,
+   "ok": true
+  },
+  {
+   "id": 11818,
+   "ok": true
+  },
+  {
+   "id": 11819,
+   "ok": true
+  },
+  {
+   "id": 11820,
+   "ok": true
+  },
+  {
+   "id": 11821,
+   "ok": true
+  },
+  {
+   "id": 11822,
+   "ok": true
+  },
+  {
+   "id": 11823,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Table B.1, third column, sets a condition for these cars: 'Las puertas se sitúan lo más alejadas del rincón'; left out",
+     "correct": "lift car in an existing block of flats, doors on two adjoining sides, each as far as possible from the corner between them; may be too small for powered chairs; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; width and depth alike"
+    }
+   ]
+  },
+  {
+   "id": 11824,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Table B.1, third column, sets a condition for these cars: 'Las puertas se sitúan lo más alejadas del rincón'; left out",
+     "correct": "lift car in an existing block of flats, doors on two adjoining sides, each as far as possible from the corner between them; may be too small for powered chairs; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; or else this width, with a depth of 140 cm"
+    }
+   ]
+  },
+  {
+   "id": 11825,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Table B.1, third column, sets a condition for these cars: 'Las puertas se sitúan lo más alejadas del rincón'; left out",
+     "correct": "lift car in an existing block of flats, doors on two adjoining sides, each as far as possible from the corner between them; may be too small for powered chairs; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; or else this depth, with a width of 120 cm"
+    }
+   ]
+  },
+  {
+   "id": 11826,
+   "ok": true
+  },
+  {
+   "id": 11827,
+   "ok": true
+  },
+  {
+   "id": 11828,
+   "ok": true
+  },
+  {
+   "id": 11829,
+   "ok": true
+  },
+  {
+   "id": 11830,
+   "ok": true
+  },
+  {
+   "id": 11831,
+   "ok": true
+  },
+  {
+   "id": 11832,
+   "ok": true
+  },
+  {
+   "id": 11833,
+   "ok": true
+  },
+  {
+   "id": 11834,
+   "ok": true
+  },
+  {
+   "id": 11835,
+   "ok": true
+  },
+  {
+   "id": 11836,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Tabla B.2",
+   "page": 11,
+   "quote": "100 x 125 cm (anchura x profundidad) 450 kg Silla manual o motorizada de tipo A sin acompañante; 110 x 140 cm (anchura x profundidad) 630 kg Silla manual o motorizada de tipo A o B con la presencia de un acompañante",
+   "what": "least lift car sizes with one entrance or two opposite, from UNE EN 81-70, by type of wheelchair"
+  },
+  {
+   "clause": "A.3",
+   "page": 9,
+   "quote": "dispondrán de señales audi- tivas y luminosas durante todo su recorrido que deben activarse antes de que el movimiento tenga lugar",
+   "what": "sound and light signals of a platform moving along a stair, begun before it moves"
+  },
+  {
+   "clause": "A.2",
+   "page": 7,
+   "quote": "Deben disponer de un dispositivo de llamada para recibir asistencia.",
+   "what": "call device for help at a vertical platform lift"
+  },
+  {
+   "clause": "C.2",
+   "page": 16,
+   "quote": "En establecimientos y edificios públicos en los que no hubiera disponibilidad de espacio suficiente se admiten soluciones con transferencia a un solo lado",
+   "what": "toilet with room to move over on one side only accepted where space is short"
+  },
+  {
+   "clause": "3 Tabla 2, SUA 2-1.1 and nota 1",
+   "page": 5,
+   "quote": "En el caso de que no se pueda modificar el elemento fijo por ser estructural, se admite lo existente y deben adoptarse medidas compensatorias que reduzcan el riesgo",
+   "what": "fixed structural obstacles that people may strike: kept, but marked, 'incluso para personas con discapacidad visual', and better lit"
+  }
+ ]
+}
