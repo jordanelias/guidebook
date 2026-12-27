@@ -950,7 +950,7 @@ checks:
     prose-only commit). FAILS only when the SAME changeset carries both a research-data path
     (`data/**`, or a `scripts/migrations/data_*.sql` file) and a tooling path (`scripts/**`,
     `.github/**`, `.claude/**`, a numbered schema migration, or `schemas/**`).
-    `data/guidebook.db` itself is a named exception when the changeset is schema-migration-only
+    `data/guidebook.db.gz` itself is a named exception when the changeset is schema-migration-only
     (see the script''s own docstring) — a schema bump shipping with its own blob is the
     established convention, not the shape this check exists to catch. Named residual: a
     `governance/check-registry.yaml` edit registering new tooling classifies `governance`, so it

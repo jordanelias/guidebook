@@ -7,6 +7,9 @@
 > **DDL BANNER — added 2026-08-05. The `CREATE TABLE` blocks below are the
 > 2026-05-05 DESIGN, not the live schema.**
 >
+> **Storage since 2026-12-27:** git holds only `data/guidebook.db.gz`; `data/guidebook.db` is unpacked from it
+> automatically and ignored, so the upload, download and `.gitignore` text below no longer holds.
+>
 > Implementation diverged, in some places substantially. The authoritative source
 > is the database, and it is one query away — never copy a column list out of this
 > document into code:

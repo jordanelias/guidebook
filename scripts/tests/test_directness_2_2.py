@@ -10,6 +10,9 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", ".."))
 from schemas import directness as d  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import dbcore  # noqa: E402
+dbcore.unpack_db()
 
 DB = os.environ.get("GUIDEBOOK_DB_PATH", "/tmp/work14.db")
 fails = []

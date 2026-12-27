@@ -452,6 +452,7 @@ def main():
                         "repeatable. Everything else stays additive.")
     p.add_argument("--selftest", action="store_true", help="Run the round-trip tests and exit")
     args = p.parse_args()
+    dbcore.unpack_db()      # the canonical database, held packed by git
     if args.selftest:
         sys.exit(selftest())
     if not args.scratch:

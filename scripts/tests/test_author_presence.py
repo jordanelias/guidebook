@@ -39,11 +39,12 @@ REPO = pathlib.Path(__file__).resolve().parents[2]
 TMP = tempfile.mkdtemp(prefix="author-presence-")
 DB = os.path.join(TMP, "guidebook.db")
 LOG = os.path.join(TMP, "retrieval-log")
-shutil.copy(REPO / "data" / "guidebook.db", DB)
 sys.path.insert(0, str(REPO / "scripts"))
 sys.path.insert(0, str(REPO))
 os.environ["GUIDEBOOK_DB_PATH"] = DB          # before dbcore resolves a path
 import dbcore  # noqa: E402
+dbcore.unpack_db()
+shutil.copy(REPO / "data" / "guidebook.db", DB)
 from schemas.tier_derivation import VALID_SCOPES_BY_TYPE, derive_tier  # noqa: E402
 
 ENV = dict(os.environ, GUIDEBOOK_DB_PATH=DB, GUIDEBOOK_RETRIEVAL_LOG=LOG)

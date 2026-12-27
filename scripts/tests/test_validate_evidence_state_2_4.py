@@ -16,6 +16,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(REPO, "scripts"))
 from validate_evidence_state import CELL_STATE_REQUIRED, validate_db  # noqa: E402
+import dbcore  # noqa: E402
+dbcore.unpack_db()
 
 fails = []
 

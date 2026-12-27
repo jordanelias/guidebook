@@ -81,7 +81,9 @@ The SQLite database at `data/guidebook.db` is the single source of truth for pro
 - Data changes ship as timestamped SQL migrations: `scripts/migrations/data_<YYYYMMDDHHMMSS>_<slug>.sql`. Forward-only, append-only. Tracked via the `data_migrations` table.
 - The runner is `scripts/migrate_db.py`. It applies pending migrations on push and supports `--rebuild` for CI reproducibility verification.
 
-**Reproducibility invariant.** The committed `data/guidebook.db` must be reproducible from its migration history. CI rebuilds a fresh DB by replaying all migrations and compares key invariants against the committed file. Any direct DB write that bypasses the migration framework fails this check.
+**Storage.** git holds the database only packed, as `data/guidebook.db.gz` (owner, 2026-12-27); `data/guidebook.db` is unpacked from it (`scripts/dbcore.py`, `unpack_db`) and `migrate_db.py` packs it again.
+
+**Reproducibility invariant.** The committed database must be reproducible from its migration history. CI rebuilds a fresh DB by replaying all migrations and compares key invariants against the packed file. Any direct DB write that bypasses the migration framework fails this check.
 
 **Schema documentation.** The SQLite layout is described once, by the migrations. Pydantic modules in `schemas/` exist only where code imports them (RULINGS R5).
 
