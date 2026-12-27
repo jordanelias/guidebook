@@ -135,7 +135,7 @@ E it is allowed for narrowings at single points to have a width of less than 1 m
 Q Se admite que la distancia exigida desde el mecanismo de apertura hasta el rincón exista únicamente en el lado hacia el que abre la puerta.
 C room beside a door between its handle and the corner; the building code asks for 30 cm on both sides{EX}
 R {own}
-S T377 q § únicamente en el lado hacia el que abre la puerta
+S P30 q § únicamente en el lado hacia el que abre la puerta
 {U}
 E It is allowed for the distance required from the opening device to the corner to exist only on the side towards which the door opens.
 

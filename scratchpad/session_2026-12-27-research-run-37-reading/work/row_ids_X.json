@@ -1,0 +1,858 @@
+{
+"x1": {
+"extraction_id": 11845,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 40689,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40690,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "causan reflejos y producen deslumbramiento",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1629
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x1.en": {
+"translation_id": 7345,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x2": {
+"extraction_id": 11846,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 40691,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40692,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "el paso de uno a otro conlleva inseguridad",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1630
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"x2.en": {
+"translation_id": 7346,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x3": {
+"extraction_id": 11847,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 40693,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40694,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40695,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "bandas delimitadoras a ambos lados",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"x3.en": {
+"translation_id": 7347,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x4": {
+"extraction_id": 11848,
+"ref_id": "REF-01274",
+"parameter_id": 121,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40696,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40697,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40698,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "400",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"x4.en": {
+"translation_id": 7348,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x5": {
+"extraction_id": 11849,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 40699,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40700,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40701,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "diferenciación táctil (pavimento de textura muy diferente) y visual (color rojo)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x5.en": {
+"translation_id": 7349,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x6": {
+"extraction_id": 11850,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-420",
+"lens": [
+{
+"link_id": 40702,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40703,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40704,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "dado el excesivo peligro que suponen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1631
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x6.en": {
+"translation_id": 7350,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x7": {
+"extraction_id": 11851,
+"ref_id": "REF-01274",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40705,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40706,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40707,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "12 to 25",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"x7.en": {
+"translation_id": 7351,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x8": {
+"extraction_id": 11852,
+"ref_id": "REF-01274",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 40708,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40709,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40710,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "80 to 100",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"x8.en": {
+"translation_id": 7352,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x9": {
+"extraction_id": 11853,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-090",
+"lens": [
+{
+"link_id": 40711,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40712,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40713,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "No existirán desniveles que se salven con peldaños",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x9.en": {
+"translation_id": 7353,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x10": {
+"extraction_id": 11854,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 40714,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40715,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40716,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "situados todos en el mismo lado para dejar el otro libre",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x10.en": {
+"translation_id": 7354,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x11": {
+"extraction_id": 11855,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-382",
+"lens": [
+{
+"link_id": 40717,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40718,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40719,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un barrido de la totalidad de la puerta",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"x11.en": {
+"translation_id": 7355,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x12": {
+"extraction_id": 11856,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 40720,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40721,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "el contraste de color con la superficie circundante",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x12.en": {
+"translation_id": 7356,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x13": {
+"extraction_id": 11857,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 40722,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40723,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40724,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "supone un peligro por la imposibilidad de ser detectado",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1632
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"x13.en": {
+"translation_id": 7357,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x14": {
+"extraction_id": 11858,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-565",
+"lens": [
+{
+"link_id": 40725,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40726,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40727,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "cambios de textura y color",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"x14.en": {
+"translation_id": 7358,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x15": {
+"extraction_id": 11859,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-471",
+"lens": [
+{
+"link_id": 40728,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40729,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40730,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "dificulta o llega a impedir su uso",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1633
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"x15.MOB": {
+"link_id": 40731,
+"extraction_id": 11859,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"x15.d440": {
+"link_id": 40732,
+"extraction_id": 11859,
+"lens": "icf_code",
+"code": "d440",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"x15.A-PRECISION": {
+"link_id": 40733,
+"extraction_id": 11859,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"x15.en": {
+"translation_id": 7359,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x16": {
+"extraction_id": 11860,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-380",
+"lens": [
+{
+"link_id": 40734,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40735,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40736,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Información verbal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x16.en": {
+"translation_id": 7360,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x17": {
+"extraction_id": 11861,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-090",
+"lens": [
+{
+"link_id": 40737,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40738,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40739,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "elimine la diferencia de altura entre el suelo del andén y del tren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"x17.en": {
+"translation_id": 7361,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x18": {
+"extraction_id": 11862,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-411",
+"lens": [
+{
+"link_id": 40740,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40741,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40742,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Pared de vidrio que abarque toda la longitud del andén",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"x18.en": {
+"translation_id": 7362,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x19": {
+"extraction_id": 11863,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-197",
+"lens": [
+{
+"link_id": 40743,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40744,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40745,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "la desprotección que esto supone al peatón",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1634
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x19.en": {
+"translation_id": 7363,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,264 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-37-reading/work/p4.json",
+ "rows": [
+  {
+   "id": 11665,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "the words stored say what patterns do wrong (confusion, things hard to find); like rows 11588 and 11689 that is a finding",
+     "correct": "finding"
+    },
+    {
+     "field": "harm",
+     "problem": "a sentence saying that a thing confuses and makes objects hard to find carries the harm mark",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 11666,
+   "ok": true
+  },
+  {
+   "id": 11667,
+   "ok": true
+  },
+  {
+   "id": 11668,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the slope is asked for only \"siempre que sea posible\"; the setting gives it as a fixed condition of the height",
+     "correct": "label on a stand beside a thing on show, where possible on a plane sloping 30 to 45 degrees; models and raised plans stand at the same height, and labels along a nature trail too; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 11669,
+   "ok": true
+  },
+  {
+   "id": 11670,
+   "ok": true
+  },
+  {
+   "id": 11671,
+   "ok": true
+  },
+  {
+   "id": 11672,
+   "ok": true
+  },
+  {
+   "id": 11673,
+   "ok": true
+  },
+  {
+   "id": 11674,
+   "ok": true
+  },
+  {
+   "id": 11675,
+   "ok": true
+  },
+  {
+   "id": 11676,
+   "ok": true
+  },
+  {
+   "id": 11677,
+   "ok": true
+  },
+  {
+   "id": 11678,
+   "ok": true
+  },
+  {
+   "id": 11679,
+   "ok": true
+  },
+  {
+   "id": 11680,
+   "ok": true
+  },
+  {
+   "id": 11681,
+   "ok": true
+  },
+  {
+   "id": 11682,
+   "ok": true
+  },
+  {
+   "id": 11683,
+   "ok": true
+  },
+  {
+   "id": 11684,
+   "ok": true
+  },
+  {
+   "id": 11685,
+   "ok": true
+  },
+  {
+   "id": 11686,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "bus stops are named as having the same height, but chapter VI (bus shelter) gives 140-170 cm; only chapter III gives 145-175 cm. The difference is not named",
+     "correct": "sign on a wall, middle at 160 cm, on the right of a door; street number, floor and room signs, labels in exhibitions, bus stops (in the chapter on transport the shelter of a bus stop has 140 to 170 cm, middle at 160 cm); homes for old people 10 cm lower; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 11687,
+   "ok": true
+  },
+  {
+   "id": 11688,
+   "ok": true
+  },
+  {
+   "id": 11689,
+   "ok": true
+  },
+  {
+   "id": 11690,
+   "ok": true
+  },
+  {
+   "id": 11691,
+   "ok": false,
+   "faults": [
+    {
+     "field": "quote",
+     "problem": "the quote starts after \"A menudo,\" (often), which limits the finding; without it all such colours are said to be too alike",
+     "correct": "A menudo, colores que parecen muy diferentes entre sí, como verde y marrón, gris y rosa, son muy similares tonalmente y tienen poco contraste para ser útiles"
+    },
+    {
+     "field": "english",
+     "problem": "the word \"often\" is lost",
+     "correct": "Often, colours that seem very different from each other, such as green and brown, grey and pink, are very similar in tone and have too little contrast to be useful"
+    }
+   ]
+  },
+  {
+   "id": 11692,
+   "ok": true
+  },
+  {
+   "id": 11693,
+   "ok": true
+  },
+  {
+   "id": 11694,
+   "ok": true
+  },
+  {
+   "id": 11695,
+   "ok": true
+  },
+  {
+   "id": 11696,
+   "ok": true
+  },
+  {
+   "id": 11697,
+   "ok": true
+  },
+  {
+   "id": 11698,
+   "ok": true
+  },
+  {
+   "id": 11699,
+   "ok": true
+  },
+  {
+   "id": 11700,
+   "ok": true
+  },
+  {
+   "id": 11701,
+   "ok": true
+  },
+  {
+   "id": 11702,
+   "ok": true
+  },
+  {
+   "id": 11703,
+   "ok": true
+  },
+  {
+   "id": 11704,
+   "ok": true
+  },
+  {
+   "id": 11705,
+   "ok": true
+  },
+  {
+   "id": 11706,
+   "ok": true
+  },
+  {
+   "id": 11707,
+   "ok": true
+  },
+  {
+   "id": 11708,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-NOSIGHT is not warranted: the figure is the height of the printed numbers, read by sight (row 11706, same subject, rightly has BLIND and b210 only)",
+     "correct": "BLIND, b210"
+    }
+   ]
+  },
+  {
+   "id": 11709,
+   "ok": true
+  },
+  {
+   "id": 11710,
+   "ok": true
+  },
+  {
+   "id": 11711,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4 Consideraciones para el diseño de elementos interactivos",
+   "page": 130,
+   "quote": "La proliferación de accionamientos exclusivamente digitales en los electrodomésticos de uso cotidiano (cocinas, microondas, hornos, lavadoras, etc.) dificulta o llega a impedir su uso a las personas mayores, con deficiencia visual o motórica.",
+   "what": "harm finding: controls that are digital only hinder or prevent use by older people and people with visual or motor impairment"
+  },
+  {
+   "clause": "4.5 Atención a través de ticket de turno",
+   "page": 140,
+   "quote": "Información verbal de la sucesión de números de turno de atención.",
+   "what": "the remedy beside the harm in row 11711: queue numbers are spoken"
+  },
+  {
+   "clause": "3.2.3 Andenes (Largo Recorrido)",
+   "page": 108,
+   "quote": "Los andenes de las estaciones donde paren trenes de Largo Recorrido deben contar con escaleras y rampas portátiles, plataformas elevadoras o cualquier otro material necesario que elimine la diferencia de altura entre el suelo del andén y del tren.",
+   "what": "portable ramps or lifting platforms on platforms of long-distance trains"
+  },
+  {
+   "clause": "1.3.2.5 Diseño",
+   "page": 98,
+   "quote": "Pared de vidrio que abarque toda la longitud del andén.",
+   "what": "platform wall with doors that open together with the train's, proposed against falls onto the track"
+  }
+ ]
+}

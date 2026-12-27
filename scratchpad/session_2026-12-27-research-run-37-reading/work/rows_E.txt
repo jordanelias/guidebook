@@ -374,9 +374,10 @@ E Height of the self-service counter: 80 cm- 85 cm. o Height of the lower shelf 
 @e45 4 Accesibilidad._Conceptos_Básicos
 Q Que estos sean llanos o con pendiente suave. Ni los escalones ni las rampas pronunciadas son aptas para toda la población.
 C accessible routes{SC}
-R {own}
+R {fi}
 S T140 q § Ni los escalones ni las rampas pronunciadas son aptas para toda la población
 {W}
+H los escalones ni las rampas pronunciadas § Ni los escalones ni las rampas pronunciadas son aptas para toda la población § own_sample § named
 E That these be flat or with a gentle slope. Neither steps nor steep ramps are suitable for the whole population.
 
 @e46 8 Mobiliario

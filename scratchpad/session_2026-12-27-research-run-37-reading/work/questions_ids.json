@@ -1,0 +1,93 @@
+{
+"q91": {
+"gate_id": 91,
+"parameter_id": 12,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"dry_run": false
+},
+"n91": {
+"gate_id": 101,
+"parameter_id": 12,
+"identity_code": "MOB",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q98": {
+"gate_id": 98,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"dry_run": false
+},
+"n98": {
+"gate_id": 102,
+"parameter_id": 71,
+"identity_code": "BLIND",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q99": {
+"gate_id": 99,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"dry_run": false
+},
+"n99": {
+"gate_id": 103,
+"parameter_id": 71,
+"identity_code": null,
+"icf_code": "b210",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q100": {
+"gate_id": 100,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"dry_run": false
+},
+"n100": {
+"gate_id": 104,
+"parameter_id": 71,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"t7018": {
+"translation_id": 7018,
+"status": "reviewed",
+"dry_run": false
+},
+"t7019": {
+"translation_id": 7019,
+"status": "reviewed",
+"dry_run": false
+},
+"t7020": {
+"translation_id": 7020,
+"status": "reviewed",
+"dry_run": false
+}
+}

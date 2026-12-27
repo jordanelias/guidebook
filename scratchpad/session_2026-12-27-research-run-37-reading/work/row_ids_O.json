@@ -3422,48 +3422,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"o68": {
-"extraction_id": 11603,
-"ref_id": "REF-01274",
-"parameter_id": null,
-"provision_term_id": "TERM-231",
-"lens": [
-{
-"link_id": 39997,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 39998,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 39999,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "el olfato se satura fácilmente y su poder orientador es limitado",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"o68.en": {
-"translation_id": 7103,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "o69": {
 "extraction_id": 11604,
 "ref_id": "REF-01274",
@@ -5415,48 +5373,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"i38": {
-"extraction_id": 11651,
-"ref_id": "REF-01274",
-"parameter_id": null,
-"provision_term_id": "TERM-590",
-"lens": [
-{
-"link_id": 40136,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 40137,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 40138,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "un espacio para los usuarios de perros-guía",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"i38.en": {
-"translation_id": 7151,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "i39": {
 "extraction_id": 11652,
 "ref_id": "REF-01274",
@@ -5981,43 +5897,6 @@
 },
 "i49.en": {
 "translation_id": 7164,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"i50": {
-"extraction_id": 11665,
-"ref_id": "REF-01274",
-"parameter_id": null,
-"provision_term_id": "TERM-153",
-"lens": [
-{
-"link_id": 40175,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 40176,
-"lens": "icf_code",
-"code": "b210"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "crean confusión y dificultan el encontrar objetos",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"i50.en": {
-"translation_id": 7165,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -7070,45 +6949,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"s10": {
-"extraction_id": 11691,
-"ref_id": "REF-01274",
-"parameter_id": null,
-"provision_term_id": "TERM-466",
-"lens": [
-{
-"link_id": 40248,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 40249,
-"lens": "icf_code",
-"code": "b210"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "son muy similares tonalmente y tienen poco contraste para ser útiles",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [
-1616
-],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"s10.en": {
-"translation_id": 7191,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "s11.1": {
 "extraction_id": 11692,
 "ref_id": "REF-01274",
@@ -7941,6 +7781,330 @@
 },
 "s28.en": {
 "translation_id": 7211,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn o68": {
+"extraction_id": 11603,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-231",
+"lens": [
+{
+"link_id": 39997,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39998,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39999,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "el olfato se satura fácilmente y su poder orientador es limitado",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn o68.en": {
+"translation_id": 7103,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn i50": {
+"extraction_id": 11665,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 40175,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40176,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "crean confusión y dificultan el encontrar objetos",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn i50.en": {
+"translation_id": 7165,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s10": {
+"extraction_id": 11691,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 40248,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40249,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "son muy similares tonalmente y tienen poco contraste para ser útiles",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1616
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn s10.en": {
+"translation_id": 7191,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn i38": {
+"extraction_id": 11651,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-590",
+"lens": [
+{
+"link_id": 40136,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40137,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40138,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un espacio para los usuarios de perros-guía",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn i38.en": {
+"translation_id": 7151,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o68": {
+"extraction_id": 11839,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-231",
+"lens": [
+{
+"link_id": 40673,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40674,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40675,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "el olfato se satura fácilmente y su poder orientador es limitado",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1625
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o68.en": {
+"translation_id": 7339,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i38": {
+"extraction_id": 11840,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 40676,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40677,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 40678,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un espacio para los usuarios de perros-guía",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i38.en": {
+"translation_id": 7340,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i50": {
+"extraction_id": 11841,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 40679,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40680,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "crean confusión y dificultan el encontrar objetos",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1626
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i50.en": {
+"translation_id": 7341,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s10": {
+"extraction_id": 11842,
+"ref_id": "REF-01274",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 40681,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 40682,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "son muy similares tonalmente y tienen poco contraste para ser útiles",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1627
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s10.en": {
+"translation_id": 7342,
 "status": "translated",
 "supersedes": null,
 "dry_run": false

@@ -1,0 +1,158 @@
+@x1 22 3.1.3_Evitación_de_reflejos
+Q Los techos, suelos, paredes y mobiliario en general muy brillantes causan reflejos y producen deslumbramiento. Son preferibles las superficies mates a las muy pulimentadas.
+C {li}
+R {fi}
+S T139 q § causan reflejos y producen deslumbramiento
+{L}
+H Los techos, suelos, paredes y mobiliario en general muy brillantes § Los techos, suelos, paredes y mobiliario en general muy brillantes causan reflejos y producen deslumbramiento § own_sample § named
+E Ceilings, floors, walls and furniture that are in general very shiny cause reflections and produce glare. Matt surfaces are preferable to highly polished ones.
+
+@x2 23 3.1.4_Facilitación_de_la_adaptación
+Q Cuando en un desplazamiento nos encontramos con espacios contiguos que tienen diferente iluminancia, el paso de uno a otro conlleva inseguridad.
+C {li}; going from one room or corridor to the next
+R {fi}
+S T170 q § el paso de uno a otro conlleva inseguridad
+{L}
+H espacios contiguos que tienen diferente iluminancia § espacios contiguos que tienen diferente iluminancia, el paso de uno a otro conlleva inseguridad § own_sample § named
+E When, as we move about, we meet adjoining spaces that have different illuminance, passing from one to the other brings insecurity.
+
+@x3 56 1.3.1.2_Ubicación:_acera-calzada
+Q Instalar en la calzada bandas delimitadoras a ambos lados para determinar táctilmente los límites del mismo.
+C {st}; only where a crossing has to run aslant and cannot be altered; the other way is to raise the crossing, keeping a kerb of at least 2 cm
+R {own}
+S T010 q § bandas delimitadoras a ambos lados
+{V}
+E Install on the road delimiting bands on both sides to determine its limits by touch.
+
+@x4 58 1.3.2.1_Acera
+Q con una longitud mínima de dos veces el ancho mínimo peatonal, es decir, 400 cm
+C strip of tactile studs that leads to a crossing, its length where there is no house front to begin from; the strip is 120 cm wide{HB}
+R {own}
+S P121 n § 400 § cm § >=
+{V}
+E with a minimum length of twice the minimum pedestrian width, that is, 400 cm
+
+@x5 65 1.8_Itinerarios_mixtos:_peatones-vehículos
+Q Se debe normalizar dicha diferenciación táctil (pavimento de textura muy diferente) y visual (color rojo) en contraste con el resto del pavimento
+C {st}; cycle tracks beside a way for people on foot
+R {own}
+S T332 q § diferenciación táctil (pavimento de textura muy diferente) y visual (color rojo)
+{V}
+E This differentiation by touch (paving of a very different texture) and by sight (red colour) in contrast with the rest of the paving must be standardised
+
+@x6 75 3.1_Zanjas
+Q Las zanjas y alcantarillas destapadas merecen el mismo tratamiento|dado el excesivo peligro que suponen.
+C {st}; trenches and open drains
+R {fi}
+S T420 q § dado el excesivo peligro que suponen
+{V}
+H Las zanjas y alcantarillas destapadas § Las zanjas y alcantarillas destapadas merecen el mismo tratamiento que el vallado de obras § own_sample § named
+E Trenches and uncovered drains deserve the same treatment as the fencing of works, although it would be advisable for them to be wholly covered with slip-resistant elements, given the excessive danger they pose.
+
+@x7 79 2.1_Especificaciones_técnicas_generales
+Q dispuestos a una altura entre 12 y 25 cm, excepto en las zonas de acceso
+C parks and gardens: unbroken edging of planted areas, in contrast with what is around it{HB}
+R {own}
+S P49 r § 12 to 25 § cm § between
+{V}
+E placed at a height between 12 and 25 cm, except in the access areas
+
+@x8 82 3.3_Localización_de_los_elementos_objeto_de_atención
+Q Esta apertura debe tener una anchura entre 80 y 100 cm para una aproximación cómoda al elemento.
+C nature park: gap in the edging of the path, without a step, through which one comes up to a thing to touch or look at{HB}
+R {own}
+S P4 r § 80 to 100 § cm § between
+{V}
+E This opening must have a width between 80 and 100 cm for a comfortable approach to the element.
+
+@x9 34 4.1.2_Pasillos
+Q No existirán desniveles que se salven con peldaños; estos deben ser sustituidos por rampas.
+C {bu}; corridors and other spaces for moving along a floor
+R {own}
+S T090 q § No existirán desniveles que se salven con peldaños
+{V}
+E There shall be no changes of level overcome by steps; these must be replaced by ramps.
+
+@x10 34 4.1.2_Pasillos
+Q Cuando sea necesario colocar elementos del mobiliario en el pasillo, estarán situados todos en el mismo lado para dejar el otro libre
+C {bu}; furniture that has to stand in a corridor
+R {own}
+S T237 q § situados todos en el mismo lado para dejar el otro libre
+{V}
+E When it is necessary to place items of furniture in the corridor, they shall all be on the same side so as to leave the other free
+
+@x11 38 4.2.3.2_Puerta
+Q Se incorporarán dispositivos sensibles de detección que realicen un barrido de la totalidad de la puerta
+C {bu}; lift doors; outdoors and in stations too; so that a person or the aid they bring is not caught
+R {own}
+S T382 q § un barrido de la totalidad de la puerta
+{V}
+E Sensitive detection devices that sweep the whole of the door shall be incorporated
+
+@x12 45 6_Servicios_higiénicos._Aseos
+Q Se identificarán fácilmente por el contraste de color con la superficie circundante.
+C {bu}; washbasin, bath, shower and toilet; where needed a coloured band on the floor or wall beneath and behind them
+R {own}
+S T466 q § el contraste de color con la superficie circundante
+{L}
+E They shall be easily identified by the colour contrast with the surrounding surface.
+
+@x13 45 7.1.1_Mobiliario_adosado_a_la_pared
+Q si este no llega hasta el suelo supone un peligro por la imposibilidad de ser detectado
+C {bu}; things on a wall that stand out into a way: telephones, fire extinguishers, shelves
+R {fi}
+S T246 q § supone un peligro por la imposibilidad de ser detectado
+{V}
+H things on a wall that stand out and do not reach the floor § supone un peligro por la imposibilidad de ser detectado § unnamed § unnamed
+E if it does not reach the floor it is a danger, because it cannot be detected
+
+@x14 43 5.4_Piscinas
+Q El aumento de la profundidad, cuando sea importante, se señalizará por cambios de textura y color en los márgenes del andén y el fondo de la piscina.
+C {bu}; swimming pools
+R {own}
+S T565 q § cambios de textura y color
+{V}
+E The increase in depth, when it is considerable, shall be marked by changes of texture and colour on the edges of the surround and the bottom of the pool.
+
+@x15 130 4_Consideraciones_para_el_diseño_de_elementos_interactivos
+Q La proliferación de accionamientos exclusivamente digitales en los electrodomésticos de uso cotidiano|con deficiencia visual o motórica.
+C {co}; household appliances
+R {fi}
+S T471 q § dificulta o llega a impedir su uso
+L BLIND b210 A-NOSIGHT § n § personas mayores, con deficiencia visual o motórica
+L MOB d440 A-PRECISION § n § personas mayores, con deficiencia visual o motórica
+H accionamientos exclusivamente digitales § accionamientos exclusivamente digitales § own_sample § named
+E The spread of exclusively digital controls on household appliances in everyday use (cookers, microwaves, ovens, washing machines, etc.) hinders or even prevents their use by older people and people with visual or motor impairment.
+
+@x16 140 4.5_Atención_a_través_de_ticket_de_turno
+Q Información verbal de la sucesión de números de turno de atención.
+C {co}; places where people are served by numbered tickets
+R {own}
+S T380 q § Información verbal
+{V}
+E Spoken information on the succession of numbers for being attended to.
+
+@x17 108 3.2.3_Andenes
+Q Los andenes de las estaciones donde paren trenes de Largo Recorrido deben contar con escaleras y rampas portátiles|la diferencia de altura entre el suelo del andén y del tren.
+C {me}; platforms of long-distance trains
+R {own}
+S T090 q § elimine la diferencia de altura entre el suelo del andén y del tren
+{V}
+E The platforms of stations where long-distance trains stop must have portable stairs and ramps, lifting platforms or any other necessary equipment that removes the difference in height between the floor of the platform and that of the train.
+
+@x18 98 1.3.2.5_Diseño
+Q Pared de vidrio que abarque toda la longitud del andén.
+C {me}; one of three ways proposed against falling onto the track; its doors open together with those of the train, as in the metro of Lille
+R {own}
+S T411 q § Pared de vidrio que abarque toda la longitud del andén
+{V}
+E Glass wall that spans the whole length of the platform.
+
+@x19 59 1.3.3_Isletas_intermedias
+Q Las isletas no deben quedar nunca totalmente enrasadas con el pavimento de la calzada por la desprotección que esto supone al peatón.
+C {st}; refuge island at the level of the road
+R {fi}
+S T197 q § la desprotección que esto supone al peatón
+{V}
+H a refuge island flush with the road § la desprotección que esto supone al peatón § unnamed § unnamed
+E Islands must never be completely flush with the surface of the road, because of the lack of protection this means for the pedestrian.

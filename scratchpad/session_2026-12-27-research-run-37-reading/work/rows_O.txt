@@ -559,9 +559,10 @@ E In the design of these spaces, sensory stimuli and their placing shall be used
 @o68 79 2.1_Especificaciones_técnicas_generales
 Q teniendo en cuenta que el olfato se satura fácilmente y su poder orientador es limitado, por lo que se aconseja utilizar pocas especies y bien escogidas
 C {pk}; scented plants as a help in finding the way, beside other information
-R {own}
+R {fi}
 S T231 q § el olfato se satura fácilmente y su poder orientador es limitado
 {V}
+H smell as a guide § el olfato se satura fácilmente y su poder orientador es limitado § unnamed § unnamed
 E bearing in mind that the sense of smell is easily saturated and its power to orientate is limited, so that it is advised to use few species, well chosen
 
 @o69 82 3.3_Localización_de_los_elementos_objeto_de_atención
@@ -896,7 +897,7 @@ E The possible routes through the hall shall have a minimum width of 120 cm.
 Q Reserva de un espacio para los usuarios de perros-guía, preferentemente en las butacas próximas al pasillo.
 C {bu}; theatre or hall
 R {own}
-S T590 q § un espacio para los usuarios de perros-guía
+S T142 q § un espacio para los usuarios de perros-guía
 L BLIND b210 A-NOSIGHT § c § usuarios de perros-guía § Guide dogs lead people who see little or nothing § REF-01274
 E Reservation of a space for users of guide dogs, preferably at the seats next to the aisle.
 
@@ -993,9 +994,10 @@ E Alarm systems shall be both visual and acoustic.
 @i50 47 8.1.1.1_Habitaciones
 Q Evitar los estampados en alfombras y colchas porque crean confusión y dificultan el encontrar objetos o prendas de vestir que hayan quedado sobre los mismos.
 C {bu}; bedrooms of hotels; in homes for old people plain table linen and towels and no pastel shades
-R {own}
+R {fi}
 S T153 q § crean confusión y dificultan el encontrar objetos
 {L}
+H los estampados en alfombras y colchas § los estampados en alfombras y colchas porque crean confusión y dificultan el encontrar objetos § own_sample § named
 E Avoid patterns on carpets and bedspreads because they create confusion and make it difficult to find objects or clothes that have been left on them.
 
 @i51 47 8.1.1.1_Habitaciones
@@ -1201,13 +1203,13 @@ S P22 n § 5 § cm § >=
 E Its size must keep the proportion 10 x 5 and shall be at least 10 cm high and 5 cm wide.
 
 @s10 118 3.1.4.1_Contraste_de_color
-Q colores que parecen muy diferentes entre sí, como verde y marrón, gris y rosa, son muy similares tonalmente y tienen poco contraste para ser útiles
+Q A menudo, colores que parecen muy diferentes entre sí, como verde y marrón, gris y rosa, son muy similares tonalmente y tienen poco contraste para ser útiles
 C {li}; the handbook advises to copy colours in black and white and to compare the greys
 R {fi}
 S T466 q § son muy similares tonalmente y tienen poco contraste para ser útiles
 {L}
 H verde y marrón, gris y rosa § verde y marrón, gris y rosa, son muy similares tonalmente y tienen poco contraste para ser útiles § own_sample § named
-E colours that seem very different from each other, such as green and brown, grey and pink, are very similar in tone and have too little contrast to be useful
+E Often, colours that seem very different from each other, such as green and brown, grey and pink, are very similar in tone and have too little contrast to be useful
 
 @s11 121 3.2.1_Señales_táctiles
 Q La altura del relieve debe medir entre 1 mm y 1,5 mm; el ancho del trazo debe ser de 1,5-2 mm; los bordes deben estar suavemente redondeados (una sección medio redondeada no es aceptable). La altura mínima del carácter debe ser de 15 mm y máxima de 50 mm.
