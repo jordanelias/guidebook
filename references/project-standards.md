@@ -10997,3 +10997,15 @@ or merged.
 ACTION: (1) Store and merge it. (2) Show the source to the public as a cited reference. (3) Do not commit large files
 (2026-11-06, fifth). (4) Treat the [ASSUMPTION] above as unratified.
 DATE: 2026-12-26 — owner statement, quoted above.
+
+## Recording 2026-12-27 — OD-198 settled from the record, not put to the owner
+
+Research run 35 asked whether REF-01271 (BUILD Rapport 2020:24, a survey of 59 teachers of blind people) counts as disabled people's own work, Co-1: its first author is blind and drew on that experience in framing the questions, the answers came from teachers, and blind people were not asked. The orchestrating session answered it from the Co-1 definition (`governance/tier-system.md` section 1: disability-led lived-experience publications, co-production named on retrieved proof, D-0178, OD-51) and as OD-177 and OD-192 were answered. The reading is the recorder's, unchecked by a second instance, and the owner may overrule it.
+
+OD-198 STATUS: ANSWERED from the record: no. What the report states is what teachers said, not blind people's lived experience, so it stays tier 3. The blind first author is recorded as part of the source.
+
+## Recording 2026-12-27 — OD-199 asked: whether the repository goes on carrying the database file
+
+`data/guidebook.db` is about 86 MB and GitHub refuses a file over 100 MiB. Measured on run 35's branch by a design pass that changed nothing: replaying the schema and data migrations reproduces every row, so the file need not be committed; he would no longer be able to download a ready-made database from GitHub, and rebuilt copies would lose the original ledger stamps (`applied_at`, session tag, note), which survive in the last committed file. The other route keeps the file and stores each repeated exclusion reason once behind a view under the old table name (about 16 MB saved, nothing lost, good for roughly 13 to 25 more runs); it needs no ruling.
+
+OD-199 STATUS: ASKED, unanswered.
