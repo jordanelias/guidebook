@@ -1,0 +1,14 @@
+"""Two sentences that say why a run between level places must not be long, and the workplace leaflet's groups. Resumable: v3_ids.json."""
+import sys
+sys.argv = [a for a in sys.argv]
+exec(open("scratchpad/session_2026-12-27-value-session-4/work/v2.py").read().split("BE = ")[0].replace('Run("v2_ids")', 'Run("v3_ids")'))
+q = "If the gradient is too steep or an individual flight too long, a person using or\npushing a wheelchair may not have sufficient strength to travel up the ramp."
+def harm(k, ref, p, val, txt, setting, sec, jur, codes, words, label, quote, loc):
+    a = ["add-extraction", "--ref-id", ref, "--parameter-id", p, "--claim-type", "qualitative", "--claimed-value", val, "--claim-text", txt, "--jurisdiction", jur, "--setting", setting, "--extraction-method", "full-read", "--figure-role", "finding", "--root-type", "committee_assertion", "--root-ref-id", ref, "--measurement-paradigm", "stated_unmeasured", "--device-class", "not_device_scoped", "--source-section", sec, *loc, *sum(([flag(c), c] for c in codes), []), "--lens-basis", "named_in_text", "--lens-basis-text", words, "--harm-finding", "--relation", "insufficient", "--to-label", label, "--to-kind", "unnamed", "--stated", "unnamed", "--quote", quote]
+    if DRY: rc, o, e = call([*map(str, a), "--session", S, "--dry-run"]); print(k, rc, (e or o)[-300:]); return
+    return r(k, *a)
+harm("ir1", "REF-01018", 12, "a person using or\npushing a wheelchair may not have sufficient strength to travel up the ramp", q, "ramp at a building other than a home, or the common parts of a block of flats, Ireland, where a run is too long; no length is given in the sentence, Table 2 of the guidance gives 10 m at 1:20", "1.1.3.4, Ramped Access Routes, PDF p. 38", "IRL", ("MOB", "d465", "A-EFFORT"), "a person using or\npushing a wheelchair", "a flight too long", "an individual flight too long", ("--locator-scheme", "section", "--loc-section", "1.1.3.4"))
+row("uk2", "REF-00992", 12, "finding", "to be able to stop frequently", "Some people need to be able to stop \nfrequently; for instance to regain strength \nor breath, or to ease pain." , "ramped approach to a building other than a home, England; no distance is given; the clause itself allows a run of at most 10 m", "Approved Document M Volume 2, para 1.22, printed p. 19 (PDF p. 21)", "GBR", ("MOB", "d450", "A-EFFORT"), "context", "regain strength", "Whoever tires, is short of breath or is in pain on a slope has to stop; a rest is what a level place gives", "REF-00992", loc=("--locator-scheme", "section", "--loc-section", "1", "--loc-paragraph", "1.22"))
+if not DRY:
+    r("s116", "correct-cell", "--table", X, "--row", 116, "--set", "setting=ramp of at most 6 % at a workplace, Germany; leaflet of the accident insurers; the leaflet names people who depend on a wheelchair or a rollator; a longer ramp takes landings of at least 150 cm", "--reason", "The row had no setting")
+r.end()

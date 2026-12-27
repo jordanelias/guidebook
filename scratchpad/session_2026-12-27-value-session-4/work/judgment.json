@@ -1,0 +1,46 @@
+{
+ "directions": [
+  {
+   "parameter": 11,
+   "name": "headroom clearance",
+   "direction": "higher_is_better",
+   "source": "REF-00995",
+   "reason": "More free height is safer. The report to the Flemish rule says that the free height matters to tall people, and to people with a visual disability, who must be able to count on enough of it all along their way so that they do not strike their heads"
+  },
+  {
+   "parameter": 35,
+   "name": "landing length",
+   "direction": "higher_is_better",
+   "source": "REF-00992",
+   "reason": "A longer landing serves better. The English guidance says that wheelchair users need enough room to stop on a landing and to open and pass a door, without backing into the way of others or rolling back down the slope"
+  },
+  {
+   "parameter": 12,
+   "name": "ramp run length",
+   "direction": "lower_is_better",
+   "source": "REF-01018",
+   "reason": "A shorter run between level places is easier. The Irish guidance says that where an individual flight of a ramp is too long, a person using or pushing a wheelchair may not have the strength to travel up it"
+  },
+  {
+   "parameter": 71,
+   "name": "stair riser height",
+   "direction": "lower_is_better",
+   "source": "REF-01018",
+   "reason": "A lower step is easier. The Irish guidance says that excessively high risers may strain the knees and hips on the way down and should be avoided"
+  }
+ ],
+ "same_case": [
+  {
+   "from": 242,
+   "to": 9168,
+   "quote": "Die Länge der einzelnen Rampenläufe darf höchstens 600 cm betragen.",
+   "reason": "Both are the longest stretch that a ramp in or at a building open to the public may run before a level place, for people in wheelchairs, for people who walk with difficulty, for getting about with equipment and for the effort it costs. The Belgian figure is for a slope of 5 percent; the German one is for every ramp, of at most 6 percent, so for one of 5 percent too. The findings held on this measure were looked through: none finds a shorter stretch worse for anyone. Irish guidance says that a person using or pushing a wheelchair may lack the strength where a stretch is too long. In a Norwegian test everyone went at least 10 m without a rest, which does not show that 6 m is worse"
+  },
+  {
+   "from": 11116,
+   "to": 5430,
+   "quote": "maksimalt 150 mm",
+   "reason": "Both are the height of the steps of a stair outdoors, from tread to tread, for people who walk with difficulty and for people who see little or nothing. The Danish advice is for stairs on public ways, the British for the stairs outside a building; the foot that climbs them is the same. The findings held on this measure were looked through: none finds a lower step worse for anyone; Irish guidance says that too high a step strains knees and hips. The British handbook's own lower limit of 150 mm stays beside the answer"
+  }
+ ]
+}

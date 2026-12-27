@@ -1,0 +1,72 @@
+{
+ "q11": {
+  "p": 11,
+  "cells": [
+   "identity BLIND",
+   "icf b210",
+   "needs A-NOSIGHT"
+  ],
+  "text": "The 2.5 m is from a guide of the Danish association of the blind and is for outdoors: for signs, awnings and overhangs above areas where people walk. The same page asks for only 2.20 m under signs, awnings and open windows, and other pages of the guide for 2.2 m under branches, hanging signs, scaffolding, traffic signs and free-standing stairs. The Danish handbook on streets of 2023 has both: 2.5 m along longer stretches and 2.2 m under a single thing such as a sign. Indoors no source held asks for as much: the Flemish rule has 2.30 m, and 2.09 m at entrances and doorways; a guide by five Belgian associations has more than 2.20 m on ways, in corridors and under stairs, and 2 m in a doorway. The Italian union of blind people asks for 2.20 m along walls and under signs outdoors. None of them names a test of what height is enough. A cane does not find what hangs at the height of the chest or the head, and a guide dog leads a person round obstacles only up to about 1.5 m. No source held says that more height serves anyone worse."
+ },
+ "q11t": {
+  "p": 11,
+  "cells": [
+   "identity TALL",
+   "needs A-SIZE"
+  ],
+  "text": "The 2.5 m is asked for by the Danish association of the blind, so that people who do not see do not strike their heads outdoors. Its guide does not speak of tall people; that the same height serves them is this project's reading. What is asked for with tall people in mind is less: the report to the Flemish rule, which names them, gives 2.30 m inside buildings and 2.10 m at entrances and doorways, and a European concept of 1996, which says that tall people constantly have to stoop under low-hanging things, gives 2.20 m and, in a doorway, 2.10 m. No source held names a test, or says for people of what height its figure is meant."
+ },
+ "q12": {
+  "p": 12,
+  "cells": [
+   "identity MOB icf d465 needs A-EFFORT"
+  ],
+  "text": "The 6 m is from a German standard, for a ramp of at most 6 percent at a building open to the public. It names no test. For a footpath outdoors at the same slope the standard lets landings lie up to 10 m apart. How far a stretch may run depends on the slope. At 5 percent (1:20) guidance in England, Ireland and Scotland, a guide by five Belgian associations and a French association allow 10 m; the Belgian guide says that beyond that a person in a manual wheelchair would have too much trouble. Steeper ramps are to be shorter: 5 m at 7 percent, 2 m at 8 percent and half a metre at 12 percent in the Belgian guide, 5 m at 1:15 and 2 m at 1:12 in Britain and Ireland. For ramps of at most 1:25 the Danish handbook on streets sets no greatest length. In a Norwegian test outdoors all 21 people, five of them helpers pushing a wheelchair, went at least 10 m without a rest at every slope from 1:20 to 1:10; at 1:10 one gave up after 10 m, four after 24 m and two after 48 m. No study held compares landings 6 m apart with landings 10 m apart."
+ },
+ "q12w": {
+  "p": 12,
+  "cells": [
+   "icf d450"
+  ],
+  "text": "The 6 m is from a German standard, for a ramp of at most 6 percent at a building open to the public. It names no test and does not say for whom the length is meant; a German leaflet on workplaces with the same 6 m speaks of people who depend on a wheelchair or a rollator. The five Belgian associations whose 10 m it stands in for write for people who walk with difficulty too, but give a manual wheelchair as the reason. In a Norwegian test outdoors nine people with a rollator were among the 21 who all went at least 10 m without a rest at every slope from 1:20 to 1:10; the testers think 10 m between rests acceptable at 1:10. The Danish handbook on streets wants a landing to rest on every 12 m. English guidance says that some people have to stop often, to get back strength or breath or to ease pain, and that a ramp that climbs too much can be unacceptably tiring for some people with walking difficulties even with places to rest. How often they need one is not known from any test held."
+ },
+ "q70": {
+  "p": 70,
+  "cells": [
+   "identity MOB icf d450 needs A-STABLE"
+  ],
+  "text": "The 300 to 450 mm is from the handbook of the British organisation RNIB, which is on people who see little or nothing, and is for stairs outside. Irish guidance has the same range outside and at least 300 mm inside; it says that people with mobility difficulties are helped by at least 300 mm, because more of the foot stands on the step and there are fewer accidents on the way down. English guidance too prefers at least 300 mm inside for them. A guide by five Belgian associations has 280 to 320 mm. Two figures go further, each for a case of its own: treads of 350 mm or more, on which a person can stand and rest, let a flight of up to 18 steps climb higher without a landing in Ireland; and for a path of wide, low steps with a slope under 20 degrees a Swiss leaflet calls 350 to 520 mm best. The depth goes together with the height of the step: several of the sources give a rule that joins the two. No study held has measured what depth serves people who walk with difficulty, or at what depth a step becomes too deep."
+ },
+ "q70b": {
+  "p": 70,
+  "cells": [
+   "identity BLIND",
+   "icf b210",
+   "needs A-NOSIGHT"
+  ],
+  "text": "The 300 to 450 mm is from the handbook of the British organisation RNIB and is for stairs outside. Criteria from Québec for people with a visual impairment have 280 to 355 mm, so their upper end is lower; they say that deep steps are more comfortable in winter. Irish and English guidance say that people with a sight impairment need a tread deep enough to place their feet square on it; Irish guidance has 300 to 450 mm outside, English guidance 280 to 425 mm. The sources ask that all steps of a flight be alike. No study held has measured what depth serves people who see little or nothing, or at what depth a step becomes too deep."
+ },
+ "q35": {
+  "p": 35,
+  "cells": [
+   "identity MOB icf d465 needs A-REACH"
+  ],
+  "text": "The 1500 mm is from a guide by five Belgian associations: a level circle at each end of a ramp and between its runs, in which a person in a wheelchair can turn back. Many rules ask for the same. Some ask for more. Irish guidance has 1800 mm at the foot and at the head of a ramp, clear of the swing of doors, and between two runs 1500 mm, or 1800 mm where wheelchair users have to be able to pass each other. Finland asks for 2000 mm between two runs of a ramp steeper than 5 percent. The rule of Nova Scotia has 1700 mm where a ramp leads to a door, and the occupational therapists of an English city draw 2400 mm outside a front door that opens outwards. These figures are not shown as the answer: each is for a part of what the Belgian figure covers. Larger wheelchairs need more room to turn than 1500 mm; the answer on the turning circle says how much. No study held has tested how long a landing on a ramp has to be."
+ },
+ "q71": {
+  "p": 71,
+  "cells": [
+   "identity MOB icf d450 needs A-STABLE"
+  ],
+  "text": "The 150 mm brings two figures together. The Danish handbook on streets of 2023 has at most 150 mm for stairs outside, in advice that is above all for people with a physical impairment who use no aid and for people with a visual impairment. The handbook of the British organisation RNIB has 150 to 180 mm for stairs outside, so at least 150 mm. A guide by five Belgian associations has 160 to 180 mm in buildings, and Irish guidance 150 to 180 mm inside and outside. Lower steps are not ruled out everywhere: American rules and Scottish guidance begin at 100 mm, and Irish guidance has 100 to 150 mm for steps to a new home. For a path of wide, low steps with a slope under 20 degrees a Swiss leaflet calls 60 to 130 mm best. Irish guidance says that too high a step can strain knees and hips on the way down. No source held says why a step should not be lower than 150 mm, and no study held has measured what height serves people who walk with difficulty. The height goes together with the depth of the tread: several of the sources give a rule that joins the two."
+ },
+ "q71b": {
+  "p": 71,
+  "cells": [
+   "identity BLIND",
+   "icf b210",
+   "needs A-NOSIGHT"
+  ],
+  "text": "The range brings two figures together. The Danish handbook on streets of 2023 has at most 150 mm for stairs outside, in advice that is above all for people with a physical impairment who use no aid and for people with a visual impairment. Criteria from Québec for people with a visual impairment have 125 to 180 mm, inside and outside, and the handbook of the British organisation RNIB has 150 to 180 mm for stairs outside. What several sources ask for besides is that all steps of a flight be alike. No study held has measured what height serves people who see little or nothing, and no source held says why a step should not be lower."
+ }
+}

@@ -1,0 +1,91 @@
+{
+"rows": [
+{
+"id": 5430,
+"ref": "REF-01223",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"claimed_value": "150 to 180",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "between",
+"figure_role": "claim",
+"setting": "steps of an external staircase, all alike",
+"quote": "Steps should be uniform, the treads between 300 mm and 450 mm and the riser between 150mm and 180mm.",
+"where": "External staircases, PDF p. 42",
+"english": null,
+"groups": [
+"MOB (context): 'Steps should be uniform' -- The Irish guidance says that high risers strain the knees and hips on the way down, and gives its heights with people who walk with difficulty in mind [source that joins group and measure: REF-01018]",
+"d450 (context): 'Steps should be uniform' -- The Irish guidance says that high risers strain the knees and hips on the way down, and gives its heights with people who walk with difficulty in mind [source that joins group and measure: REF-01018]",
+"A-STABLE (context): 'Steps should be uniform' -- The Irish guidance says that high risers strain the knees and hips on the way down, and gives its heights with people who walk with difficulty in mind [source that joins group and measure: REF-01018]",
+"BLIND (context): 'Steps should be uniform' -- The criteria from Québec give a height for steps with people who have a visual impairment in mind [source that joins group and measure: REF-01139]",
+"b210 (context): 'Steps should be uniform' -- The criteria from Québec give a height for steps with people who have a visual impairment in mind [source that joins group and measure: REF-01139]",
+"A-NOSIGHT (context): 'Steps should be uniform' -- The criteria from Québec give a height for steps with people who have a visual impairment in mind [source that joins group and measure: REF-01139]"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01223",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8836,
+"ref": "REF-01254",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"claimed_value": "16 to 18",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "between",
+"figure_role": "claim",
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody",
+"quote": "Hoogte van een trede (optrede): 16 tot 18 cm",
+"where": "Trap, p. 62",
+"english": "Height of a step (riser): 16 to 18 cm",
+"groups": [
+"MOB (context): 'personen die moeilijk stappen' -- The Irish guidance says that high risers strain the knees and hips on the way down, and gives its heights with people who walk with difficulty in mind [source that joins group and measure: REF-01018]",
+"d450 (context): 'personen die moeilijk stappen' -- The Irish guidance says that high risers strain the knees and hips on the way down, and gives its heights with people who walk with difficulty in mind [source that joins group and measure: REF-01018]",
+"A-STABLE (context): 'personen die moeilijk stappen' -- The Irish guidance says that high risers strain the knees and hips on the way down, and gives its heights with people who walk with difficulty in mind [source that joins group and measure: REF-01018]"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01254",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 11116,
+"ref": "REF-01270",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"claimed_value": "150",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "stairs outdoors on public ways; riser and tread should also keep the rule that tread and twice the riser make 61 to 63 cm; advice, not a rule",
+"quote": "Trinhøjde (lodrette højde på trinnet) maksimalt 150 mm.",
+"where": "5.13.2, p. 72",
+"english": "Height of step (vertical height of the step) at most 150 mm.",
+"groups": [
+"MOB (context): 'personer med fysisk funktionsnedsættelse uden behov for hjælpemidler' -- The section says that its advice is above all for these people [source that joins group and measure: REF-01270]",
+"d450 (context): 'personer med fysisk funktionsnedsættelse uden behov for hjælpemidler' -- The section says that its advice is above all for these people [source that joins group and measure: REF-01270]",
+"A-STABLE (context): 'personer med fysisk funktionsnedsættelse uden behov for hjælpemidler' -- The section says that its advice is above all for these people [source that joins group and measure: REF-01270]",
+"BLIND (context): 'synshandicappede' -- The section on stairs says that its advice is above all for people with a physical impairment who use no aid and for people with a visual impairment [source that joins group and measure: REF-01270]",
+"b210 (context): 'synshandicappede' -- The section on stairs says that its advice is above all for people with a physical impairment who use no aid and for people with a visual impairment [source that joins group and measure: REF-01270]",
+"A-NOSIGHT (context): 'synshandicappede' -- The section on stairs says that its advice is above all for people with a physical impairment who use no aid and for people with a visual impairment [source that joins group and measure: REF-01270]"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01270",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}
