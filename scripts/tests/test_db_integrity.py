@@ -1521,6 +1521,49 @@ def run_checks(db_path):
            f"column land here unnoticed.",
            subject=len(_es_cols))
 
+    # ── N: specification_extraction_links, a view since migration 183 ────────
+    print("\n[N] the view over specification_extraction_roles")
+    # Each column read straight from its own home; LEFT JOINs, so a row the view drops is still expected.
+    want = ("SELECT l.specification_id, l.extraction_id, l.role, r.reason, s.created_at, s.created_by_session "
+            "FROM specification_extraction_roles l LEFT JOIN specifications s USING (specification_id) "
+            "LEFT JOIN exclusion_reasons r USING (reason_id)")
+    view = "SELECT * FROM specification_extraction_links"
+    held = subj("SELECT COUNT(*) FROM specification_extraction_roles")
+    lost = subj(f"SELECT COUNT(*) FROM ({want} EXCEPT {view})")
+    altered = subj(f"SELECT COUNT(*) FROM ({view} EXCEPT {want})")
+    seen = subj(f"SELECT COUNT(*) FROM ({view})")
+    record("N01", "the view returns every link, unaltered, and no other",
+           not lost and not altered and seen == held,
+           f"{lost} link(s) missing or changed in the view, {altered} row(s) it holds that no link does; "
+           f"{held} held, {seen} returned", subject=held)
+
+    # N02 writes, so it works on a copy in memory: one link is taken out and put back through the view.
+    mem = sqlite3.connect(":memory:")
+    conn.backup(mem)
+    row = mem.execute(f"{view} WHERE role = 'excluded' LIMIT 1").fetchone()
+    refused, back, row2 = [], None, None
+    if row:
+        row2 = row[:3] + ("a reason no row holds yet",) + row[4:]
+        add = "INSERT INTO specification_extraction_links VALUES (?,?,?,?,?,?)"
+        mem.execute("DELETE FROM specification_extraction_roles WHERE specification_id=? AND extraction_id=?", row[:2])
+        for i in (4, 5):        # created_at, created_by_session
+            try:
+                mem.execute(add, row2[:i] + ("not the specification's",) + row2[i + 1:])
+            except sqlite3.IntegrityError:
+                refused.append(i)
+        mem.execute(add, row2)
+        back = mem.execute(f"{view} WHERE specification_id=? AND extraction_id=?", row[:2]).fetchone()
+    mem.close()
+    record("N02", "an INSERT into the view stores the row, and one naming another created_at or "
+           "created_by_session than the specification's is refused",
+           not row or (refused == [4, 5] and back == row2),
+           f"refused columns {refused}, read back {back}", subject=1 if row else 0)
+
+    behind = {"exclusion_reasons", "specification_extraction_roles"} - set(dbcore.writable_tables(conn))
+    record("N03", "a research batch captures both tables behind the view",
+           not behind, f"not in dbcore.writable_tables: {sorted(behind)} — a run's links would be dropped "
+           f"from its migration with no error", subject=2)
+
     # ── Summary ───────────────────────────────────────────────────────────────
     conn.close()
     print("\n" + "=" * 70)
