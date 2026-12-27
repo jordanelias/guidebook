@@ -11054,3 +11054,41 @@ OD-200 STATUS: ANSWERED BY THE OWNER: yes. The snapshot is branch `snapshot/2026
 CONDITION: preparing `main` after that snapshot.
 ACTION: (1) Remove the session transcript files. (2) Delete the database rows that came from invalid research runs before 2026-12.
 DATE: 2026-12-27 — owner statement, quoted above.
+
+## Owner answer 2026-12-27: OD-202 — the database is committed compressed
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, in answer to OD-202. Quoted:
+
+> "compress the database and keep it on github, I think"
+
+OD-202 STATUS: ANSWERED BY THE OWNER: yes.
+
+CONDITION: committing `data/guidebook.db`.
+ACTION: (1) The repository holds the one database compressed; tools unpack it. (2) Nothing inside the database changes. (3) This keeps OD-199's answer: the database stays on GitHub.
+DATE: 2026-12-27 — owner statement, quoted above.
+
+## Owner answer 2026-12-27: OD-201 — repair the failing runs, delete nothing
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, in answer to OD-201. Quoted:
+
+> "repair the failing runs and delete nothing"
+
+OD-201 STATUS: ANSWERED BY THE OWNER: repair. No row is deleted. This supersedes action (2) of the OD-200 entry above (delete the rows of invalid early runs).
+
+CONDITION: a research run before 2026-12 that fails `scripts/audit/research_batch_dod.py`.
+ACTION: (1) Repair what can be repaired truthfully. (2) Delete nothing. (3) Never backdate or rewrite what happened to make a check pass; a fault of order is recorded with its reason.
+[Clause (3) is the recorder's reading, from research contract R8 (never backfill searches).]
+DATE: 2026-12-27 — owner statement, quoted above.
+
+## Owner instruction 2026-12-27: fix the run check for runs that never searched
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, after the report that two runs fail only because they worked from held sources. Quoted:
+
+> "fix the check for the runs that never searched"
+
+CONDITION: `research_batch_dod.py` on a session that logged no search and admitted no source, and wrote rows from sources already held.
+ACTION: (1) The search-pass and admission checks do not hold such a session red. (2) A session that wrote nothing, or admitted a source without a search, still fails.
+[Clause (2) is the recorder's reading.]
+SUPERSEDES: references/project-standards.md :: "A batch that searches nothing and admits nothing is red on R1, R9a and R9b by construction"
+[OD-84 was resolved under delegation. Its other clauses stand. A carry-only batch that wrote no row at all still fails.]
+DATE: 2026-12-27 — owner statement, quoted above.
