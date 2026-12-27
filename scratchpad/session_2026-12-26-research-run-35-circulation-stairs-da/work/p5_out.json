@@ -1,0 +1,242 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-35-circulation-stairs-da/work/p5.json",
+ "rows": [
+  {
+   "id": 11161,
+   "ok": true
+  },
+  {
+   "id": 11162,
+   "ok": true
+  },
+  {
+   "id": 11163,
+   "ok": true
+  },
+  {
+   "id": 11164,
+   "ok": true
+  },
+  {
+   "id": 11165,
+   "ok": true
+  },
+  {
+   "id": 11166,
+   "ok": true
+  },
+  {
+   "id": 11167,
+   "ok": true
+  },
+  {
+   "id": 11168,
+   "ok": true
+  },
+  {
+   "id": 11169,
+   "ok": true
+  },
+  {
+   "id": 11170,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "Not a quotation in a grey box: the handbook's own list opens 'Brugerbetjent anlæg og udstyr udformes efter følgende krav', so it asks for this itself and points to the act. echo_of is right.",
+     "correct": "claim"
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out when the act's rules begin (p. 83: 'først virkning for produkter m.v. der handles fra og med 28. juni 2025').",
+     "correct": "machines the public works itself; the handbook asks for it with reference to the Danish act of 2022 on the accessibility of products and services, whose rules take effect only for products traded from 28 June 2025"
+    }
+   ]
+  },
+  {
+   "id": 11171,
+   "ok": true
+  },
+  {
+   "id": 11172,
+   "ok": true
+  },
+  {
+   "id": 11173,
+   "ok": true
+  },
+  {
+   "id": 11174,
+   "ok": true
+  },
+  {
+   "id": 11175,
+   "ok": true
+  },
+  {
+   "id": 11176,
+   "ok": true
+  },
+  {
+   "id": 11177,
+   "ok": true
+  },
+  {
+   "id": 11178,
+   "ok": true
+  },
+  {
+   "id": 11179,
+   "ok": true
+  },
+  {
+   "id": 11180,
+   "ok": true
+  },
+  {
+   "id": 11181,
+   "ok": true
+  },
+  {
+   "id": 11182,
+   "ok": true
+  },
+  {
+   "id": 11183,
+   "ok": true
+  },
+  {
+   "id": 11184,
+   "ok": true
+  },
+  {
+   "id": 11185,
+   "ok": true
+  },
+  {
+   "id": 11186,
+   "ok": true
+  },
+  {
+   "id": 11187,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value is the nuisance to people with allergy (harm). BLIND, b210 and A-NOSIGHT belong to the opposite half of the sentence, that scents help them find their way; here they read as people harmed.",
+     "correct": "b435, A-TRIGGER only; BLIND, b210, A-NOSIGHT go to a row of their own for the favourable half"
+    }
+   ]
+  },
+  {
+   "id": 11188,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-PLAIN is not warranted: the passage is about poisonous and thorny plants, not information that is easy to understand.",
+     "correct": "ID, b164 (without A-PLAIN)"
+    }
+   ]
+  },
+  {
+   "id": 11189,
+   "ok": true
+  },
+  {
+   "id": 11190,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis is untrue: section 5.16 opens with people using wheeled aids, people with cognitive impairment and people with asthma or allergy, not 'synshandicappede'. The groups themselves are right, from the quote.",
+     "correct": "BLIND, b210, A-NOSIGHT (named_in_text): 'blindestokke'"
+    }
+   ]
+  },
+  {
+   "id": 11191,
+   "ok": true
+  },
+  {
+   "id": 11192,
+   "ok": true
+  },
+  {
+   "id": 11193,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'wider by how many people pass' is not said: the source says the width depends on the amount of traffic at the place ('Bredden afhænger af trafikmængden på stedet').",
+     "correct": "temporary walking zones where the usual one is closed off by road works; even and slip-resistant paving; the width depends on the amount of traffic at the place"
+    }
+   ]
+  },
+  {
+   "id": 11194,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the slope is for a temporary asphalt ramp at a kerb upstand, not for any temporary way.",
+     "correct": "temporary asphalt ramps at kerb upstands, on temporary ways past road works"
+    }
+   ]
+  },
+  {
+   "id": 11195,
+   "ok": true
+  },
+  {
+   "id": 11196,
+   "ok": true
+  },
+  {
+   "id": 11197,
+   "ok": true
+  },
+  {
+   "id": 11198,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "5.16",
+   "page": 85,
+   "quote": "Dufte fra planter og blomster kan være med til at understøtte orientering for synshandicappede",
+   "what": "Favourable half of row 11187: scents help blind and low-vision people find their way; no row of its own"
+  },
+  {
+   "clause": "5.16",
+   "page": 85,
+   "quote": "Inden for træer og buske er det især pollen fra hassel, el, elm birk og platan, der giver personer med pollenallergi problemer i Danmark.",
+   "what": "Harm finding: the trees whose pollen troubles people with pollen allergy"
+  },
+  {
+   "clause": "5.16",
+   "page": 85,
+   "quote": "nogle af dem har meget stærkt lugtende blomster – for eksempel Fraxinus ornus – som kan genere personer med astma eller følsomme luftveje",
+   "what": "Harm finding: strongly smelling flowers and people with asthma or sensitive airways"
+  },
+  {
+   "clause": "5.15.5",
+   "page": 82,
+   "quote": "Information gennem mere end en sensorisk kanal. Se LOV nr. 801 af 07/06/2022",
+   "what": "Machines the public works itself: information through more than one sense; the section names blind, Deaf and hard-of-hearing people"
+  },
+  {
+   "clause": "5.15.7",
+   "page": 83,
+   "quote": "Et kunstværk eller vandkunst kan fungere som retningsgivende element for personer, der er blinde eller svagsynede, forbi det enten kan høres eller ses tydeligt.",
+   "what": "Art or water as a cue for finding the way, by sound or sight"
+  },
+  {
+   "clause": "5.15.10",
+   "page": 85,
+   "quote": "Ved fodgængerfelter og stikrydsninger kan belysningsstandere benyttes som markering af retningsændringer for synshandicappede",
+   "what": "Lamp posts as a mark of a change of direction; also the exception to keeping lamp posts out of walking zones"
+  }
+ ]
+}

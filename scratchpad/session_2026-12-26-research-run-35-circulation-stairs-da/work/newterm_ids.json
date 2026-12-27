@@ -1,0 +1,80 @@
+{
+"oshunt": {
+"observation_id": 1968,
+"created": true,
+"verbatim": "scoped"
+},
+"tshunt": {
+"term_id": "TERM-614",
+"canonical_en": "bypass for cyclists at a junction with signals",
+"adjudication_id": 1998,
+"from_surface_form": "cykelshunts",
+"from_ref_id": "REF-01270",
+"form_id": 4042,
+"form": "cykelshunts",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dshunt": {
+"term_id": "TERM-614",
+"canonical_en": "bypass for cyclists at a junction with signals",
+"declined": true,
+"reason": "Whether there is one and how it is crossed; the sources give no quantity of its own.",
+"created_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"dry_run": false
+},
+"obuscross": {
+"observation_id": 1969,
+"created": true,
+"verbatim": "scoped"
+},
+"tbuscross": {
+"term_id": "TERM-615",
+"canonical_en": "crossing of a cycle track at a bus stop",
+"adjudication_id": 1999,
+"from_surface_form": "cykelstier ved busstoppesteder",
+"from_ref_id": "REF-01271",
+"form_id": 4043,
+"form": "cykelstier ved busstoppesteder",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dbuscross": {
+"term_id": "TERM-615",
+"canonical_en": "crossing of a cycle track at a bus stop",
+"declined": true,
+"reason": "How safe it is, not a quantity that a source sets.",
+"created_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"dry_run": false
+},
+"owater": {
+"observation_id": 1970,
+"created": true,
+"verbatim": "scoped"
+},
+"twater": {
+"term_id": "TERM-616",
+"canonical_en": "water feature in a public place",
+"adjudication_id": 2000,
+"from_surface_form": "vandkunst",
+"from_ref_id": "REF-01270",
+"form_id": 4044,
+"form": "vandkunst",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dwater": {
+"term_id": "TERM-616",
+"canonical_en": "water feature in a public place",
+"declined": true,
+"reason": "Its edge and the ground round it; the one depth given stands in a gap.",
+"created_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"dry_run": false
+}
+}

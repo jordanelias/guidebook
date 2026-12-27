@@ -1,0 +1,261 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-35-circulation-stairs-da/work/q2.json",
+ "rows": [
+  {
+   "id": 11324,
+   "ok": true
+  },
+  {
+   "id": 11325,
+   "ok": true
+  },
+  {
+   "id": 11326,
+   "ok": true
+  },
+  {
+   "id": 11327,
+   "ok": true
+  },
+  {
+   "id": 11328,
+   "ok": true
+  },
+  {
+   "id": 11329,
+   "ok": true
+  },
+  {
+   "id": 11330,
+   "ok": true
+  },
+  {
+   "id": 11331,
+   "ok": true
+  },
+  {
+   "id": 11332,
+   "ok": true
+  },
+  {
+   "id": 11333,
+   "ok": true
+  },
+  {
+   "id": 11334,
+   "ok": true
+  },
+  {
+   "id": 11335,
+   "ok": true
+  },
+  {
+   "id": 11336,
+   "ok": true
+  },
+  {
+   "id": 11337,
+   "ok": true
+  },
+  {
+   "id": 11373,
+   "ok": true
+  },
+  {
+   "id": 11374,
+   "ok": true
+  },
+  {
+   "id": 11375,
+   "ok": true
+  },
+  {
+   "id": 11242,
+   "ok": true
+  },
+  {
+   "id": 11244,
+   "ok": true
+  },
+  {
+   "id": 11274,
+   "ok": true
+  },
+  {
+   "id": 11338,
+   "ok": true
+  },
+  {
+   "id": 11339,
+   "ok": true
+  },
+  {
+   "id": 11340,
+   "ok": true
+  },
+  {
+   "id": 11341,
+   "ok": true
+  },
+  {
+   "id": 11342,
+   "ok": true
+  },
+  {
+   "id": 11343,
+   "ok": true
+  },
+  {
+   "id": 11344,
+   "ok": true
+  },
+  {
+   "id": 11345,
+   "ok": true
+  },
+  {
+   "id": 11346,
+   "ok": true
+  },
+  {
+   "id": 11347,
+   "ok": true
+  },
+  {
+   "id": 11348,
+   "ok": true
+  },
+  {
+   "id": 11349,
+   "ok": true
+  },
+  {
+   "id": 11350,
+   "ok": true
+  },
+  {
+   "id": 11351,
+   "ok": true
+  },
+  {
+   "id": 11352,
+   "ok": true
+  },
+  {
+   "id": 11353,
+   "ok": true
+  },
+  {
+   "id": 11354,
+   "ok": true
+  },
+  {
+   "id": 11355,
+   "ok": true
+  },
+  {
+   "id": 11356,
+   "ok": true
+  },
+  {
+   "id": 11357,
+   "ok": true
+  },
+  {
+   "id": 11358,
+   "ok": true
+  },
+  {
+   "id": 11359,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The duty holds only if shared space is chosen; the authors first ask that one consider whether it is the best solution. The setting leaves the condition out.",
+     "correct": "streets in Denmark; what the authors of a survey recommend (2020); only if shared space is chosen, after careful thought whether it is the best solution"
+    }
+   ]
+  },
+  {
+   "id": 11360,
+   "ok": true
+  },
+  {
+   "id": 11361,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The next sentence of the source (p. 70) says that the marks are an average for clients with and without further impairments, not marks for those with one; left out.",
+     "correct": "traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); five elements follow: the edge of shared space (reduced hearing; teaching in a village), the edge of a walking zone, guide lines and warning fields, and the direction field at roundabouts (cognitive impairments); the marks are an average for the teachers' clients with and without further impairments"
+    }
+   ]
+  },
+  {
+   "id": 11362,
+   "ok": true
+  },
+  {
+   "id": 11363,
+   "ok": true
+  },
+  {
+   "id": 11364,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The passage says nothing of the angle of the crossing (right angle is the definition of the subject); it says that people stray even where the best direction fields lie on the footway.",
+     "correct": "tactile walking surface indicator"
+    }
+   ]
+  },
+  {
+   "id": 11365,
+   "ok": true
+  },
+  {
+   "id": 11366,
+   "ok": true
+  },
+  {
+   "id": 11367,
+   "ok": true
+  },
+  {
+   "id": 11368,
+   "ok": true
+  },
+  {
+   "id": 11369,
+   "ok": true
+  },
+  {
+   "id": 11370,
+   "ok": true
+  },
+  {
+   "id": 11371,
+   "ok": true
+  },
+  {
+   "id": 11372,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Appendix 5 (p. 131) says that the marks of the teachers with such clients are still an average for clients with and without the further impairment; left out, so 4.6 reads as the mark for blind people with a physical impairment. 'Blind' there joins the completely and the practically blind.",
+     "correct": "traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); mean marks for blind people, 5 is very important; 24 teachers whose clients had no physical impairment and 34 with clients who had one too; the marks are an average for the teachers' clients with and without further impairments; blind means completely and practically blind together"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "5.6",
+   "page": 47,
+   "quote": "Personer, der er blinde eller stærkt svagsynede, har svært ved at opfatte, hvornår vejen kan krydses sikkert.",
+   "what": "Finding with the harm mark for BLIND, b210, A-NOSIGHT: the sentence stands inside the quote of 11333 and 11334, but their value and groups are those of people with mobility disabilities only, and no row of the packets holds it for blind people."
+  }
+ ]
+}

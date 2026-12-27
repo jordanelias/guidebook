@@ -1,0 +1,350 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-35-circulation-stairs-da/work/p3.json",
+ "rows": [
+  {
+   "id": 11046,
+   "ok": true
+  },
+  {
+   "id": 11047,
+   "ok": true
+  },
+  {
+   "id": 11048,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words give the least width of a marked crossing; the provision is a crossing with a level part beside a raised kerb, which the order does not speak of.",
+     "correct": "a provision for the width of a marked street crossing (2.5 m at junctions, 4 m away from them)"
+    }
+   ]
+  },
+  {
+   "id": 11049,
+   "ok": true
+  },
+  {
+   "id": 11050,
+   "ok": true
+  },
+  {
+   "id": 11051,
+   "ok": true
+  },
+  {
+   "id": 11052,
+   "ok": true
+  },
+  {
+   "id": 11053,
+   "ok": true
+  },
+  {
+   "id": 11054,
+   "ok": true
+  },
+  {
+   "id": 11055,
+   "ok": true
+  },
+  {
+   "id": 11056,
+   "ok": true
+  },
+  {
+   "id": 11057,
+   "ok": true
+  },
+  {
+   "id": 11058,
+   "ok": true
+  },
+  {
+   "id": 11059,
+   "ok": true
+  },
+  {
+   "id": 11060,
+   "ok": true
+  },
+  {
+   "id": 11061,
+   "ok": true
+  },
+  {
+   "id": 11062,
+   "ok": true
+  },
+  {
+   "id": 11063,
+   "ok": true
+  },
+  {
+   "id": 11064,
+   "ok": true
+  },
+  {
+   "id": 11065,
+   "ok": true
+  },
+  {
+   "id": 11066,
+   "ok": true
+  },
+  {
+   "id": 11067,
+   "ok": true
+  },
+  {
+   "id": 11068,
+   "ok": true
+  },
+  {
+   "id": 11069,
+   "ok": true
+  },
+  {
+   "id": 11070,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The next sentence, saying for whom the solution is a problem, names 'bl.a. dårligt gående, som kan føle det utrygt at skulle krydse sidevejen'; only wheels, blind and cognitive groups are linked.",
+     "correct": "add d450 (context): 'dårligt gående'"
+    }
+   ]
+  },
+  {
+   "id": 11071,
+   "ok": true
+  },
+  {
+   "id": 11072,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The sentence says blind people find it hard to orient themselves there, the reason for not recommending it; the like rows 11058 and 11070 ('should be avoided') carry the mark.",
+     "correct": "1"
+    },
+    {
+     "field": "role",
+     "problem": "A row with the harm mark is a finding, as 11058 and 11070 are.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 11073,
+   "ok": true
+  },
+  {
+   "id": 11074,
+   "ok": true
+  },
+  {
+   "id": 11075,
+   "ok": true
+  },
+  {
+   "id": 11076,
+   "ok": true
+  },
+  {
+   "id": 11077,
+   "ok": true
+  },
+  {
+   "id": 11078,
+   "ok": true
+  },
+  {
+   "id": 11079,
+   "ok": true
+  },
+  {
+   "id": 11080,
+   "ok": true
+  },
+  {
+   "id": 11081,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'bus stops' covers every type, but at a stop with a bus platform (p. 66) the 1.0 m is asked only 'hvis passage langs perronen skal være mulig'.",
+     "correct": "bus stops: behind the post of the stop; at a stop with a bus platform only if passage along the platform is to be possible; where room is very narrow the post can stand at the back of the footway; advice, not a rule"
+    }
+   ]
+  },
+  {
+   "id": 11082,
+   "ok": true
+  },
+  {
+   "id": 11083,
+   "ok": true
+  },
+  {
+   "id": 11084,
+   "ok": true
+  },
+  {
+   "id": 11085,
+   "ok": true
+  },
+  {
+   "id": 11086,
+   "ok": true
+  },
+  {
+   "id": 11087,
+   "ok": true
+  },
+  {
+   "id": 11088,
+   "ok": true
+  },
+  {
+   "id": 11089,
+   "ok": true
+  },
+  {
+   "id": 11090,
+   "ok": true
+  },
+  {
+   "id": 11091,
+   "ok": true
+  },
+  {
+   "id": 11092,
+   "ok": true
+  },
+  {
+   "id": 11093,
+   "ok": true
+  },
+  {
+   "id": 11094,
+   "ok": true
+  },
+  {
+   "id": 11095,
+   "ok": true
+  },
+  {
+   "id": 11096,
+   "ok": true
+  },
+  {
+   "id": 11097,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition 'Ved mange skiftende informationer'.",
+     "correct": "transport terminals, where much changing information is given; advice, not a rule"
+    }
+   ]
+  },
+  {
+   "id": 11098,
+   "ok": true
+  },
+  {
+   "id": 11099,
+   "ok": true
+  },
+  {
+   "id": 11100,
+   "ok": true
+  },
+  {
+   "id": 11101,
+   "ok": true
+  },
+  {
+   "id": 11102,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition 'Hvis pladsforholdene ikke muliggør dette': marking and right angle are asked where the ramp or stair cannot stand outside the walking line.",
+     "correct": "ramps and stairs on public ways where there is no room to place them outside the walking line, but not in terminals, where they stand in line with the way people walk; advice, not a rule"
+    }
+   ]
+  },
+  {
+   "id": 11103,
+   "ok": true
+  },
+  {
+   "id": 11104,
+   "ok": true
+  },
+  {
+   "id": 11105,
+   "ok": true
+  },
+  {
+   "id": 11106,
+   "ok": true
+  },
+  {
+   "id": 11107,
+   "ok": true
+  },
+  {
+   "id": 11108,
+   "ok": true
+  },
+  {
+   "id": 11109,
+   "ok": true
+  },
+  {
+   "id": 11110,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "5.7.6",
+   "page": 52,
+   "quote": "For at få den bedste tilgængelige løsning i kryds anbefales det, at udføre fodgængerfelterne minimum 3,5 meter brede.",
+   "what": "The handbook's own recommended least width of a crossing at a junction, 3.5 m; it stands only in the setting of 11048."
+  },
+  {
+   "clause": "5.9.2",
+   "page": 61,
+   "quote": "Dette er et problem for bl.a. dårligt gående, som kan føle det utrygt at skulle krydse sidevejen samt for personer med kognitiv funktionsnedsættelse, som kan blive i tvivl om vigepligtsforholdene.",
+   "what": "Harm finding: crossing a side road where people on foot give way, for people who walk with difficulty and people with cognitive impairments."
+  },
+  {
+   "clause": "5.9.2",
+   "page": 61,
+   "quote": "Løsningen kan være en barriere for brugere, der bruger hjælpemidler på hjul, hvis kantsten ikke nedsænkes eller der etableres ramper.",
+   "what": "Harm finding: side road crossing without lowered kerb or ramp is a barrier to people on wheels."
+  },
+  {
+   "clause": "5.9.3",
+   "page": 62,
+   "quote": "Der etableres taktil belægning mellem gangbanen og kantsten. På denne måde varsles personer, der er blinde eller svagsynede, så de ikke forvilder sig ud på kørebanen.",
+   "what": "Tactile paving between walking zone and lowered kerb at a crossing point without a marked crossing."
+  },
+  {
+   "clause": "5.9.3",
+   "page": 62,
+   "quote": "Opmærksomhedsfelter kan i særlige tilfælde anvendes ved overgange uden fodgængerfelt, men der må ikke benyttes retningsfelter.",
+   "what": "No direction field at a place to cross without a marked crossing."
+  },
+  {
+   "clause": "5.10",
+   "page": 62,
+   "quote": "Fodgængerfelter placeret vinkelret på kantstenen og så tæt på cirkulationsarealet som muligt.",
+   "what": "Where the crossing stands at a roundabout, with the danger of one set back (driver sees it too late)."
+  }
+ ]
+}

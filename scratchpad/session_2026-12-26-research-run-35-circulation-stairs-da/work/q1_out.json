@@ -1,0 +1,250 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-35-circulation-stairs-da/work/q1.json",
+ "rows": [
+  {
+   "id": 10930,
+   "ok": true
+  },
+  {
+   "id": 11014,
+   "ok": true
+  },
+  {
+   "id": 11015,
+   "ok": true
+  },
+  {
+   "id": 11016,
+   "ok": true
+  },
+  {
+   "id": 11017,
+   "ok": true
+  },
+  {
+   "id": 11018,
+   "ok": true
+  },
+  {
+   "id": 11019,
+   "ok": true
+  },
+  {
+   "id": 11070,
+   "ok": true
+  },
+  {
+   "id": 11081,
+   "ok": true
+  },
+  {
+   "id": 11096,
+   "ok": true
+  },
+  {
+   "id": 11097,
+   "ok": true
+  },
+  {
+   "id": 11101,
+   "ok": true
+  },
+  {
+   "id": 11102,
+   "ok": true
+  },
+  {
+   "id": 11124,
+   "ok": true
+  },
+  {
+   "id": 11193,
+   "ok": true
+  },
+  {
+   "id": 11194,
+   "ok": true
+  },
+  {
+   "id": 11286,
+   "ok": true
+  },
+  {
+   "id": 11287,
+   "ok": true
+  },
+  {
+   "id": 11288,
+   "ok": true
+  },
+  {
+   "id": 11289,
+   "ok": true
+  },
+  {
+   "id": 11290,
+   "ok": true
+  },
+  {
+   "id": 11291,
+   "ok": true
+  },
+  {
+   "id": 11292,
+   "ok": true
+  },
+  {
+   "id": 11293,
+   "ok": true
+  },
+  {
+   "id": 11294,
+   "ok": true
+  },
+  {
+   "id": 11295,
+   "ok": true
+  },
+  {
+   "id": 11296,
+   "ok": true
+  },
+  {
+   "id": 11297,
+   "ok": true
+  },
+  {
+   "id": 11298,
+   "ok": true
+  },
+  {
+   "id": 11299,
+   "ok": true
+  },
+  {
+   "id": 11300,
+   "ok": true
+  },
+  {
+   "id": 11301,
+   "ok": true
+  },
+  {
+   "id": 11302,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The quote says hedges endanger ('risikoen for grene i øjenhøjde og risikoen for, at blindestokke sidder fast') and the row has no harm mark; 11287, of the same form, has it",
+     "correct": "harm_finding 1 with figure_role finding"
+    }
+   ]
+  },
+  {
+   "id": 11303,
+   "ok": true
+  },
+  {
+   "id": 11304,
+   "ok": true
+  },
+  {
+   "id": 11305,
+   "ok": true
+  },
+  {
+   "id": 11306,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The row is about an open water channel, not a metal grid walked on; the grating is only the remedy asked for in 11308",
+     "correct": "open water channel in or along a walking zone (not 'floor grating')"
+    }
+   ]
+  },
+  {
+   "id": 11307,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The row is about an open water channel, not a metal grid walked on; the grating is only the remedy asked for in 11308",
+     "correct": "open water channel in or along a walking zone (not 'floor grating')"
+    }
+   ]
+  },
+  {
+   "id": 11308,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception 'Hvis dette ikke er muligt, bør vandrenden være så flad og afrundet som muligt', though the value says 'altid'",
+     "correct": "streets, squares and paths outdoors; advice, not a rule; open channels for water across a walking zone; where a grating is not possible, the channel as flat and rounded as possible"
+    }
+   ]
+  },
+  {
+   "id": 11309,
+   "ok": true
+  },
+  {
+   "id": 11310,
+   "ok": true
+  },
+  {
+   "id": 11311,
+   "ok": true
+  },
+  {
+   "id": 11312,
+   "ok": true
+  },
+  {
+   "id": 11313,
+   "ok": true
+  },
+  {
+   "id": 11314,
+   "ok": true
+  },
+  {
+   "id": 11315,
+   "ok": true
+  },
+  {
+   "id": 11316,
+   "ok": true
+  },
+  {
+   "id": 11317,
+   "ok": true
+  },
+  {
+   "id": 11318,
+   "ok": true
+  },
+  {
+   "id": 11319,
+   "ok": true
+  },
+  {
+   "id": 11320,
+   "ok": true
+  },
+  {
+   "id": 11321,
+   "ok": true
+  },
+  {
+   "id": 11322,
+   "ok": true
+  },
+  {
+   "id": 11323,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

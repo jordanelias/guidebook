@@ -1,0 +1,177 @@
+[
+ {
+  "value_min": null,
+  "value_max": 1.0,
+  "value_unit": "%",
+  "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in %, the canonical unit of its kind, converted from the stated '%', 'rise:run ratio'; the figure is taken from a building rule or standard, and no study is recorded as confirming it",
+  "value_notations": [
+   {
+    "notation": "%",
+    "min": null,
+    "max": "1",
+    "min_mark": null,
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   },
+   {
+    "notation": "rise:run ratio",
+    "min": null,
+    "max": "1:100",
+    "min_mark": null,
+    "max_mark": "converted",
+    "stated": false,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-01255",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [
+   10007
+  ],
+  "parameter_id": 34,
+  "lens": {
+   "identity_code": null,
+   "icf_code": null,
+   "needs_code": "A-NOSIGHT"
+  },
+  "lens_key": "A-NOSIGHT",
+  "slug": "accessible-circulation-geometry",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "CO1+T2",
+  "governing_refs": [
+   "REF-01223",
+   "REF-01254",
+   "REF-01264"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cb",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [],
+  "n_findings_left_out": 0,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "f54859241a575672539950e79756152d0d132b86b32ad2739e2e2291dd6204b8",
+  "n_sources": 4,
+  "n_extractions_in_lens": 7,
+  "n_extractions_outside_lens": 46,
+  "unkeyed_models": [
+   "identity_code",
+   "icf_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01223",
+   "REF-01254",
+   "REF-01264",
+   "REF-01270"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [
+   {
+    "gate_id": 54,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "The 1 percent is from a handbook of the Italian union of blind and partially sighted people. It asks for it on pavements, over a width of at least 140 cm, for the safety of everybody, and calls it a principle of the law. The Italian decree of 1989 on buildings has the same figure as the most that is allowed. Neither names a test. The handbook takes the figure from the law, and no study held confirms it, and so the mark is weak. The handbook of the British organisation RNIB, for ways to and around a building, and a guide by five Belgian associations allow 2 percent, with a strong mark. RNIB says that a greater slope to the side may lead a blind person off the right way. In a Scottish study people who see badly said that they can sometimes use the slope of the pavement towards the road to keep their direction; it gives no figure. Not known is whether a slope of 1 percent can still be felt and used so. No test held compares 1 percent with 2, and none says whether rain water still runs off well at 1."
+   },
+   {
+    "gate_id": 55,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "The 1 percent is from a handbook of the Italian union of blind and partially sighted people. It asks for it on pavements, over a width of at least 140 cm, for the safety of everybody, and calls it a principle of the law. The Italian decree of 1989 on buildings has the same figure as the most that is allowed. Neither names a test. The handbook takes the figure from the law, and no study held confirms it, and so the mark is weak. A guide by five Belgian associations, whose own figures carry a strong mark, allows 2 percent, only where it is really needed, as for rain water outdoors, and on a ramp none at all. Rules in Spain and the United States allow about 2 percent on ramps too. The Belgian guide says that a slope to the side of a ramp, together with the climb, asks too much effort and strength of a person who walks with difficulty. No test with people who walk with difficulty is held. No test held compares 1 percent with 2, and none says whether rain water still runs off well at 1."
+   }
+  ],
+  "convergence": {
+   "status": "pending_assessment",
+   "clinical": [
+    "REF-01223",
+    "REF-01254"
+   ],
+   "co1": [
+    "REF-01264"
+   ],
+   "co2": [],
+   "downw": [
+    "REF-01223",
+    "REF-01254",
+    "REF-01264"
+   ],
+   "disc": [
+    "REF-01270"
+   ],
+   "rationale": "2 evidence axes present (clinical/co1). Value-level convergence not yet assessable: no rule exists for grading agreement between extracted values; assessment queued, not assumed.",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 409,
+  "convergence_id": 409,
+  "source_records": [
+   {
+    "ref_id": "REF-01223",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01254",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01264",
+    "tier": 1,
+    "evidence_type": "co1",
+    "grain": "specific",
+    "grain_why": "G3:individual-grain co1",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01270",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

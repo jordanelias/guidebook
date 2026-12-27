@@ -1,0 +1,152 @@
+{
+"Aco1": {
+"exec_id": 722,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/7b8e6040ee05f6a7.json"
+},
+"Asr": {
+"exec_id": 723,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/36f79273903aa6ff.json"
+},
+"Ast": {
+"exec_id": 724,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/cc37b4f36ff9c385.json"
+},
+"Aco2": {
+"exec_id": 725,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/567251046bf6dd61.json"
+},
+"Acl": {
+"exec_id": 726,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/06b85b832d166384.json"
+},
+"Bco1": {
+"exec_id": 727,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/e76cceb2d59c8f3b.json"
+},
+"Bsr": {
+"exec_id": 728,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/4efabea3c9e6f643.json"
+},
+"Bst": {
+"exec_id": 729,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/03b6087812a4d3c2.json"
+},
+"Bco2": {
+"exec_id": 730,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/da5195c7ba866f10.json"
+},
+"Bcl": {
+"exec_id": 731,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/1412bc67063e3282.json"
+},
+"Cco1": {
+"exec_id": 732,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/48f444bcb29165db.json"
+},
+"Csr": {
+"exec_id": 733,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/ac5afe91375cf406.json"
+},
+"Cst": {
+"exec_id": 734,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/e4097a3bc0f78b32.json"
+},
+"Cco2": {
+"exec_id": 735,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/6506ffe1eae0f59e.json"
+},
+"Ccl": {
+"exec_id": 736,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-35-circulation-stairs-da/57d851ddba9faaf3.json"
+}
+}

@@ -1,0 +1,382 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-35-circulation-stairs-da/work/p2.json",
+ "rows": [
+  {
+   "id": 10978,
+   "ok": true
+  },
+  {
+   "id": 10979,
+   "ok": true
+  },
+  {
+   "id": 10980,
+   "ok": true
+  },
+  {
+   "id": 10981,
+   "ok": true
+  },
+  {
+   "id": 10982,
+   "ok": true
+  },
+  {
+   "id": 10983,
+   "ok": true
+  },
+  {
+   "id": 10984,
+   "ok": true
+  },
+  {
+   "id": 10985,
+   "ok": true
+  },
+  {
+   "id": 10986,
+   "ok": true
+  },
+  {
+   "id": 10987,
+   "ok": true
+  },
+  {
+   "id": 10988,
+   "ok": true
+  },
+  {
+   "id": 10989,
+   "ok": true
+  },
+  {
+   "id": 10990,
+   "ok": true
+  },
+  {
+   "id": 10991,
+   "ok": true
+  },
+  {
+   "id": 10992,
+   "ok": true
+  },
+  {
+   "id": 10993,
+   "ok": true
+  },
+  {
+   "id": 10994,
+   "ok": true
+  },
+  {
+   "id": 10995,
+   "ok": true
+  },
+  {
+   "id": 10996,
+   "ok": true
+  },
+  {
+   "id": 10997,
+   "ok": true
+  },
+  {
+   "id": 10998,
+   "ok": true
+  },
+  {
+   "id": 10999,
+   "ok": true
+  },
+  {
+   "id": 11000,
+   "ok": true
+  },
+  {
+   "id": 11001,
+   "ok": true
+  },
+  {
+   "id": 11002,
+   "ok": true
+  },
+  {
+   "id": 11003,
+   "ok": true
+  },
+  {
+   "id": 11004,
+   "ok": true
+  },
+  {
+   "id": 11005,
+   "ok": true
+  },
+  {
+   "id": 11006,
+   "ok": true
+  },
+  {
+   "id": 11007,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The links MOB, d450 and A-STABLE rest on 'personer med fysisk funktionsnedsættelse uden behov for hjælpemidler' and on the reason that the section says its advice is above all for them. Section 5.4.5 opens with 'synshandicappede' only (p. 43); those words do not stand in it.",
+     "correct": "Keep BLIND, b210, A-NOSIGHT. Drop MOB and d450; A-STABLE may stay by context on words of the passage itself ('skridsikre'), with its own reason."
+    }
+   ]
+  },
+  {
+   "id": 11008,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The links MOB, d450 and A-STABLE rest on 'personer med fysisk funktionsnedsættelse uden behov for hjælpemidler' and on the reason that the section says its advice is above all for them. Section 5.4.5 opens with 'synshandicappede' only (p. 43); those words do not stand in it.",
+     "correct": "Keep BLIND, b210, A-NOSIGHT. Drop MOB and d450; A-STABLE may stay by context on words of the passage itself ('glat'), with its own reason."
+    }
+   ]
+  },
+  {
+   "id": 11009,
+   "ok": true
+  },
+  {
+   "id": 11010,
+   "ok": true
+  },
+  {
+   "id": 11011,
+   "ok": true
+  },
+  {
+   "id": 11012,
+   "ok": true
+  },
+  {
+   "id": 11013,
+   "ok": true
+  },
+  {
+   "id": 11014,
+   "ok": true
+  },
+  {
+   "id": 11015,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the tolerance the handbook itself proposes for these light reflectance values (figure 5.21, p. 46): 'Til brug for denne vejledning foreslås tolerancer for lysreflektionsværdierne på ±5.'",
+     "correct": "streets, squares and paths outdoors; advice, not a rule; larger surfaces such as ordinary guide lines and warning fields against the paving around them, by Michelson's formula (difference of the two light reflectance values divided by their sum), not by their difference in points; the handbook lays down no contrast of its own; the lighter of the two surfaces; the handbook proposes a tolerance of ±5 on the light reflectance values"
+    }
+   ]
+  },
+  {
+   "id": 11016,
+   "ok": true
+  },
+  {
+   "id": 11017,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the tolerance the handbook itself proposes for these light reflectance values (figure 5.21, p. 46): 'Til brug for denne vejledning foreslås tolerancer for lysreflektionsværdierne på ±5.'",
+     "correct": "streets, squares and paths outdoors; advice, not a rule; surfaces that mark danger, such as warning fields at stairs and platform edges, against the surroundings, by Michelson's formula, not by their difference in points; the handbook lays down no contrast of its own; the lighter of the two surfaces; the handbook proposes a tolerance of ±5 on the light reflectance values"
+    }
+   ]
+  },
+  {
+   "id": 11018,
+   "ok": true
+  },
+  {
+   "id": 11019,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the tolerance the handbook itself proposes for these light reflectance values (figure 5.21, p. 46): 'Til brug for denne vejledning foreslås tolerancer for lysreflektionsværdierne på ±5.'",
+     "correct": "streets, squares and paths outdoors; advice, not a rule; text and signs against their ground, by Michelson's formula, not by the difference in points; the handbook lays down no contrast of its own; the lighter of the two surfaces; the handbook proposes a tolerance of ±5 on the light reflectance values"
+    }
+   ]
+  },
+  {
+   "id": 11020,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "'circulation route' is defined as a route through a building for movement between spaces; the words are about how often and where a road can be crossed.",
+     "correct": "A provision for places to cross a road at suitable intervals; the list of provisions holds none that fits, so a new one or a gap"
+    }
+   ]
+  },
+  {
+   "id": 11021,
+   "ok": true
+  },
+  {
+   "id": 11022,
+   "ok": true
+  },
+  {
+   "id": 11023,
+   "ok": true
+  },
+  {
+   "id": 11024,
+   "ok": true
+  },
+  {
+   "id": 11025,
+   "ok": true
+  },
+  {
+   "id": 11026,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "DEAFBLIND, b230 and A-TACTILE rest on 'Vibration for døvblinde', which is about the vibration (row 11027), not about the locator tone this row is filed under; a tone is no help named for deafblind people here.",
+     "correct": "BLIND, b210, A-NOSIGHT only"
+    }
+   ]
+  },
+  {
+   "id": 11027,
+   "ok": true
+  },
+  {
+   "id": 11028,
+   "ok": true
+  },
+  {
+   "id": 11029,
+   "ok": true
+  },
+  {
+   "id": 11030,
+   "ok": true
+  },
+  {
+   "id": 11031,
+   "ok": true
+  },
+  {
+   "id": 11032,
+   "ok": true
+  },
+  {
+   "id": 11033,
+   "ok": true
+  },
+  {
+   "id": 11034,
+   "ok": true
+  },
+  {
+   "id": 11035,
+   "ok": true
+  },
+  {
+   "id": 11036,
+   "ok": true
+  },
+  {
+   "id": 11037,
+   "ok": true
+  },
+  {
+   "id": 11038,
+   "ok": true
+  },
+  {
+   "id": 11039,
+   "ok": true
+  },
+  {
+   "id": 11040,
+   "ok": true
+  },
+  {
+   "id": 11041,
+   "ok": true
+  },
+  {
+   "id": 11042,
+   "ok": true
+  },
+  {
+   "id": 11043,
+   "ok": true
+  },
+  {
+   "id": 11044,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The links DEAF, b230, A-NOSOUND rest on 'døve og hørehæmmede' and on the reason that the section says its advice is above all for them. Section 5.7.2 does not name them (p. 49); it names 'synshandicappede med nedsat hørelse, herunder døvblinde' (its 'anden sansemæssig funktionsnedsættelse' is, by 4.2.3, about sensitivity and touch).",
+     "correct": "basis context: b230 and A-NOSOUND on 'nedsat hørelse, herunder døvblinde', with DEAFBLIND in place of DEAF; if DEAF is kept, its reason must be that a light replaces a sound, not that the section names them"
+    },
+    {
+     "field": "setting",
+     "problem": "'advice, not a rule' without the note right under this list (p. 50): 'Bemærk at en del af ovenstående er krav jf. \"Bekendtgørelse om anvendelse af vejafmærkning\".' Row 11024 carries it.",
+     "correct": "unit with push button and sound signal at a signalled crossing; advice, not a rule, though the section notes that part of its list is required by the order on the use of road markings"
+    }
+   ]
+  },
+  {
+   "id": 11045,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "5.7.1",
+   "page": 49,
+   "quote": "Kantstenen kan sænkes til 3-4 cm og suppleres med en udvendig rampe med hældning på maksimalt 100 ‰ (1:10).",
+   "what": "Kerb lowered to 3-4 cm with an outer ramp: no row holds the 3-4 cm (it stands again in 5.9.2)."
+  },
+  {
+   "clause": "5.7.1",
+   "page": 48,
+   "quote": "Høj kant i en bredde på minimum 90 (80) cm ud for retningsfelt.",
+   "what": "Width of the high kerb at the direction field, at least 90 (80) cm: only inside the quote of 11030 and 11031, no row and no setting gives it."
+  },
+  {
+   "clause": "5.7.1",
+   "page": 48,
+   "quote": "kan en person siddende i kørestol normalt ikke nå fra rampen frem til standeren ved den høje kant, vende, betjene knapper og manøvrere tilbage til rampen",
+   "what": "The barrier itself, a finding with the harm mark; 11029 holds only the duty (claim). Said again in 5.7.2, p. 49."
+  },
+  {
+   "clause": "5.6",
+   "page": 47,
+   "quote": "Nedsat funktionsevne medfører, at for eksempel ældre mennesker og mennesker med bevægehandicap ikke kan krydse høje kantsten og brede kørebaner med meget og uoverskuelig trafik fra flere retninger. Personer, der er blinde eller stærkt svagsynede, har svært ved at opfatte, hvornår vejen kan krydses sikkert.",
+   "what": "Finding with the harm mark: who is shut out by high kerbs and wide roads."
+  },
+  {
+   "clause": "5.4.1",
+   "page": 39,
+   "quote": "Uheldigvis resulterer dette også i en belægning i midten af fortovet, som ikke er særlig egnet til at gå eller køre på",
+   "what": "Finding with the harm mark: sunken rows of setts, good as a guide line, are poor to walk or roll on."
+  },
+  {
+   "clause": "5.4.5",
+   "page": 43,
+   "quote": "Det skal ligeledes sikres, at materialet ikke gør knopperne og ribberne glatte.",
+   "what": "The general duty that studs and ribs of any material are not slippery; 11007 holds it for metal only."
+  },
+  {
+   "clause": "5.4.5",
+   "page": 44,
+   "quote": "Start og slut af ledelinje markeres med opmærksomhedsfelt",
+   "what": "Where warning fields are laid: start and end of a guide line, crossing guide lines, information points at terminals (ticket machines, lifts)."
+  }
+ ]
+}

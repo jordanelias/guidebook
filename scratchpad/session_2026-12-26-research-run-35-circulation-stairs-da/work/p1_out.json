@@ -1,0 +1,365 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-35-circulation-stairs-da/work/p1.json",
+ "rows": [
+  {
+   "id": 10912,
+   "ok": true
+  },
+  {
+   "id": 10913,
+   "ok": true
+  },
+  {
+   "id": 10914,
+   "ok": true
+  },
+  {
+   "id": 10915,
+   "ok": true
+  },
+  {
+   "id": 10916,
+   "ok": true
+  },
+  {
+   "id": 10917,
+   "ok": true
+  },
+  {
+   "id": 10918,
+   "ok": true
+  },
+  {
+   "id": 10919,
+   "ok": true
+  },
+  {
+   "id": 10920,
+   "ok": true
+  },
+  {
+   "id": 10921,
+   "ok": true
+  },
+  {
+   "id": 10922,
+   "ok": true
+  },
+  {
+   "id": 10923,
+   "ok": true
+  },
+  {
+   "id": 10924,
+   "ok": true
+  },
+  {
+   "id": 10925,
+   "ok": true
+  },
+  {
+   "id": 10926,
+   "ok": true
+  },
+  {
+   "id": 10927,
+   "ok": true
+  },
+  {
+   "id": 10928,
+   "ok": true
+  },
+  {
+   "id": 10929,
+   "ok": true
+  },
+  {
+   "id": 10930,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The words 'uden for mange stimuli' name overload by stimuli; no A-STIMULUS link is made",
+     "correct": "add A-STIMULUS (named_in_text): 'uden for mange stimuli'"
+    }
+   ]
+  },
+  {
+   "id": 10931,
+   "ok": true
+  },
+  {
+   "id": 10932,
+   "ok": true
+  },
+  {
+   "id": 10933,
+   "ok": true
+  },
+  {
+   "id": 10934,
+   "ok": true
+  },
+  {
+   "id": 10935,
+   "ok": true
+  },
+  {
+   "id": 10936,
+   "ok": true
+  },
+  {
+   "id": 10937,
+   "ok": true
+  },
+  {
+   "id": 10938,
+   "ok": true
+  },
+  {
+   "id": 10939,
+   "ok": true
+  },
+  {
+   "id": 10940,
+   "ok": true
+  },
+  {
+   "id": 10941,
+   "ok": true
+  },
+  {
+   "id": 10942,
+   "ok": true
+  },
+  {
+   "id": 10943,
+   "ok": true
+  },
+  {
+   "id": 10944,
+   "ok": true
+  },
+  {
+   "id": 10945,
+   "ok": true
+  },
+  {
+   "id": 10946,
+   "ok": true
+  },
+  {
+   "id": 10947,
+   "ok": true
+  },
+  {
+   "id": 10948,
+   "ok": true
+  },
+  {
+   "id": 10949,
+   "ok": true
+  },
+  {
+   "id": 10950,
+   "ok": true
+  },
+  {
+   "id": 10951,
+   "ok": true
+  },
+  {
+   "id": 10952,
+   "ok": true
+  },
+  {
+   "id": 10953,
+   "ok": true
+  },
+  {
+   "id": 10954,
+   "ok": true
+  },
+  {
+   "id": 10955,
+   "ok": true
+  },
+  {
+   "id": 10956,
+   "ok": true
+  },
+  {
+   "id": 10957,
+   "ok": true
+  },
+  {
+   "id": 10958,
+   "ok": true
+  },
+  {
+   "id": 10959,
+   "ok": true
+  },
+  {
+   "id": 10960,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "MOB, d465 and A-REACH rest on 'personer, der bruger hjælpemidler på hjul' as the group the section says its advice serves; section 5.3.6 does not name them. Its opening names synshandicappede, døve og hørehæmmede and personer med kognitiv funktionsnedsættelse",
+     "correct": "BLIND, b210, A-NOSIGHT (context): 'synshandicappede'; DEAF, b230, A-NOSOUND (context): 'døve og hørehæmmede'; ID, b164, A-PLAIN, DEM, AUT (context): 'personer med kognitiv funktionsnedsættelse'. If MOB is kept, its basis must be the reference to figure 5.5 (5.3.1), not the opening of 5.3.6"
+    }
+   ]
+  },
+  {
+   "id": 10961,
+   "ok": true
+  },
+  {
+   "id": 10962,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The quote gives a danger (too close to the cyclists, 'med risiko for at mobility stokken svinger ud i cyklisten') and the row has no harm mark; 10963, of the same form, has it",
+     "correct": "harm_finding 1 with figure_role finding; the favourable side (guide line in the middle or at the back of the walking part) as a claim row"
+    }
+   ]
+  },
+  {
+   "id": 10963,
+   "ok": true
+  },
+  {
+   "id": 10964,
+   "ok": true
+  },
+  {
+   "id": 10965,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The row is a harm finding, but MOB, d465 and A-REACH are linked to it; the quote says people with a physical impairment benefit from shared space",
+     "correct": "remove MOB, d465, A-REACH here; put them on a separate favourable row with value 'Personer med fysisk funktionsnedsættelse kan opleve forbedret tilgængelighed' (finding, harm 0)"
+    }
+   ]
+  },
+  {
+   "id": 10966,
+   "ok": true
+  },
+  {
+   "id": 10967,
+   "ok": true
+  },
+  {
+   "id": 10968,
+   "ok": true
+  },
+  {
+   "id": 10969,
+   "ok": true
+  },
+  {
+   "id": 10970,
+   "ok": true
+  },
+  {
+   "id": 10971,
+   "ok": true
+  },
+  {
+   "id": 10972,
+   "ok": true
+  },
+  {
+   "id": 10973,
+   "ok": true
+  },
+  {
+   "id": 10974,
+   "ok": true
+  },
+  {
+   "id": 10975,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The value is the recommendation to put a grating over the channel, which the handbook asks for itself; it is stored as a finding",
+     "correct": "claim"
+    },
+    {
+     "field": "harm",
+     "problem": "The harm mark falls on the grating, which is the remedy; what harms is the open channel across the walking zone",
+     "correct": "harm_finding 0 on this row; a separate finding with harm 1 and value 'Vandrender på tværs af en gangbane kan udgøre en betydelig gene for kørestols- og rollatorbrugere', which carries the insufficient relation"
+    }
+   ]
+  },
+  {
+   "id": 10976,
+   "ok": true
+  },
+  {
+   "id": 10977,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "5.3.7",
+   "page": 33,
+   "quote": "Personer med fysisk funktionsnedsættelse kan opleve forbedret tilgængelighed og profiterer af shared space byrummenes sammenhængende og niveaufrie overflader",
+   "what": "Benefit of shared space for people with a physical impairment; only inside the quote of the harm row 10965"
+  },
+  {
+   "clause": "5.3.7",
+   "page": 33,
+   "quote": "Det skal sikres, at hastighedsdæmpende foranstaltninger for køretøjer i shared space er udformet, så personer med bevægehandicap risikofrit og uden væsentlige gener kan passere igennem eller udenom disse.",
+   "what": "Speed-reducing measures must be passable without risk for people with mobility disabilities"
+  },
+  {
+   "clause": "5.3.10",
+   "page": 35,
+   "quote": "Vandrender på langs af gangbaner må ikke udgøre en faldrisiko for færdselshandicappede.",
+   "what": "Water channels along walking zones must not be a fall risk"
+  },
+  {
+   "clause": "5.3.10",
+   "page": 35,
+   "quote": "Vandrender på tværs af en gangbane kan udgøre en betydelig gene for kørestols- og rollatorbrugere.",
+   "what": "The harm finding itself; only inside the quote of 10975"
+  },
+  {
+   "clause": "5.3.1",
+   "page": 28,
+   "quote": "Der bør indlægges mødepladser på 1,8 x 2,0 meter pr. 25 meter (DS/CEN/TR 17621)",
+   "what": "Size of the passing place, 1.8 by 2.0 m; only in the settings of 10942 and 10943"
+  },
+  {
+   "clause": "5.3.1",
+   "page": 28,
+   "quote": "Hvis gangbanen er for smal, giver det problemer for stort set alle brugere, men i særlig grad gangbesværede.",
+   "what": "Harm finding: too narrow a walking zone"
+  },
+  {
+   "clause": "4.3.1",
+   "page": 20,
+   "quote": "Døre og låger udformet, så de betjenes intuitivt, uanset om de skal skubbes, trækkes eller skydes for åbning",
+   "what": "Doors and gates worked intuitively; need of people with a cognitive impairment"
+  },
+  {
+   "clause": "4.1.2",
+   "page": 16,
+   "quote": "Tilstrækkelig plads til knæene under borde i byrum",
+   "what": "Knee space under tables in public spaces; need of people who use aids on wheels; no measure"
+  },
+  {
+   "clause": "5.2",
+   "page": 26,
+   "quote": "Opholdsarealer bør udformes, så støjgener minimeres.",
+   "what": "Areas to stay in shaped so that noise is kept down"
+  }
+ ]
+}

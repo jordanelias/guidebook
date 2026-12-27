@@ -1,0 +1,543 @@
+{
+"xAb24": {
+"extraction_id": 10960,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xAb26": {
+"extraction_id": 10962,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xAb29": {
+"extraction_id": 10965,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xAb37": {
+"extraction_id": 10975,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xBc29": {
+"extraction_id": 11007,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xBc30": {
+"extraction_id": 11008,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xBc38": {
+"extraction_id": 11020,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xBd3.1": {
+"extraction_id": 11026,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xBd3.2": {
+"extraction_id": 11027,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xBd15": {
+"extraction_id": 11044,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xBd19": {
+"extraction_id": 11048,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xBd41": {
+"extraction_id": 11072,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xCf25.1": {
+"extraction_id": 11127,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xCf25.2": {
+"extraction_id": 11128,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xCg7": {
+"extraction_id": 11146,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xCh8": {
+"extraction_id": 11158,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xCh18": {
+"extraction_id": 11170,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xCh33": {
+"extraction_id": 11187,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xCh34": {
+"extraction_id": 11188,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xCh36": {
+"extraction_id": 11190,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs1": {
+"extraction_id": 11199,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs2": {
+"extraction_id": 11200,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs6": {
+"extraction_id": 11204,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs7": {
+"extraction_id": 11205,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs8": {
+"extraction_id": 11206,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs9": {
+"extraction_id": 11207,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs13": {
+"extraction_id": 11211,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs15": {
+"extraction_id": 11213,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs18": {
+"extraction_id": 11216,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs21": {
+"extraction_id": 11219,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs22": {
+"extraction_id": 11220,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs25": {
+"extraction_id": 11223,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs27": {
+"extraction_id": 11225,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs30": {
+"extraction_id": 11228,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDs34": {
+"extraction_id": 11232,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDt1": {
+"extraction_id": 11233,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDt2": {
+"extraction_id": 11234,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xDt3": {
+"extraction_id": 11235,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xEu9": {
+"extraction_id": 11246,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xEv7.1": {
+"extraction_id": 11253,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xEv7.2": {
+"extraction_id": 11254,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xEv25": {
+"extraction_id": 11272,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xEw4": {
+"extraction_id": 11276,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xEw10": {
+"extraction_id": 11283,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"xEw11": {
+"extraction_id": 11284,
+"retired": true,
+"retired_at": "2026-12-26 23:29",
+"dry_run": false
+},
+"s11014": {
+"table": "source_value_extractions",
+"extraction_id": 11014,
+"was": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; larger surfaces such as ordinary guide lines and warning fields against the paving around them, by Michelson's formula (difference of the two light reflectance values divided by their sum), not by their difference in points; the handbook lays down no contrast of its own"
+},
+"now": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; larger surfaces such as ordinary guide lines and warning fields against the paving around them, by Michelson's formula (difference of the two light reflectance values divided by their sum), not by their difference in points; the handbook lays down no contrast of its own and proposes a tolerance of 5 up or down on the light reflectance values"
+},
+"dry_run": false
+},
+"s11015": {
+"table": "source_value_extractions",
+"extraction_id": 11015,
+"was": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; larger surfaces such as ordinary guide lines and warning fields against the paving around them, by Michelson's formula (difference of the two light reflectance values divided by their sum), not by their difference in points; the handbook lays down no contrast of its own; the lighter of the two surfaces"
+},
+"now": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; larger surfaces such as ordinary guide lines and warning fields against the paving around them, by Michelson's formula (difference of the two light reflectance values divided by their sum), not by their difference in points; the handbook lays down no contrast of its own and proposes a tolerance of 5 up or down on the light reflectance values; the lighter of the two surfaces"
+},
+"dry_run": false
+},
+"s11016": {
+"table": "source_value_extractions",
+"extraction_id": 11016,
+"was": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; surfaces that mark danger, such as warning fields at stairs and platform edges, against the surroundings, by Michelson's formula, not by their difference in points; the handbook lays down no contrast of its own"
+},
+"now": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; surfaces that mark danger, such as warning fields at stairs and platform edges, against the surroundings, by Michelson's formula, not by their difference in points; the handbook lays down no contrast of its own and proposes a tolerance of 5 up or down on the light reflectance values"
+},
+"dry_run": false
+},
+"s11017": {
+"table": "source_value_extractions",
+"extraction_id": 11017,
+"was": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; surfaces that mark danger, such as warning fields at stairs and platform edges, against the surroundings, by Michelson's formula, not by their difference in points; the handbook lays down no contrast of its own; the lighter of the two surfaces"
+},
+"now": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; surfaces that mark danger, such as warning fields at stairs and platform edges, against the surroundings, by Michelson's formula, not by their difference in points; the handbook lays down no contrast of its own and proposes a tolerance of 5 up or down on the light reflectance values; the lighter of the two surfaces"
+},
+"dry_run": false
+},
+"s11018": {
+"table": "source_value_extractions",
+"extraction_id": 11018,
+"was": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; text and signs against their ground, by Michelson's formula, not by the difference in points; the handbook lays down no contrast of its own"
+},
+"now": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; text and signs against their ground, by Michelson's formula, not by the difference in points; the handbook lays down no contrast of its own and proposes a tolerance of 5 up or down on the light reflectance values"
+},
+"dry_run": false
+},
+"s11019": {
+"table": "source_value_extractions",
+"extraction_id": 11019,
+"was": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; text and signs against their ground, by Michelson's formula, not by the difference in points; the handbook lays down no contrast of its own; the lighter of the two surfaces"
+},
+"now": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; text and signs against their ground, by Michelson's formula, not by the difference in points; the handbook lays down no contrast of its own and proposes a tolerance of 5 up or down on the light reflectance values; the lighter of the two surfaces"
+},
+"dry_run": false
+},
+"s11081": {
+"table": "source_value_extractions",
+"extraction_id": 11081,
+"was": {
+"setting": "bus stops: behind the post of the stop; where room is very narrow the post can stand at the back of the footway; advice, not a rule"
+},
+"now": {
+"setting": "bus stops: behind the post of the stop; at a stop with a bus platform only if passage along the platform is to be possible; where room is very narrow the post can stand at the back of the footway; advice, not a rule"
+},
+"dry_run": false
+},
+"s11096": {
+"table": "source_value_extractions",
+"extraction_id": 11096,
+"was": {
+"setting": "transport terminals; advice, not a rule"
+},
+"now": {
+"setting": "transport terminals; screens where much changing information is given; advice, not a rule"
+},
+"dry_run": false
+},
+"s11097": {
+"table": "source_value_extractions",
+"extraction_id": 11097,
+"was": {
+"setting": "transport terminals; advice, not a rule"
+},
+"now": {
+"setting": "transport terminals; screens where much changing information is given; advice, not a rule"
+},
+"dry_run": false
+},
+"s11101": {
+"table": "source_value_extractions",
+"extraction_id": 11101,
+"was": {
+"setting": "ramps and stairs on public ways, but not in terminals, where they stand in line with the way people walk; advice, not a rule"
+},
+"now": {
+"setting": "ramps and stairs on public ways; marking and right angle are asked where there is no room outside the walking line; not in terminals, where they stand in line with the way people walk; advice, not a rule"
+},
+"dry_run": false
+},
+"s11102": {
+"table": "source_value_extractions",
+"extraction_id": 11102,
+"was": {
+"setting": "ramps and stairs on public ways, but not in terminals, where they stand in line with the way people walk; advice, not a rule"
+},
+"now": {
+"setting": "ramps and stairs on public ways; marking and right angle are asked where there is no room outside the walking line; not in terminals, where they stand in line with the way people walk; advice, not a rule"
+},
+"dry_run": false
+},
+"s11124": {
+"table": "source_value_extractions",
+"extraction_id": 11124,
+"was": {
+"setting": "stairs outdoors on public ways; as far as possible; advice, not a rule"
+},
+"now": {
+"setting": "stairs outdoors on public ways; the straight run as far as possible; advice, not a rule"
+},
+"dry_run": false
+},
+"s11193": {
+"table": "source_value_extractions",
+"extraction_id": 11193,
+"was": {
+"setting": "temporary walking zones past road works; wider by how many people pass"
+},
+"now": {
+"setting": "temporary walking zones past road works; even and slip-resistant paving; the width depends on the amount of traffic in the place"
+},
+"dry_run": false
+},
+"s11194": {
+"table": "source_value_extractions",
+"extraction_id": 11194,
+"was": {
+"setting": "temporary ways past road works"
+},
+"now": {
+"setting": "temporary asphalt ramps at kerb upstands, on temporary ways past road works"
+},
+"dry_run": false
+},
+"s11244": {
+"table": "source_value_extractions",
+"extraction_id": 11244,
+"was": {
+"setting": "Denmark, Viborg: 15 blind or blindfolded people at a rebuilt junction that is not square and slopes; in Malmö 85 % kept the direction at a squarer, flatter junction where the sound beacons could not be turned off; reported in the survey of 2020, one of whose authors made the test"
+},
+"now": {
+"setting": "Denmark, Viborg: 15 blind or blindfolded people at a rebuilt junction that is not square and slopes, with a new direction field whose bars lie along the way of walking; the results spread widely; in Malmö 85 % of 13 people kept the direction at a squarer, flatter junction where the sound beacons could not be turned off; reported in the survey of 2020, one of whose authors made the test"
+},
+"dry_run": false
+},
+"l10930A-STIMULUS": {
+"link_id": 38775,
+"extraction_id": 10930,
+"lens": "needs_code",
+"code": "A-STIMULUS",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"DEM",
+"ID",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID",
+"DEM",
+"AUT"
+],
+"dry_run": false
+},
+"l10930NDV": {
+"link_id": 38776,
+"extraction_id": 10930,
+"lens": "identity_code",
+"code": "NDV",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"DEM",
+"ID",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID",
+"DEM",
+"AUT",
+"NDV"
+],
+"dry_run": false
+},
+"l11070d450": {
+"link_id": 38777,
+"extraction_id": 11070,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND",
+"ID",
+"DEM",
+"AUT"
+],
+"dry_run": false
+},
+"l11274b250–b279": {
+"link_id": 38778,
+"extraction_id": 11274,
+"lens": "icf_code",
+"code": "b250–b279",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"dev": {
+"extraction_id": 11242,
+"field": "device_class",
+"old": "cane",
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+}
+}

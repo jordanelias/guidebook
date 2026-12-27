@@ -1,0 +1,290 @@
+{
+"rows": [
+{
+"id": 11308,
+"ref": "REF-01270",
+"subject": "floor grating",
+"definition": "An open metal grid used as a walking surface.",
+"claimed_value": "altid etableres en rist over vandrenden",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "streets, squares and paths outdoors; advice, not a rule; open channels for water across a walking zone; where a grating is not possible, the channel as flat and rounded as possible",
+"quote": "Det anbefales, at der altid etableres en rist over vandrenden. Hvis dette ikke er muligt, bør vandrenden være så flad og afrundet som muligt.",
+"where": "5.3.10, p. 35",
+"english": "It is recommended always to put a grating over the channel. If this is not possible, the channel should be as flat and rounded as possible.",
+"groups": [
+"MOB (context): 'personer, der bruger hjælpemidler på hjul' -- The section says that its advice is above all for these people",
+"d465 (context): 'personer, der bruger hjælpemidler på hjul' -- The section says that its advice is above all for these people",
+"A-REACH (context): 'personer, der bruger hjælpemidler på hjul' -- The section says that its advice is above all for these people",
+"d450 (context): 'personer, der bruger hjælpemidler uden hjul' -- The section says that its advice is above all for these people",
+"A-STABLE (context): 'personer, der bruger hjælpemidler uden hjul' -- The section says that its advice is above all for these people"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01270",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 11376,
+"ref": "REF-01270",
+"subject": "continuous edge that can be followed",
+"definition": "A wall, border, floor edge or other continuous element that a person can follow with a cane, a foot or the eye along a route.",
+"claimed_value": "Hække er mindre egnede",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "streets, squares and paths outdoors; advice, not a rule; an edge used as a natural guide line; a grass verge against even paving can serve",
+"quote": "Hække er mindre egnede pga. risikoen for grene i øjenhøjde og risikoen for, at blindestokke sidder fast.",
+"where": "5.16, p. 85",
+"english": "Hedges are less suitable because of the risk of branches at eye level and the risk of white canes getting stuck.",
+"groups": [
+"BLIND (context): 'blindestokke' -- White canes get stuck in hedges and branches hang at eye level",
+"b210 (context): 'blindestokke' -- White canes get stuck in hedges and branches hang at eye level",
+"A-NOSIGHT (context): 'blindestokke' -- White canes get stuck in hedges and branches hang at eye level"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "an edge without branches",
+"stated": "unnamed",
+"quote": "risikoen for grene i øjenhøjde og risikoen for, at blindestokke sidder fast"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01270",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 11377,
+"ref": "REF-01270",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"claimed_value": "må ikke udgøre en faldrisiko for færdselshandicappede",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "streets, squares and paths outdoors; advice, not a rule; open channels for water along a walking zone",
+"quote": "Vandrender på langs af gangbaner må ikke udgøre en faldrisiko for færdselshandicappede.",
+"where": "5.3.10, p. 35",
+"english": "Water channels along walking zones must not be a risk of falling for people disabled in traffic.",
+"groups": [
+"MOB (context): 'personer, der bruger hjælpemidler uden hjul' -- The section says that its advice is above all for these people",
+"d450 (context): 'personer, der bruger hjælpemidler uden hjul' -- The section says that its advice is above all for these people",
+"A-STABLE (context): 'personer, der bruger hjælpemidler uden hjul' -- The section says that its advice is above all for these people",
+"BLIND (context): 'synshandicappede' -- The section says that its advice is above all for these people",
+"b210 (context): 'synshandicappede' -- The section says that its advice is above all for these people",
+"A-NOSIGHT (context): 'synshandicappede' -- The section says that its advice is above all for these people"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01270",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 11378,
+"ref": "REF-01270",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"claimed_value": "kan udgøre en betydelig gene for kørestols- og rollatorbrugere",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "streets, squares and paths outdoors; advice, not a rule; open channels for water across a walking zone",
+"quote": "Vandrender på tværs af en gangbane kan udgøre en betydelig gene for kørestols- og rollatorbrugere.",
+"where": "5.3.10, p. 35",
+"english": "Water channels across a walking zone can be a considerable nuisance for wheelchair and rollator users.",
+"groups": [
+"MOB (named_in_text): 'kørestols- og rollatorbrugere'",
+"d465 (named_in_text): 'kørestols- og rollatorbrugere'",
+"A-REACH (named_in_text): 'kørestols- og rollatorbrugere'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a grating over the channel",
+"stated": "unnamed",
+"quote": "Vandrender på tværs af en gangbane kan udgøre en betydelig gene"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01270",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 11379,
+"ref": "REF-01270",
+"subject": "places to cross a street at suitable intervals",
+"definition": "Whether and how often there is a place where disabled people can cross a street.",
+"claimed_value": "har svært ved at opfatte, hvornår vejen kan krydses sikkert",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "streets, squares and paths outdoors; advice, not a rule; crossings of roads",
+"quote": "Personer, der er blinde eller stærkt svagsynede, har svært ved at opfatte, hvornår vejen kan krydses sikkert.",
+"where": "5.6, p. 47",
+"english": "Persons who are blind or have very low vision find it hard to perceive when the road can be crossed safely.",
+"groups": [
+"BLIND (named_in_text): 'Personer, der er blinde eller stærkt svagsynede'",
+"b210 (named_in_text): 'Personer, der er blinde eller stærkt svagsynede'",
+"A-NOSIGHT (named_in_text): 'Personer, der er blinde eller stærkt svagsynede'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "crossings that disabled people can use",
+"stated": "unnamed",
+"quote": "har svært ved at opfatte, hvornår vejen kan krydses sikkert"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01270",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 11359,
+"ref": "REF-01271",
+"subject": "shared space",
+"definition": "A street in which vehicles and people on foot share one surface without clear borders.",
+"claimed_value": "et safe space med både følbar og synlig afgrænsning til shared space",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "streets in Denmark; what the authors of a survey recommend (2020); only if shared space is chosen, after careful thought whether it is the best solution",
+"quote": "Vi vil derfor anbefale, at man nøje overvejer, om shared space er den bedste løsning. Hvis denne løsning vælges, er det vigtigt, at man sørger for at indrette et safe space med både følbar og synlig afgrænsning til shared space, som anbefalet i ’Færdselsarealer for alle’.",
+"where": "5.1, p. 62",
+"english": "We will therefore recommend that one consider carefully whether shared space is the best solution. If this solution is chosen, it is important to provide a safe space with both tactile and visible boundaries to the shared space, as recommended in \"Traffic areas for everyone\".",
+"groups": [
+"BLIND (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"b210 (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"A-NOSIGHT (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only"
+],
+"relations": [],
+"echo_of": "Færdselsarealer for alle – Universelt design og tilgængelighed (Vejdirektoratet 2017)",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01072",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 11361,
+"ref": "REF-01271",
+"subject": "town streets as a whole",
+"definition": "The streets, footways and crossings of a town taken together, by whether disabled people can go about in them on their own.",
+"claimed_value": "en funktionsnedsættelse yderligere ud over synet",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); five elements follow: the edge of shared space (reduced hearing; teaching in a village), the edge of a walking zone, guide lines and warning fields, and the direction field at roundabouts (cognitive impairments); the marks are means for all the people these teachers had taught, with and without a further impairment",
+"quote": "Følgende elementer blev vurderet til 5.0 af de O&M instruktører, som havde undervist helt blinde og praktisk blinde borgere med en funktionsnedsættelse yderligere ud over synet.",
+"where": "6, p. 70",
+"english": "The following elements were judged at 5.0 by the teachers who had taught completely blind and practically blind clients with an impairment besides that of sight.",
+"groups": [
+"BLIND (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"b210 (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"A-NOSIGHT (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"DEAFBLIND (context): 'funktionsnedsættelse yderligere ud over synet' -- The list that follows names reduced hearing beside one element",
+"b230 (context): 'funktionsnedsættelse yderligere ud over synet' -- The list that follows names reduced hearing beside one element",
+"ID (context): 'funktionsnedsættelse yderligere ud over synet' -- The list that follows names cognitive impairments beside three elements",
+"b164 (context): 'funktionsnedsættelse yderligere ud over synet' -- The list that follows names cognitive impairments beside three elements"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01271",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 11372,
+"ref": "REF-01271",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"claimed_value": "Fri gangbane for blinde borgere",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); mean marks for blind people, 5 is very important; 24 teachers whose clients had no physical impairment and 34 with clients who had one too; the marks are means for all the people these teachers had taught, with and without a further impairment; blind means completely and practically blind together",
+"quote": "Fri gangbane for blinde borgere 3,9 24 4,6 34",
+"where": "Appendix 5, p. 131",
+"english": "Free walking zone for blind clients: 3.9 [teachers without clients with physical impairments,] 24 [teachers]; 4.6 [with,] 34 [teachers]",
+"groups": [
+"BLIND (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"b210 (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"A-NOSIGHT (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"MOB (context): 'fysiske funktionsned- sættelser' -- The table sets blind people with a physical impairment beside those without",
+"d450 (context): 'fysiske funktionsned- sættelser' -- The table sets blind people with a physical impairment beside those without"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01271",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 11380,
+"ref": "REF-01271",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"claimed_value": "mange ender udenfor fodgængerfeltet, før de er nået over vejen",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "20 blind people with at most a sense of light strayed about 6 degrees over a junction, even with the best direction fields on the footway; reported in the Danish survey of 2020",
+"quote": "De 6 grader betyder, at mange ender udenfor fodgængerfeltet, før de er nået over vejen.",
+"where": "2.3, p. 30",
+"english": "The 6 degrees mean that many end up outside the crossing before they have got across the road.",
+"groups": [
+"BLIND (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"b210 (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only",
+"A-NOSIGHT (context): 'personer med synshandicap' -- The survey asked about blind and partially sighted people only"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a means to keep the direction over the whole crossing",
+"stated": "unnamed",
+"quote": "mange ender udenfor fodgængerfeltet"
+}
+],
+"echo_of": "Scott, Barlow, Guth, Bentzen, Cunningham og Long 2011",
+"root_type": "measurement_primary",
+"root_ref_id": null,
+"measurement_paradigm": "field_observation",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}
