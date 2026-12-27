@@ -1,0 +1,42 @@
+{
+"ma": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"sa": {
+"exec_id": 748,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"sb": {
+"exec_id": 749,
+"slug": "cognitive-wayfinding-design",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"ca": {
+"candidate_id": "1011",
+"dry_run": false
+},
+"cb": {
+"candidate_id": "1012",
+"dry_run": false
+},
+"cc": {
+"candidate_id": "1013",
+"dry_run": false
+}
+}

@@ -1,42 +1,66 @@
-"""The adjudicator's corrections of run 35. Resumable: qc_ids.json. No figure, value, state or mark is changed, and nothing is done by hand SQL."""
-from lib import *
+"""The adjudicator's corrections, run 36. Resumable: qc_ids.json."""
 import sqlite3
-r = Run("qc_ids"); c = sqlite3.connect(f"file:{os.environ['GUIDEBOOK_DB_PATH']}?mode=ro", uri=True)
-def cell(key, table, row, why, **sets): r(key, "correct-cell", "--table", table, "--row", row, *[y for k, v in sets.items() for y in ("--set", f"{k}={v}")], "--reason", why)
-OLD = "The section says that its advice is above all for these people"
-# 1294, 1308 and own: reasons of links by context. Read once, then kept in qc_ids.json, so a second run finds nothing left to do.
-for l, x, sec, words, why in c.execute("select link_id, extraction_id, source_section, basis_text, basis_reason from v_live_lens_links join source_value_extractions x using(extraction_id) where x.ref_id='REF-01270' and x.retired_at is null and basis='context' and basis_reason like ? || '%'", (OLD,)).fetchall():
-    if sec.startswith("4."):   # chapter 4 describes the groups and has no such sentence
-        new = "The section lists what each group needs; it lists the same need for these people" if (x, words) in ((10912, "personer, der bruger hjælpemidler på hjul"), (10913, "personer, der bruger hjælpemidler uden hjul")) else "The section describes these people and lists what they need"
-        cell(f"l{l}", "extraction_lens_links", l, "Chapter 4 describes the groups and has no sentence on whom its advice serves", basis_reason=why.replace(OLD, new))
-    elif sec.startswith("5.5,"):
-        cell(f"l{l}", "extraction_lens_links", l, "The words on remaining sight were left out", basis_reason="The section says that its advice is above all for people with a visual impairment who have some sight left (synshandicappede med en synsrest)")
-    elif x == 11070 and words.startswith("personer med kognitiv"):
-        cell(f"l{l}", "extraction_lens_links", l, "The opening sentence of the section does not name them; the text just after does", basis_reason="The next sentences name these people among those for whom this is a problem, as they may be in doubt about who is to give way. Section 4.3 counts people who find it hard to understand information, people on the autism spectrum and people with dementia among them")
-    elif x == 11043:
-        cell(f"l{l}", "extraction_lens_links", l, "The opening sentence names only those who also hear badly", basis_reason="A sound signal tells people who see badly or not at all when to cross. The opening sentence of the section names those of them who also hear badly")
-# 1295
-for i, t, w in ((4043, "BROADER", "The words name the cycle tracks, not the crossing of one"), (4065, "BROADER", "The words name any raised surface, not only a crossing"), (4080, "NARROWER", "The words name the device that sounds, a part of such a crossing"),
-                (4088, "NARROWER", "A clause that names one case of it, and no name of the thing"), (4089, "NARROWER", "A clause that names one width, and no name of the quantity")): cell(f"t{i}", "term_aliases", i, w, alias_type=t)
-# 1298
-r("g1342", "amend-gap", "--gap-id", "GAP-1342", "--append-note", "A fourth difference: the table on page 19 gives 225 by 225 cm for turning a commode chair, upright or tilted, with two helpers, and the text on page 58 gives 250 by 250 cm for turning a wheelchair or commode chair with two helpers. The larger figure, of the chapter, is the one recorded and named beside the answers on turning space.")
-# 1299, 1300, 1301, 1318: makers, and what no column holds
-r("a1271", "correct-source", "--ref-id", "REF-01271", "--contributor", "Ginnerup|Søren")
-cell("i1271", "evidence_sources", "REF-01271", "Printed in the colophon, PDF page 5", isbn="978-87-93585-27-0")
-r("a1270", "correct-source", "--ref-id", "REF-01270", *[y for n in ("Danske Handicaporganisationer", "Dansk Handicap Forbund", "Dansk Blindesamfund", "Ældresagen") for y in ("--contributor", "corp|" + n)])
-r("n1270", "amend-source", "--ref-id", "REF-01270", "--field", "notes", "--replacement", "In the group behind the handbook (page 2) Erna Christensen sat for Danske Handicaporganisationer and Dansk Handicap Forbund, Jørgen Bak for Danske Handicaporganisationer and Dansk Blindesamfund, and Marlene Rishøj Cordes for Ældresagen. Not independent of other Danish sources held: Søren Ginnerup and Jørgen Bak also had a part in REF-01266, Erna Christensen in REF-01268, and Søren Ginnerup drew the pictures of REF-01271. Agreement between them is not agreement of separate makers.", "--reason", "No column holds the body a maker sat for, nor that sources share makers")
-r("n1271", "amend-source", "--ref-id", "REF-01271", "--field", "notes", "--replacement", "Pages named in the places of its rows and in the notes are pages of the PDF, three ahead of the printed ones. Table 6 (PDF page 51) has the marks for divided paths and for shared space exchanged against appendix 4 (PDF pages 112 and 113); the rows follow the appendix. Not independent of other Danish sources held: Søren Ginnerup, who drew its pictures, sat in the group behind the handbook REF-01270 and had a part in REF-01266, and the report recommends that the handbook be followed. Annette Bredmose, its first author, is practically blind and used her own experience in making the questions (PDF page 26 and after); the marks are the teachers'.", "--reason", "No column holds that pages are of the PDF, that two tables differ, or that sources share makers")
-r("n1271b", "amend-source", "--ref-id", "REF-01271", "--field", "notes", "--replacement", "Pages named in the places of its rows and in the notes are pages of the PDF, three ahead of the printed ones. Table 6 (PDF page 51) has the marks for divided paths and for shared space exchanged against appendix 4 (PDF pages 112 and 113); the rows follow the appendix. Not independent of other Danish sources held: Søren Ginnerup, who drew its pictures, sat in the group behind the handbook REF-01270 and had a part in REF-01266, and the report recommends that the handbook be followed. Annette Bredmose, its first author, is practically blind and used her own experience in making the questions (PDF page 35); the marks are the teachers'.", "--reason", "The page given for the first author's own experience was wrong")
-# 1307, 1316: notes on the searches
-r("s722", "amend-search", "--exec-id", 722, "--append-note", "Correction: the saved list holds one paper put before the Copenhagen council, not several.")
-r("s733", "amend-search", "--exec-id", 733, "--append-note", "Correction: the saved list gives most hits by the name of the site alone, so that they are on finding the way with a visual impairment is not shown by it.")
-for i in range(732, 737): r(f"o{i}", "amend-search", "--exec-id", i, "--append-note", "Order: this list was saved about 20 seconds after the report BUILD Rapport 2020:24 (REF-01271) had been fetched from an earlier list; what was expected of the search was written after that fetch. Nothing had been admitted yet.")
-# 1312
-r("g984", "add-gap", "--category", "EG", "--priority", "P3", "--section", "REF-00984", "--description", "REF-00984 is marked as having no full text, but two indexes list a free copy at the repository of the Vrije Universiteit Amsterdam (https://research.vu.nl/en/publications/55eb5f94-e848-4f15-9922-1e94a90c72be). The publisher and the repository refused this project's requests on 2026-12-26 (403), and the Internet Archive was not asked. So the paper exists and is free to read: a person can open it. Owed: the file, then a reading of it.")
-# 1314
-r("g1358", "amend-gap", "--gap-id", "GAP-1358", "--append-note", "What is at stake: 39 live rows of REF-01072 come from its sections 4 and 8, which the edition of 2023 moves and does not repeat. Fourteen carry a figure. Most of these stand in the edition of 2023 too. Three do not: 150 cm free on each side of a guide line (extraction 4758), and kerbs of 5 to 9 cm towards a cycle track and 7 to 12 cm towards the road (4878, 4879). As a source set aside, REF-01072 no longer feeds an answer, so an answer on these two quantities would miss them until the handbook on audits is read. No answer shown today uses any of them.")
-r("g422", "amend-gap", "--gap-id", "GAP-422", "--append-note", "The question on Co-1 is settled from the record, not by a new ruling: two members from disabled people's organisations in a larger group that a state directorate led is participation, not work led by disabled people (owner, 2026-12-26, OD-177). The handbook and its edition of 2023 (REF-01270) stay tier 5.")
-# 1318
-cell("r1562", "extraction_relations", 1562, "The quote was a piece of a word", quote="krydsning af cy- kelshunt")
-r("d619", "amend-term", "--term-id", "TERM-619", "--field", "definition", "--replacement", "Whether, when and how disabled people hear of a change to a street or building they use.", "--reason", "The definition was the demand itself; a definition states no answer")
+from lib import *
+os.environ.setdefault("WHO", "Claude, adjudicator of run 36")
+r = Run("qc_ids"); X = "source_value_extractions"
+c = sqlite3.connect(f"file:{os.environ['GUIDEBOOK_DB_PATH']}?mode=ro", uri=True); touched = []
+COL = {"BLIND": "--identity", "AUT": "--identity", "MOB": "--identity", "DEAFBLIND": "--identity"}
+flag = lambda k: COL.get(k) or ("--needs" if k.startswith("A-") else "--icf")
+def link(i, k, text, reason, ref, why, basis="context", old=True):
+    """The link to code k on row i, withdrawn and written again: the cells that say what it rests on have no verb that changes them in place."""
+    if old and f"r{i}.{k}" not in r.d:
+        l = [z[0] for z in c.execute("select link_id from v_live_lens_links where extraction_id=? and ? in (identity_code,icf_code,needs_code)", (i, k))]
+        if len(l) != 1: r.fails.append((f"r{i}.{k}", f"{len(l)} live links")); return
+        r(f"r{i}.{k}", "retire-lens-link", "--link-id", l[0], "--reason", why)
+    r(f"a{i}.{k}", "add-lens-link", "--extraction-id", i, flag(k), k, "--basis", basis, "--basis-text", text, *(["--basis-reason", reason, "--connection-ref", ref] if basis == "context" else []))
+    if i not in touched: touched.append(i)
+def cell(key, table, row, col, val, why): r(key, "correct-cell", "--table", table, "--row", row, "--set", f"{col}={val}", "--reason", why)
+# 1319, 1320: the regulation names no group, so it cannot be the source of the connection; held sources are
+W1 = "Finding 1319: the regulation names no group, so it is not the source of the connection; a held source is"
+AU = "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+for i, t in {11405: "estímulos sensoriales", 11421: "estímulos sensoriales", 11422: "estímulos sensoriales", 11423: "dichos estímulos", 11430: "necesidades sensoriales", 11441: "estímulos sensoriales", 11442: "estímulos sensoriales"}.items():
+    for k in ("AUT", "b156", "A-STIMULUS"): link(i, k, t, AU, "REF-01140", W1 + ("; and finding 1320: the words quoted are not those of this clause" if i in (11423, 11430) else ""))
+for i, t in {11420: "recursos táctiles", 11429: "en audio o táctil"}.items():
+    for k in ("BLIND", "b210", "A-NOSIGHT"): link(i, k, t, "The regulation names no group. REF-01139 asks, for people with a visual impairment, that signs can also be read by touch, and that sound may complete them", "REF-01139", W1)
+for k in ("MOB", "d465"): link(11406, k, "movilidad", "The principle names mobility and no group. REF-01028 asks that a wheelchair user can come up to a device", "REF-01028", W1)
+link(11406, "A-REACH", "el alcance", None, None, "The principle itself names reach", basis="named_in_text")
+# 1321, 1325: the basis words of run 35's links, in full
+for i in range(11013, 11020):
+    for k in ("BLIND", "b210", "A-NOSIGHT"): link(i, k, "synshandicappede med en synsrest", "The section says that its advice is above all for people with a visual impairment who have some sight left", "REF-01270", "Finding 1321: the words quoted left out that these people have some sight left")
+DB = "synshandicappede med nedsat hørelse, herunder døvblinde"; W2 = "Finding 1325: the words quoted were cut short"
+for k in ("BLIND", "b210", "A-NOSIGHT", "DEAFBLIND"): link(11043, k, DB, "The opening sentence of the section names them among those its advice is above all for", "REF-01270", W2, old=k != "DEAFBLIND")
+for i in (10925, 10926): link(i, "b250–b279", "personer med anden sansemæssig funktionsnedsættelse", "Section 4.2.3 describes these people, some of whom have a reduced sense of touch, and says this of what they need", "REF-01270", "Finding 1325: the reason said for whom the materials are, which the section does not")
+for i in touched: r(f"p{i}", "amend-extraction", "--extraction-id", i, "--field", "extraction_status", "--value", "preliminary", "--reason", "Its links were rewritten by the adjudicator of run 36; to be read again")
+# 1323, 1324
+cell("m986", "evidence_population_match", "session_2026-09-16-resea-REF-00986-MOB", "mismatch_note", "Ten able-bodied people who had trained one week before, not wheelchair users. The authors name this as a limitation. They cite an earlier study in which the force in the shoulder joint did not differ between able-bodied people and people with paraplegia, and was higher in people with tetraplegia.", "Finding 1323: read from page 7 of the study")
+cell("l1573", "extraction_relations", 1573, "to_label", "high force of one shoulder muscle over a longer time", "Finding 1324: the longer time is of the muscle force, not of the slope")
+# 1326 and the adjudicator's own: settings
+ST = lambda i: c.execute(f"select setting from {X} where extraction_id=?", (i,)).fetchone()[0]
+def sub(i, a, b, why, tail=""):
+    s = ST(i)
+    if f"s{i}" in r.d: return
+    if a not in s: r.fails.append((f"s{i}", "words not found")); return
+    cell(f"s{i}", X, i, "setting", s.replace(a, b) + tail, why)
+OLD = "in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+NEW = "developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+T = {11421: "; such designs are to be promoted, not required; either this or information in advance", 11422: "; such designs are to be promoted, not required; either this or control of the stimuli", 11423: "; where the activities of daily life are carried out"}
+for i in (11419, 11420, 11421, 11422, 11423, 11424): sub(i, OLD, NEW, "Finding 1326: article 7.3 sets large works apart from other works" + ("; and the condition in the clause" if i in T else ""), T.get(i, ""))
+sub(11426, "; an old building that is left as it is owes nothing", "", "Finding 1326: the article does not say it")
+sub(11463, "what a team should judge, beside coming in, being received and using the toilet", "a use the guide finds it interesting to think of including in what a team judges, beside coming in, being received and using the toilet", "Page 42 says no more than that")
+for i in (11454, 11455):
+    w = "The principles of pages 18 to 21 are introduced on page 18 as those of that study, as rows 11452 and 11453 say"
+    r(f"e{i}", "amend-extraction", "--extraction-id", i, "--field", "echo_of", "--value", "Belinchón y cols., 2014", "--reason", w)
+    r(f"rr{i}", "amend-extraction", "--extraction-id", i, "--field", "root_ref_id", "--clear", "--reason", w)
+    r(f"rt{i}", "amend-extraction", "--extraction-id", i, "--field", "root_type", "--value", "untraced", "--reason", w)
+# gaps
+G = {z[0]: z[1] for z in c.execute("select gap_id,description from gaps where gap_id in ('GAP-1365','GAP-1366','GAP-1368')")}
+def gap(g, a, b, why):
+    if g in r.d: return
+    if a not in G[g]: r.fails.append((g, "words not found")); return
+    cell(g, "gaps", g, "description", G[g].replace(a, b), why)
+gap("GAP-1365", "The catalogue of pictograms for signs that the decree 707/2026 orders is due by September 2029.", "The decree 707/2026 (second additional provision) has a working group propose a catalogue of pictograms for signs within three years of publication, so by September 2029; the ministry is then to approve it.", "Finding 1326: a proposal is due then, not the catalogue")
+gap("GAP-1366", "is not said, and no source held was looked up for it. Another sign beside the colour (a word, an arrow, a shape) is not proposed there.", "is not said there. Sources held speak against colour by itself: REF-00992 asks that red and green not be used together to show on and off (row 2134), REF-01069 says that people who do not tell red from green see red as dark grey (row 5829), REF-01207 asks that colours can be told apart by colour-blind people (row 4935). The team also proposes a notice of welcome over the way in (row 11491), so colour would not stand alone there; for the way out nothing beside the colour is proposed.", "The adjudicator looked up the sources held, and page 119 does propose a notice over the entrance")
+gap("GAP-1368", "No page of a body of autistic people, and none of the occupational therapists' colleges, came up.", "No page of a body of autistic people, and none of the occupational therapists' colleges, came up; that does not show that there is none: Autismo España stood only as last words in a search for another body (search 739), and the colleges in one search full of words on bathrooms (search 743). Each is owed a search of its own.", "The wording of the two searches was not fit to show an absence")
+r("cand", "add-candidate", "--exec-id", 739, "--suggested-slug", "intellectual-disability-built-environment-design", "--disposition", "PENDING-VERIFICATION", "--title", "Accesibilidad cognitiva en los centros educativos (Belinchón y cols., 2014)", "--locator", "https://www.larioja.org/edu-aten-diversidad/es/materiales-recursos/recursos-accesibilidad-cognitiva.ficheros/1767555-Accesibilidad-cognitiva-en-los-centros-educativos.pdf", "--locator-status", "UNVERIFIED", "--tier-guess", 3, "--surfaced-in", f"retrieval-log/{S}/2d616c31dd5ea181.json", "--surfaced-quote", "1767555-Accesibilidad-cognitiva-en-los-centros-educativos.pdf", "--notes", "Listed by searches 739 and 747; not fetched. By its title the work from which REF-01273 takes its principles (rows 11449, 11452 to 11455, 11508); to be read before those rows are taken as the guide's own finding.")
+cell("a4096", "term_aliases", 4096, "alias_type", "BROADER", "The words name any information on safety; the term is such information that everyone can understand")
 r.end()
