@@ -1,0 +1,59 @@
+{
+"rows": [
+{
+"id": 11519,
+"ref": "REF-01161",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"claimed_value": "på lengre strekk enn 6 meter selv om man ikke har hvileareal",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors; the testers' conclusion from people in manual chairs, helpers pushing a chair and people with a rollator; no powered chair; one of 21 gave up in the first climb at 1:10 and four after two climbs",
+"quote": "Ut fra våre resultater er det mulig å ha 1:10 \nstigning på lengre strekk enn 6 meter selv om man ikke har hvileareal.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, printed p. 67 (PDF p. 68)",
+"english": "By our results it is possible to have a 1:10 slope over longer stretches than 6 metres even if there is no place to rest.",
+"groups": [
+"MOB (heading): 'rullator'",
+"d465 (heading): 'rullator'",
+"d450 (heading): 'rullator'",
+"A-EFFORT (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 11520,
+"ref": "REF-01161",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"claimed_value": "Det har lite med om kjørestrekket er 5 \nmeter for hvert hvileareal eller om det er 10 meter",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "the testers' view of the danger of slipping, in their discussion; slipping was tested on a separate short, smooth ramp indoors at 1:10 and 1:8.57, with manual and powered wheelchairs and rollators braking hard on the way down, not on the ramp of 12 m; stretches of 5 and 10 m were not compared; not of how tiring the way is",
+"quote": "Risikoen for å skli er eksisterende. Det har lite med om kjørestrekket er 5 \nmeter for hvert hvileareal eller om det er 10 meter. Risikoen handler om \nfart, og det er selvbestemt.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, Utendørs stigningsforhold, printed p. 65 (PDF p. 66)",
+"english": "The risk of slipping exists. It has little to do with whether the stretch travelled is 5 metres for each place to rest or whether it is 10 metres. The risk is about speed, and that is up to oneself.",
+"groups": [
+"MOB (heading): 'rullator'",
+"d465 (heading): 'rullator'",
+"d450 (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+}
+]
+}

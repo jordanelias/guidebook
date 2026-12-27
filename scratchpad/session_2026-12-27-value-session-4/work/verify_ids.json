@@ -298,5 +298,31 @@
 "new": "verified",
 "changed": true,
 "dry_run": false
+},
+"v11519.read_D2": {
+"extraction_id": 11519,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv7016": {
+"translation_id": 7016,
+"status": "reviewed",
+"dry_run": false
+},
+"v11520.read_D2": {
+"extraction_id": 11520,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv7017": {
+"translation_id": 7017,
+"status": "reviewed",
+"dry_run": false
 }
 }

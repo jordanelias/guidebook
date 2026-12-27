@@ -522,6 +522,104 @@
 },
 "dry_run": false
 },
+"no6": {
+"extraction_id": 11519,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39761,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39762,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39763,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 39764,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "på lengre strekk enn 6 meter selv om man ikke har hvileareal",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"no6.en": {
+"translation_id": 7016,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"no5": {
+"extraction_id": 11520,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39765,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39766,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39767,
+"lens": "icf_code",
+"code": "d450"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Det har lite med om kjørestrekket er 5 \nmeter for hvert hvileareal eller om det er 10 meter",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"no5.en": {
+"translation_id": 7017,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
 "gr69": {
 "gate_id": 69,
 "parameter_id": 11,
@@ -840,7 +938,7 @@
 "description": "How far a person who walks with difficulty can go up a ramp before a rest is needed is not known. In the one test held nine elderly people with a rollator were among 21 people who all went at least 10 m; which of them gave up after that is not told apart. Owed: a test with people who walk with a stick, crutches or a rollator, or without an aid."
 },
 "now": {
-"description": "How far a person who walks with difficulty can go up a ramp before a rest is needed is not known. Two tests with people who walk are held. An American one of 1979 says only that some of them may have difficulty with steep ramps (extraction 55). In the Norwegian one nine elderly people with a rollator were among 21 people who all went at least 10 m; which of them gave up after that is not told apart. Owed: a test with people who walk with a stick, crutches or a rollator, or without an aid."
+"description": "How far a person who walks with difficulty can go up a ramp before a rest is needed is not known. Two tests with people who walk are held. An American one of 1979 found that 65 of 67 disabled people without a wheelchair went 9 to 12 m up at 1:12 (REF-01005, table 11 B; no row holds it) and says that some may have difficulty with steep ramps (extraction 55). In the Norwegian one nine elderly people with a rollator were among 21 people who all went at least 10 m; which of them gave up after that is not told apart. Owed: a test with people who walk with a stick, crutches or a rollator, or without an aid."
 },
 "dry_run": false
 },
@@ -885,206 +983,5 @@
 },
 "dry_run": false
 },
-"no6": {
-"extraction_id": 11519,
-"ref_id": "REF-01161",
-"parameter_id": 12,
-"provision_term_id": null,
-"lens": [
-{
-"link_id": 39761,
-"lens": "identity_code",
-"code": "MOB"
-},
-{
-"link_id": 39762,
-"lens": "icf_code",
-"code": "d465"
-},
-{
-"link_id": 39763,
-"lens": "icf_code",
-"code": "d450"
-},
-{
-"link_id": 39764,
-"lens": "needs_code",
-"code": "A-EFFORT"
-}
-],
-"identities_proposed": [
-"BRAIN",
-"COM",
-"MOB",
-"MS",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"MOB"
-],
-"claim_type": "qualitative",
-"claimed_value": "på lengre strekk enn 6 meter selv om man ikke har hvileareal",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 10,
-"dry_run": false
-},
-"no6.en": {
-"translation_id": 7016,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"no5": {
-"extraction_id": 11520,
-"ref_id": "REF-01161",
-"parameter_id": 12,
-"provision_term_id": null,
-"lens": [
-{
-"link_id": 39765,
-"lens": "identity_code",
-"code": "MOB"
-},
-{
-"link_id": 39766,
-"lens": "icf_code",
-"code": "d465"
-},
-{
-"link_id": 39767,
-"lens": "icf_code",
-"code": "d450"
-},
-{
-"link_id": 39768,
-"lens": "needs_code",
-"code": "A-EFFORT"
-}
-],
-"identities_proposed": [
-"BRAIN",
-"COM",
-"MOB",
-"MS",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"MOB"
-],
-"claim_type": "qualitative",
-"claimed_value": "Det har lite med om kjørestrekket er 5 \nmeter for hvert hvileareal eller om det er 10 meter",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 11,
-"dry_run": false
-},
-"no5.en": {
-"translation_id": 7017,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"gr87": {
-"gate_id": 87,
-"parameter_id": 11,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr88": {
-"gate_id": 88,
-"parameter_id": 11,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr89": {
-"gate_id": 89,
-"parameter_id": 11,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr90": {
-"gate_id": 90,
-"parameter_id": 11,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr91": {
-"gate_id": 91,
-"parameter_id": 12,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr92": {
-"gate_id": 92,
-"parameter_id": 12,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr93": {
-"gate_id": 93,
-"parameter_id": 70,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr94": {
-"gate_id": 94,
-"parameter_id": 70,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr95": {
-"gate_id": 95,
-"parameter_id": 70,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr96": {
-"gate_id": 96,
-"parameter_id": 70,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr97": {
-"gate_id": 97,
-"parameter_id": 71,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr98": {
-"gate_id": 98,
-"parameter_id": 71,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr99": {
-"gate_id": 99,
-"parameter_id": 71,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-},
-"gr100": {
-"gate_id": 100,
-"parameter_id": 71,
-"verdict": "QUESTION",
-"resolved_by_session": "session_2026-12-27-value-session-4",
-"dry_run": false
-}
+"eng": {}
 }
