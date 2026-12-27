@@ -1,0 +1,79 @@
+{
+"d1354": {
+"finding_id": 1354,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227023708_2026-12-27-research-run-37-reading.sql",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"d1355": {
+"finding_id": 1355,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227023708_2026-12-27-research-run-37-reading.sql",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"d1356": {
+"finding_id": 1356,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227023708_2026-12-27-research-run-37-reading.sql",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"d1357": {
+"finding_id": 1357,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227023708_2026-12-27-research-run-37-reading.sql",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"d1358": {
+"finding_id": 1358,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted in substance; a disposition cannot be amended. 1342 and 1343 were recorded in GAP-1383 and GAP-1389, not mended: the 2.5 m keeps its full mark and the 6 m is shown without its slope. The ground given for rejecting 1344 is wrong: the edges run to a row filed under ramp slope, the shape GAP-119 asks about, and the Brussels rows are counted in the note of the answer. All three gaps now say so. The edges stay: without them half a metre would be shown for every ramp. 1338 was mended for the answers; the older ties are owed a reading (GAP-1384).",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"d1359": {
+"finding_id": 1359,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227023708_2026-12-27-research-run-37-reading.sql",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"d1360": {
+"finding_id": 1360,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227023708_2026-12-27-research-run-37-reading.sql",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"d1361": {
+"finding_id": 1361,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227023708_2026-12-27-research-run-37-reading.sql",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"d1362": {
+"finding_id": 1362,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227023708_2026-12-27-research-run-37-reading.sql",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"d1363": {
+"finding_id": 1363,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227023708_2026-12-27-research-run-37-reading.sql",
+"disposed_by_session": "session_2026-12-27-research-run-37-reading",
+"disposed_at": "2026-12-27 02:37"
+},
+"close": {
+"pass_id": 67,
+"closed_at": "2026-12-27 02:37",
+"findings": 16,
+"unresolved": {},
+"database_only": {}
+}
+}

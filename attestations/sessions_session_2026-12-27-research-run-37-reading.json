@@ -1,0 +1,33 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-27-research-run-37-reading",
+ "artifact": "sessions/session_2026-12-27-research-run-37-reading.md",
+ "doctrine_sha": "89bc854",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-27-research-run-37-reading.md",
+   "reason": "The record covers one reading run: three Spanish sources (167, 13 and 16 pages) read whole and judged, eight searches in Spanish, sixty-three live answers worked out again with one shown value changed, every row read by another instance, one independent critic (adversarial pass 67), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "One source of the queue (REF-01003) could not be read: the only copy listed was refused by the session's permission check and was not tried another way."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The answers on turning room were first worked out with a sign that emptied them; the sign was mended and the answers worked out once more within the batch."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Five cells were changed by hand by the adjudicator because no verb reaches them; each is logged."
+  }
+ ],
+ "bias_direction": "The handbook speaks for blind and low-vision people through staff who teach them to get about; it names no test and does not say whom it asked. The guide for schools follows the building code. The ministry's paper lowers what is asked for old buildings.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the most accommodating height of a step for blind people came from a sentence on stairs outdoors. The adjudicator found the same figure in the handbook's table for buildings; the answer stands and its question says from which sources its two ends come.",
+ "verdict": "DEVIATION-LOGGED"
+}

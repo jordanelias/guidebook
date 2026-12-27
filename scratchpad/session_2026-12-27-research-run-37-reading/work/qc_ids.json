@@ -1,0 +1,424 @@
+{
+"s11571": {
+"table": "source_value_extractions",
+"extraction_id": 11571,
+"was": {
+"setting": "stairs outdoors; twice the riser and the tread together are to make 62 to 64 cm; indoors the riser is to come close to 15 cm; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "stairs outdoors (p. 61) and, by the handbook's closing table of sizes, stairs in buildings too (p. 152); twice the riser and the tread together are to make 62 to 64 cm; the chapter on buildings has the riser come close to 15 cm; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"q102": {
+"gate_id": 102,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"dry_run": false
+},
+"n102": {
+"gate_id": 105,
+"parameter_id": 71,
+"identity_code": "BLIND",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q103": {
+"gate_id": 103,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"dry_run": false
+},
+"n103": {
+"gate_id": 106,
+"parameter_id": 71,
+"identity_code": null,
+"icf_code": "b210",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q104": {
+"gate_id": 104,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-research-run-37-reading",
+"dry_run": false
+},
+"n104": {
+"gate_id": 107,
+"parameter_id": 71,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"c11736": {
+"extraction_id": 11736,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c11737": {
+"extraction_id": 11737,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c11738": {
+"extraction_id": 11738,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c11743": {
+"extraction_id": 11743,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c11745": {
+"extraction_id": 11745,
+"field": "comparator",
+"old": "=",
+"new": "<=",
+"changed": true,
+"dry_run": false
+},
+"c11746": {
+"extraction_id": 11746,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c11747": {
+"extraction_id": 11747,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c11749": {
+"extraction_id": 11749,
+"field": "comparator",
+"old": "=",
+"new": "<=",
+"changed": true,
+"dry_run": false
+},
+"c11757": {
+"extraction_id": 11757,
+"field": "comparator",
+"old": "=",
+"new": "<=",
+"changed": true,
+"dry_run": false
+},
+"c11766": {
+"extraction_id": 11766,
+"field": "comparator",
+"old": "=",
+"new": "<=",
+"changed": true,
+"dry_run": false
+},
+"c11771": {
+"extraction_id": 11771,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c11772": {
+"extraction_id": 11772,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c11744": {
+"extraction_id": 11744,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"root11756": {
+"extraction_id": 11756,
+"field": "root_ref_id",
+"old": "REF-01027",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"g1334": {
+"gap_id": "GAP-1334",
+"appended": true,
+"status": "OPEN",
+"chars": 1153
+},
+"l39934": {
+"link_id": 39934,
+"extraction_id": 11580,
+"retired": true,
+"dry_run": false
+},
+"l40361": {
+"link_id": 40361,
+"extraction_id": 11730,
+"retired": true,
+"dry_run": false
+},
+"l40364": {
+"link_id": 40364,
+"extraction_id": 11731,
+"retired": true,
+"dry_run": false
+},
+"l40370": {
+"link_id": 40370,
+"extraction_id": 11733,
+"retired": true,
+"dry_run": false
+},
+"l40373": {
+"link_id": 40373,
+"extraction_id": 11734,
+"retired": true,
+"dry_run": false
+},
+"l40760": {
+"link_id": 40760,
+"extraction_id": 11868,
+"retired": true,
+"dry_run": false
+},
+"g1376": {
+"gap_id": "GAP-1376",
+"appended": true,
+"status": "OPEN",
+"chars": 1157
+},
+"g119": {
+"gap_id": "GAP-119",
+"appended": true,
+"status": "OPEN",
+"chars": 6181
+},
+"g1389": {
+"gap_id": "GAP-1389",
+"appended": true,
+"status": "OPEN",
+"chars": 385
+},
+"g1383": {
+"gap_id": "GAP-1383",
+"appended": true,
+"status": "OPEN",
+"chars": 607
+},
+"p95": {
+"table": "base_parameters",
+"parameter_id": 95,
+"was": {
+"direction_rationale": "Note 1 to table A.1: platforms smaller than the sizes given would not be usable by wheelchair users. It speaks of platforms that go straight up; how far a platform larger than the least helps is not said."
+},
+"now": {
+"direction_rationale": "Note 1 to table A.1: platforms smaller than the sizes given would not be usable by wheelchair users, though they would be by other people with reduced mobility. So a smaller platform shuts out wheelchair users; how far one larger than the least helps is not said. The note speaks of platforms that go straight up."
+},
+"dry_run": false
+},
+"e754": {
+"exec_id": 754,
+"appended": true,
+"chars": 520,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"e756": {
+"exec_id": 756,
+"appended": true,
+"chars": 483,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"g1395": {
+"table": "gaps",
+"gap_id": "GAP-1395",
+"was": {
+"description": "Ways and stairs in Spanish, searched on 2026-12-27 (eight searches): no review, no study that measured disabled people or steps, and no guide by occupational therapists could be told from the result lists. This is no proof of absence: the lists were crowded with rules, newspapers and advice pages. What lies nearer is staged: a guide of 2014 on the site of the region of Aragon, a guide by a state centre at Bergondo, a guide on city streets by the ONCE foundation, an English review of 2022 on pushing a wheelchair over barriers."
+},
+"now": {
+"description": "Ways and stairs in Spanish, searched on 2026-12-27 (eight searches): no review, no study that measured disabled people or steps, and no guide by occupational therapists could be told from the result lists. This is no proof of absence: the lists were crowded with rules, newspapers and advice pages. What lies nearer is staged: a guide of 2014 on the site of the region of Aragon, a guide by a state centre at Bergondo, a guide on city streets by the ONCE foundation, an English review on pushing a wheelchair over barriers."
+},
+"dry_run": false
+},
+"a4112": {
+"table": "term_aliases",
+"form_id": 4112,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"a4132": {
+"table": "term_aliases",
+"form_id": 4132,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"b39979": {
+"table": "extraction_lens_links",
+"link_id": 39979,
+"was": {
+"basis_reason": "The handbook is made for blind and low-vision people by their own organisation"
+},
+"now": {
+"basis_reason": "The handbook of the blind people's own organisation says that bollards make people stumble, above all older people with slight visual problems (extraction 11588), and asks for this gap and a straight line where they are set"
+},
+"dry_run": false
+},
+"b39980": {
+"table": "extraction_lens_links",
+"link_id": 39980,
+"was": {
+"basis_reason": "The handbook is made for blind and low-vision people by their own organisation"
+},
+"now": {
+"basis_reason": "The handbook of the blind people's own organisation says that bollards make people stumble, above all older people with slight visual problems (extraction 11588), and asks for this gap and a straight line where they are set"
+},
+"dry_run": false
+},
+"b39981": {
+"table": "extraction_lens_links",
+"link_id": 39981,
+"was": {
+"basis_reason": "The handbook is made for blind and low-vision people by their own organisation"
+},
+"now": {
+"basis_reason": "The handbook of the blind people's own organisation says that bollards make people stumble, above all older people with slight visual problems (extraction 11588), and asks for this gap and a straight line where they are set"
+},
+"dry_run": false
+},
+"b40003": {
+"table": "extraction_lens_links",
+"link_id": 40003,
+"was": {
+"basis_reason": "The handbook is made for blind and low-vision people by their own organisation"
+},
+"now": {
+"basis_reason": "The handbook calls such ways to the sea an excellent help for blind and low-vision people in finding their way; the width it takes from a beach standard, UNE 41512"
+},
+"dry_run": false
+},
+"b40004": {
+"table": "extraction_lens_links",
+"link_id": 40004,
+"was": {
+"basis_reason": "The handbook is made for blind and low-vision people by their own organisation"
+},
+"now": {
+"basis_reason": "The handbook calls such ways to the sea an excellent help for blind and low-vision people in finding their way; the width it takes from a beach standard, UNE 41512"
+},
+"dry_run": false
+},
+"b40005": {
+"table": "extraction_lens_links",
+"link_id": 40005,
+"was": {
+"basis_reason": "The handbook is made for blind and low-vision people by their own organisation"
+},
+"now": {
+"basis_reason": "The handbook calls such ways to the sea an excellent help for blind and low-vision people in finding their way; the width it takes from a beach standard, UNE 41512"
+},
+"dry_run": false
+},
+"g1392": {
+"table": "gaps",
+"gap_id": "GAP-1392",
+"was": {
+"description": "The Spanish building code on safety in use and accessibility (DB SUA with the ministry's comments, REF-01027) is held whole, 79 pages, in retrieval-log/session_2026-10-01-research-batch-23/, but has been read by keyword only: three figures stand from it. Its sizes for accessible routes, doors, controls, counters, toilets, lifts, stairs and ramps are missing, though two sources of 2026-12-27 (REF-01275, REF-01276) lean on them. Owed: a reading of the whole against every parameter. FIRST TO READ of the national codes in Spanish."
+},
+"now": {
+"description": "The Spanish building code on safety in use and accessibility (DB SUA with the ministry's comments, REF-01027) is held whole (the PDF in retrieval-log/session_2026-10-01-research-batch-23/, its text in retrieval-log/session_2026-12-02-ccr-ca753641-j4c63c/), but has been read by keyword only. Figures that stand from it: select count(*) from source_value_extractions where ref_id='REF-01027' and retired_at is null. Its sizes for accessible routes, doors, controls, counters, toilets, lifts, stairs and ramps are missing, though two sources of 2026-12-27 (REF-01275, REF-01276) lean on them. Owed: a reading of the whole against every parameter. FIRST TO READ of the national codes in Spanish."
+},
+"dry_run": false
+},
+"g1391": {
+"gap_id": "GAP-1391",
+"appended": true,
+"status": "OPEN",
+"chars": 946
+},
+"h1620": {
+"table": "extraction_relations",
+"relation_id": 1620,
+"was": {
+"to_label": "dichas anchuras",
+"to_kind": "own_sample",
+"stated": "named"
+},
+"now": {
+"to_label": "passages 90 cm wide, or 110 cm where the public goes",
+"to_kind": "unnamed",
+"stated": "unnamed"
+},
+"dry_run": false
+},
+"g1392b": {
+"gap_id": "GAP-1392",
+"appended": true,
+"status": "OPEN",
+"chars": 962
+}
+}
