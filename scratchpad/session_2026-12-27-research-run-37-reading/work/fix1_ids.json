@@ -1,0 +1,517 @@
+{
+"x11603": {
+"extraction_id": 11603,
+"retired": true,
+"retired_at": "2026-12-27 02:12",
+"dry_run": false
+},
+"x11665": {
+"extraction_id": 11665,
+"retired": true,
+"retired_at": "2026-12-27 02:12",
+"dry_run": false
+},
+"x11691": {
+"extraction_id": 11691,
+"retired": true,
+"retired_at": "2026-12-27 02:12",
+"dry_run": false
+},
+"x11651": {
+"extraction_id": 11651,
+"retired": true,
+"retired_at": "2026-12-27 02:12",
+"dry_run": false
+},
+"x11776": {
+"extraction_id": 11776,
+"retired": true,
+"retired_at": "2026-12-27 02:12",
+"dry_run": false
+},
+"x11800": {
+"extraction_id": 11800,
+"retired": true,
+"retired_at": "2026-12-27 02:12",
+"dry_run": false
+},
+"s11544": {
+"table": "source_value_extractions",
+"extraction_id": 11544,
+"was": {
+"setting": "kerb of a footway away from crossings; edge rounded or bevelled; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "kerb of a footway; edge rounded or bevelled; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"s11551": {
+"table": "source_value_extractions",
+"extraction_id": 11551,
+"was": {
+"setting": "place to cross, on the side of the footway: as wide as the crossing marked on the road, and at least this; 150 cm in special areas and old town centres; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "place to cross, on the side of the footway: as wide as the crossing marked on the road, and at least this; 150 cm allowed as an exception in special areas, provisional ways past works, old town centres and the like; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"s11552": {
+"table": "source_value_extractions",
+"extraction_id": 11552,
+"was": {
+"setting": "streets and squares outdoors; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody; places to cross; never in the angle of a corner, nor one dropped kerb for two crossings"
+},
+"now": {
+"setting": "streets and squares outdoors; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody; places to cross; never in the angle of a corner, nor one dropped kerb for two crossings; exception: where a crossing has to run diagonally and cannot be altered, its edges are marked on the road with bands to be felt on both sides, or the crossing is raised, keeping a kerb of at least 2 cm"
+},
+"dry_run": false
+},
+"s11570": {
+"table": "source_value_extractions",
+"extraction_id": 11570,
+"was": {
+"setting": "handrail of a stair or ramp, outdoors and indoors; it must not reach out across the way of others, and it turns down to the floor; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "handrail of a stair or ramp, outdoors and indoors; it must not reach out across the way of others, and it turns down to the floor; for stairs indoors the handbook asks for at least 45 cm, down to the floor or to the wall; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"s11578": {
+"table": "source_value_extractions",
+"extraction_id": 11578,
+"was": {
+"setting": "streets and squares outdoors; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody; asked indoors and of escalators too"
+},
+"now": {
+"setting": "streets and squares outdoors; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody; asked indoors and of escalators too; where the clear height under the stair is less than 220 cm"
+},
+"dry_run": false
+},
+"s11579": {
+"table": "source_value_extractions",
+"extraction_id": 11579,
+"was": {
+"setting": "ramps, outdoors and indoors; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "ramps that overcome a level difference of more than 360 cm, outdoors and indoors; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"s11584": {
+"table": "source_value_extractions",
+"extraction_id": 11584,
+"was": {
+"setting": "buttons inside a lift car; the buttons outside, on the right of the door, have the same height; outdoors, indoors and in stations; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "buttons inside a lift car; the buttons outside, on the right of the door (between the lifts where there are two or more, indoors and in stations), have the same height; outdoors, indoors and in stations; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"s11618": {
+"table": "source_value_extractions",
+"extraction_id": 11618,
+"was": {
+"setting": "public building; opening beside a revolving door, turnstile or barrier, where these exist at all; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "public building; revolving doors, turnstiles, barriers and other entry control, at the way in; where they exist, an opening beside them; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"s11630": {
+"table": "source_value_extractions",
+"extraction_id": 11630,
+"was": {
+"setting": "corridors and all other spaces for moving along a floor; wards of a hospital too; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "corridors and all other spaces for moving along a floor; wards of a hospital too; for corridors less used and in blocks of flats 150 cm is advised; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"s11668": {
+"table": "source_value_extractions",
+"extraction_id": 11668,
+"was": {
+"setting": "label on a stand beside a thing on show, on a plane sloping 30 to 45 degrees; models and raised plans stand at the same height, and labels along a nature trail too; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "label on a stand beside a thing on show, where possible on a plane sloping 30 to 45 degrees; models and raised plans stand at the same height, and labels along a nature trail too; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"s11686": {
+"table": "source_value_extractions",
+"extraction_id": 11686,
+"was": {
+"setting": "sign on a wall, middle at 160 cm, on the right of a door; street number, floor and room signs, labels in exhibitions, bus stops; homes for old people 10 cm lower; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"now": {
+"setting": "sign on a wall, middle at 160 cm, on the right of a door; street number, floor and room signs, labels in exhibitions, bus stops (in the chapter on transport the shelter of a bus stop has 140 to 170 cm, middle at 160 cm); homes for old people 10 cm lower; Spain; handbook of the Spanish organisation of the blind (2003), advice that binds nobody"
+},
+"dry_run": false
+},
+"s11780": {
+"table": "source_value_extractions",
+"extraction_id": 11780,
+"was": {
+"setting": "stairs open to the public, difference in height between the risers of one flight; elsewhere any difference that exists is accepted; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+},
+"now": {
+"setting": "stairs open to the public, difference in height between the risers of one flight; a greater difference is accepted if measures are taken that reduce the risk; elsewhere any difference that exists is accepted; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+},
+"dry_run": false
+},
+"s11781": {
+"table": "source_value_extractions",
+"extraction_id": 11781,
+"was": {
+"setting": "stairs open to the public; the building code asks for the handrail to run on beyond the ends; the same is accepted of ramps; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+},
+"now": {
+"setting": "stair where the run-on of the handrail would get in the way of people passing; the building code asks for the handrail to run on beyond the ends; the same is accepted of ramps; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+},
+"dry_run": false
+},
+"s11789": {
+"table": "source_value_extractions",
+"extraction_id": 11789,
+"was": {
+"setting": "entrance; one much like the main one, in regular use and not locked, and signed at the main entrance with the distance to it; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+},
+"now": {
+"setting": "entrance; one much like the main one, in regular use and not locked, giving access to the same services, and signed at the main entrance with the distance to it; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+},
+"dry_run": false
+},
+"s11792": {
+"table": "source_value_extractions",
+"extraction_id": 11792,
+"was": {
+"setting": "bars and cafés; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+},
+"now": {
+"setting": "bar counters less than 3 m long in bars and cafés, if there are tables in accessible areas; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance"
+},
+"dry_run": false
+},
+"s11793": {
+"table": "source_value_extractions",
+"extraction_id": 11793,
+"was": {
+"setting": "rooms and flats for guests in wheelchairs, in hotels and the like; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; other than in kitchens"
+},
+"now": {
+"setting": "rooms and flats for guests in wheelchairs, in hotels and the like; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; other than in kitchens (1.50 m) and on the terrace, where what exists is accepted"
+},
+"dry_run": false
+},
+"s11813": {
+"table": "source_value_extractions",
+"extraction_id": 11813,
+"was": {
+"setting": "platform that goes straight up, doors on two adjoining sides; wheelchair user without a helper, in a hand-pushed or small powered chair (type A); only in blocks of flats with no flat for wheelchair users and in buildings under 1000 m2; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; width"
+},
+"now": {
+"setting": "platform that goes straight up, one door or two facing each other; wheelchair user without a helper, in a hand-pushed or small powered chair (type A); only in blocks of flats with no flat for wheelchair users and in buildings under 1000 m2; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; width"
+},
+"dry_run": false
+},
+"s11814": {
+"table": "source_value_extractions",
+"extraction_id": 11814,
+"was": {
+"setting": "platform that goes straight up, doors on two adjoining sides; wheelchair user without a helper, in a hand-pushed or small powered chair (type A); only in blocks of flats with no flat for wheelchair users and in buildings under 1000 m2; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; depth"
+},
+"now": {
+"setting": "platform that goes straight up, one door or two facing each other; wheelchair user without a helper, in a hand-pushed or small powered chair (type A); only in blocks of flats with no flat for wheelchair users and in buildings under 1000 m2; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; depth"
+},
+"dry_run": false
+},
+"s11823": {
+"table": "source_value_extractions",
+"extraction_id": 11823,
+"was": {
+"setting": "lift car in an existing block of flats, doors on two adjoining sides; may be too small for powered chairs; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; width and depth alike"
+},
+"now": {
+"setting": "lift car in an existing block of flats, doors on two adjoining sides, each as far as possible from the corner between them; may be too small for powered chairs; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; width and depth alike"
+},
+"dry_run": false
+},
+"s11824": {
+"table": "source_value_extractions",
+"extraction_id": 11824,
+"was": {
+"setting": "lift car in an existing block of flats, doors on two adjoining sides; may be too small for powered chairs; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; or else this width, with a depth of 140 cm"
+},
+"now": {
+"setting": "lift car in an existing block of flats, doors on two adjoining sides, each as far as possible from the corner between them; may be too small for powered chairs; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; or else this width, with a depth of 140 cm"
+},
+"dry_run": false
+},
+"s11825": {
+"table": "source_value_extractions",
+"extraction_id": 11825,
+"was": {
+"setting": "lift car in an existing block of flats, doors on two adjoining sides; may be too small for powered chairs; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; or else this depth, with a width of 120 cm"
+},
+"now": {
+"setting": "lift car in an existing block of flats, doors on two adjoining sides, each as far as possible from the corner between them; may be too small for powered chairs; existing building in Spain (permit asked for before 12 September 2010) where the building code cannot be met in full; support paper of the ministry (2018), guidance; or else this depth, with a width of 120 cm"
+},
+"dry_run": false
+},
+"e11743": {
+"extraction_id": 11743,
+"field": "echo_of",
+"old": "Código Técnico de la Edificación DB-SUA y Orden VIV/561/2010",
+"new": "Código Técnico de la Edificación DB-SUA",
+"changed": true,
+"dry_run": false
+},
+"r11743": {
+"extraction_id": 11743,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01027",
+"changed": true,
+"dry_run": false
+},
+"e11757": {
+"extraction_id": 11757,
+"field": "echo_of",
+"old": "Código Técnico de la Edificación DB-SUA y Orden VIV/561/2010",
+"new": "Código Técnico de la Edificación DB-SUA",
+"changed": true,
+"dry_run": false
+},
+"r11757": {
+"extraction_id": 11757,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01027",
+"changed": true,
+"dry_run": false
+},
+"e11765": {
+"extraction_id": 11765,
+"field": "echo_of",
+"old": "Código Técnico de la Edificación DB-SUA y Orden VIV/561/2010",
+"new": "Código Técnico de la Edificación DB-SUA",
+"changed": true,
+"dry_run": false
+},
+"r11765": {
+"extraction_id": 11765,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01027",
+"changed": true,
+"dry_run": false
+},
+"e11766": {
+"extraction_id": 11766,
+"field": "echo_of",
+"old": "Código Técnico de la Edificación DB-SUA y Orden VIV/561/2010",
+"new": "Código Técnico de la Edificación DB-SUA",
+"changed": true,
+"dry_run": false
+},
+"r11766": {
+"extraction_id": 11766,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01027",
+"changed": true,
+"dry_run": false
+},
+"old11708": [
+[
+40296,
+"BLIND"
+],
+[
+40297,
+"b210"
+],
+[
+40298,
+"A-NOSIGHT"
+]
+],
+"rl40298": {
+"link_id": 40298,
+"extraction_id": 11708,
+"retired": true,
+"dry_run": false
+},
+"old11774": [
+[
+40491,
+"MOB"
+],
+[
+40492,
+"d465"
+],
+[
+40493,
+"A-REACH"
+]
+],
+"rl40491": {
+"link_id": 40491,
+"extraction_id": 11774,
+"retired": true,
+"dry_run": false
+},
+"rl40492": {
+"link_id": 40492,
+"extraction_id": 11774,
+"retired": true,
+"dry_run": false
+},
+"rl40493": {
+"link_id": 40493,
+"extraction_id": 11774,
+"retired": true,
+"dry_run": false
+},
+"al11774MOB": {
+"link_id": 40668,
+"extraction_id": 11774,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01275",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"al11774d410": {
+"link_id": 40669,
+"extraction_id": 11774,
+"lens": "icf_code",
+"code": "d410",
+"basis": "context",
+"connection_ref_id": "REF-01275",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"al11774A-SIZE": {
+"link_id": 40670,
+"extraction_id": 11774,
+"lens": "needs_code",
+"code": "A-SIZE",
+"basis": "context",
+"connection_ref_id": "REF-01275",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old11806": [
+[
+40581,
+"MOB"
+],
+[
+40582,
+"d450"
+],
+[
+40583,
+"A-STABLE"
+]
+],
+"rl40581": {
+"link_id": 40581,
+"extraction_id": 11806,
+"retired": true,
+"dry_run": false
+},
+"rl40582": {
+"link_id": 40582,
+"extraction_id": 11806,
+"retired": true,
+"dry_run": false
+},
+"rl40583": {
+"link_id": 40583,
+"extraction_id": 11806,
+"retired": true,
+"dry_run": false
+},
+"al11806MOB": {
+"link_id": 40671,
+"extraction_id": 11806,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01276",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"al11806d465": {
+"link_id": 40672,
+"extraction_id": 11806,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01276",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"t11648": {
+"translation_id": 7379,
+"status": "translated",
+"supersedes": 7148,
+"dry_run": false
+}
+}

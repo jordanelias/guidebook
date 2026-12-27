@@ -1,0 +1,374 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-37-reading/work/p5.json",
+ "rows": [
+  {
+   "id": 11712,
+   "ok": true
+  },
+  {
+   "id": 11713,
+   "ok": true
+  },
+  {
+   "id": 11714,
+   "ok": true
+  },
+  {
+   "id": 11715,
+   "ok": true
+  },
+  {
+   "id": 11716,
+   "ok": true
+  },
+  {
+   "id": 11717,
+   "ok": true
+  },
+  {
+   "id": 11718,
+   "ok": true
+  },
+  {
+   "id": 11719,
+   "ok": true
+  },
+  {
+   "id": 11720,
+   "ok": true
+  },
+  {
+   "id": 11721,
+   "ok": true
+  },
+  {
+   "id": 11722,
+   "ok": true
+  },
+  {
+   "id": 11723,
+   "ok": true
+  },
+  {
+   "id": 11724,
+   "ok": true
+  },
+  {
+   "id": 11725,
+   "ok": true
+  },
+  {
+   "id": 11726,
+   "ok": true
+  },
+  {
+   "id": 11727,
+   "ok": true
+  },
+  {
+   "id": 11728,
+   "ok": true
+  },
+  {
+   "id": 11729,
+   "ok": true
+  },
+  {
+   "id": 11730,
+   "ok": true
+  },
+  {
+   "id": 11731,
+   "ok": true
+  },
+  {
+   "id": 11732,
+   "ok": true
+  },
+  {
+   "id": 11733,
+   "ok": true
+  },
+  {
+   "id": 11734,
+   "ok": true
+  },
+  {
+   "id": 11735,
+   "ok": true
+  },
+  {
+   "id": 11736,
+   "ok": true
+  },
+  {
+   "id": 11737,
+   "ok": true
+  },
+  {
+   "id": 11738,
+   "ok": true
+  },
+  {
+   "id": 11739,
+   "ok": true
+  },
+  {
+   "id": 11740,
+   "ok": true
+  },
+  {
+   "id": 11741,
+   "ok": true
+  },
+  {
+   "id": 11742,
+   "ok": true
+  },
+  {
+   "id": 11743,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The same figure stands in the building code held, annex A p. 67: transfer space beside toilet and beside shower seat at least 80 cm wide; shower place 0,80 x 1,20 m. The row says code and order, with no root.",
+     "correct": "Código Técnico de la Edificación DB-SUA (root_ref_id REF-01027)"
+    }
+   ]
+  },
+  {
+   "id": 11744,
+   "ok": true
+  },
+  {
+   "id": 11745,
+   "ok": true
+  },
+  {
+   "id": 11746,
+   "ok": true
+  },
+  {
+   "id": 11747,
+   "ok": true
+  },
+  {
+   "id": 11748,
+   "ok": true
+  },
+  {
+   "id": 11749,
+   "ok": true
+  },
+  {
+   "id": 11750,
+   "ok": true
+  },
+  {
+   "id": 11751,
+   "ok": true
+  },
+  {
+   "id": 11752,
+   "ok": true
+  },
+  {
+   "id": 11753,
+   "ok": true
+  },
+  {
+   "id": 11754,
+   "ok": true
+  },
+  {
+   "id": 11755,
+   "ok": true
+  },
+  {
+   "id": 11756,
+   "ok": true
+  },
+  {
+   "id": 11757,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The same figure stands in the building code held, annex A p. 67, shower: 'Suelo enrasado con pendiente de evacuación ≤ 2%'.",
+     "correct": "Código Técnico de la Edificación DB-SUA (root_ref_id REF-01027)"
+    }
+   ]
+  },
+  {
+   "id": 11758,
+   "ok": true
+  },
+  {
+   "id": 11759,
+   "ok": true
+  },
+  {
+   "id": 11760,
+   "ok": true
+  },
+  {
+   "id": 11761,
+   "ok": true
+  },
+  {
+   "id": 11762,
+   "ok": true
+  },
+  {
+   "id": 11763,
+   "ok": true
+  },
+  {
+   "id": 11764,
+   "ok": true
+  },
+  {
+   "id": 11765,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The same figure stands in the building code held, annex A p. 68: 'Altura de uso de mecanismos y accesorios entre 0,70 – 1,20 m', under the list that covers taps.",
+     "correct": "Código Técnico de la Edificación DB-SUA (root_ref_id REF-01027)"
+    }
+   ]
+  },
+  {
+   "id": 11766,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The same figure stands in the building code held, annex A p. 68, taps: 'Alcance horizontal desde asiento ≤ 60 cm'.",
+     "correct": "Código Técnico de la Edificación DB-SUA (root_ref_id REF-01027)"
+    }
+   ]
+  },
+  {
+   "id": 11767,
+   "ok": true
+  },
+  {
+   "id": 11768,
+   "ok": true
+  },
+  {
+   "id": 11769,
+   "ok": true
+  },
+  {
+   "id": 11770,
+   "ok": true
+  },
+  {
+   "id": 11771,
+   "ok": true
+  },
+  {
+   "id": 11772,
+   "ok": true
+  },
+  {
+   "id": 11773,
+   "ok": true
+  },
+  {
+   "id": 11774,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The height of a chair's seat neither makes room for a wheelchair nor puts a thing within reach of someone sitting in one, so the basis given for d465 and A-REACH does not hold; the size serves sitting down and standing up.",
+     "correct": "MOB (context), d410 (context), A-SIZE (context); drop d465 and A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 11775,
+   "ok": true
+  },
+  {
+   "id": 11776,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The words held say that steps and steep ramps do not suit everyone: something falls short; it is not a demand.",
+     "correct": "finding"
+    },
+    {
+     "field": "harm",
+     "problem": "The sentence says a thing shuts people out; the mark is missing.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 11777,
+   "ok": true
+  },
+  {
+   "id": 11837,
+   "ok": true
+  },
+  {
+   "id": 11838,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Aseos, Acceso",
+   "page": 6,
+   "quote": "Debe existir zócalo protector en puerta a una altura de 40 cm.",
+   "what": "kick plate on the toilet door, 40 cm"
+  },
+  {
+   "clause": "Aseos, Lavabo",
+   "page": 7,
+   "quote": "Dimensiones del seno del lavabo: 60 cm x 70 cm.",
+   "what": "size of the washbasin"
+  },
+  {
+   "clause": "Aseos, Ducha",
+   "page": 7,
+   "quote": "Altura de accesorios que dan servicio a la ducha: 90 cm.",
+   "what": "height of accessories at the shower"
+  },
+  {
+   "clause": "Aseos, Ducha",
+   "page": 7,
+   "quote": "Distancia entre ejes de barras (equidistantes del eje longitudinal del asiento): 65 cm - 70 cm. Distancia de las barras al eje del asiento de la ducha: entre 32,5 cm y 35 cm.",
+   "what": "spacing of the grab bars at the shower seat; row 11754 speaks of the toilet only"
+  },
+  {
+   "clause": "Aseos, Requisitos generales",
+   "page": 7,
+   "quote": "Altura de mecanismos de accionamiento: entre 85 cm y 120 cm.",
+   "what": "height of controls in the toilet and shower room at large; rows 11740 and 11750 hold it for the door and the washbasin only"
+  },
+  {
+   "clause": "Acesibilidad. Conceptos Básicos",
+   "page": 4,
+   "quote": "Que sean lo más cortos posible para evitar recorridos largos.",
+   "what": "accessible routes as short as possible"
+  },
+  {
+   "clause": "Acesibilidad. Conceptos Básicos",
+   "page": 4,
+   "quote": "Que dispongan de elementos de soporte y guía seguros. Es decir, pavimentos no resbaladizos, pasamanos, texturas diferentes etc.",
+   "what": "non-slip floors, handrails and textures on accessible routes"
+  },
+  {
+   "clause": "Acesibilidad. Conceptos Básicos",
+   "page": 4,
+   "quote": "La posibilidad de estacionar el automóvil particular que conduce o transporta a una persona con discapacidad en las proximidades de su centro educativo",
+   "what": "parking close to the school for a disabled person's car"
+  }
+ ]
+}

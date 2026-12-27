@@ -1,0 +1,100 @@
+{
+"gB": {
+"match_id": "session_2026-12-27-resea-REF-01274-BLIND",
+"dry_run": false
+},
+"gM": {
+"match_id": "session_2026-12-27-resea-REF-01274-MOB",
+"dry_run": false
+},
+"gD": {
+"match_id": "session_2026-12-27-resea-REF-01274-DEAF",
+"dry_run": false
+},
+"gE": {
+"match_id": "session_2026-12-27-resea-REF-01275-MOB",
+"dry_run": false
+},
+"mO": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mE": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mD": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"c1": {
+"candidate_id": "1014",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "1015",
+"dry_run": false
+},
+"c3": {
+"candidate_id": "1016",
+"dry_run": false
+},
+"c4": {
+"candidate_id": "1017",
+"dry_run": false
+},
+"c5": {
+"candidate_id": "1018",
+"dry_run": false
+},
+"c6": {
+"candidate_id": "1019",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1391",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1392",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1393",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1394",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-1395",
+"dry_run": false
+},
+"cg4": {
+"table": "gaps",
+"gap_id": "GAP-1391",
+"was": {
+"description": "REF-01274 (page 34) asks that corridors meet at right angles and that corners never be splayed, because cut corners make it hard for blind and low-vision people to find their way. Sources held praise splayed corners for wheelchair users and for people who sign as they walk (TERM-249). No quantity holds the matter, so no conflict is recorded; both sides stand under that provision."
+},
+"now": {
+"description": "REF-01274 (page 34) asks that corridors meet at right angles and that corners never be splayed, because cut corners make it hard for blind and low-vision people to find their way. Other sources held ask for the opposite: guidelines for autistic people for curved and bevelled wall corners (REF-01215), a recommendation for splayed or rounded corners on an accessible route (REF-00139), and advice for houses to avoid right angles in corridors (REF-01147). No quantity holds the matter, so no conflict is recorded; both sides stand under TERM-249."
+},
+"dry_run": false
+},
+"a1365": {
+"gap_id": "GAP-1365",
+"appended": true,
+"status": "OPEN",
+"chars": 991
+},
+"a1368": {
+"gap_id": "GAP-1368",
+"appended": true,
+"status": "OPEN",
+"chars": 1097
+}
+}

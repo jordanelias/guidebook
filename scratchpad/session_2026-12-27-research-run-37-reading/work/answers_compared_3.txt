@@ -1,0 +1,6 @@
+71|A-NOSIGHT (526 -> 526): shown 125.0 150.0 mm ● stated; the same in every cell
+71|b210 (527 -> 527): shown 125.0 150.0 mm ● stated; the same in every cell
+71|d450 (524 -> 524): shown 150.0 180.0 mm ● stated; the same in every cell
+71|BLIND (525 -> 525): shown 125.0 150.0 mm ● stated; the same in every cell
+71|MOB (523 -> 523): shown 150.0 180.0 mm ● stated; the same in every cell
+new gaps: 

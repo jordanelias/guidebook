@@ -1,0 +1,57 @@
+@z1 11 Tabla_B.2
+Q 100 x 125 cm (anchura x profundidad)
+C lift car with one door or two facing each other; wheelchair user without a helper, in a hand-pushed or small powered chair (type A); as the paper reports the standard; Spain
+R f § ca § - § UNE EN 81-70 § su § nd
+S P94 n § 100 § cm § >= § § width
+S P94 n § 125 § cm § >= § § depth
+{U}
+E 100 x 125 cm (width x depth)
+
+@z2 11 Tabla_B.2
+Q 110 x 140 cm (anchura x profundidad)
+C lift car with one door or two facing each other; wheelchair user in a hand-pushed or powered chair (type A or B), with a helper; as the paper reports the standard; Spain
+R f § ca § - § UNE EN 81-70 § su § nd
+S P94 n § 110 § cm § >= § § width
+S P94 n § 140 § cm § >= § § depth
+{U}
+E 110 x 140 cm (width x depth)
+
+@z3 9 A.3_Plataformas_elevadoras_inclinadas
+Q dispondrán de señales audi- tivas y luminosas durante todo su recorrido que deben activarse antes de que el movimiento tenga lugar
+C platform along a stair, so that people on foot are warned, above all where many people pass; the platform is to be in their sight all the way{EX}
+R {own}
+S T481 q § señales audi- tivas y luminosas durante todo su recorrido
+E they shall have audible and light signals along their whole course, which must start before the movement takes place
+
+@z4 7 A.2_Plataformas_elevadoras_verticales
+Q Deben disponer de un dispositivo de llamada para recibir asistencia.
+C platform that goes straight up{EX}
+R {own}
+S T481 q § un dispositivo de llamada para recibir asistencia
+{U}
+E They must have a call device for receiving assistance.
+
+@z5 16 C.2_Criterios_generales_de_proyecto
+Q En establecimientos y edificios públicos en los que no hubiera disponibilidad de espacio suficiente se admiten soluciones con transferencia a un solo lado
+C toilet room open to the public, only where there is not room enough; the building code asks for room on both sides{EX}
+R {own}
+S T009 q § se admiten soluciones con transferencia a un solo lado
+L MOB d420 A-SELFCARE § c § usuarios de silla de ruedas § The annex on toilets is above all for wheelchair users; the passage is about moving over to the toilet § REF-01276
+E In public establishments and buildings where not enough space is available, solutions with transfer on one side only are allowed
+
+@z6 5 3_Tabla_2,_SUA_2-1.1
+Q En el caso de que no se pueda modificar el elemento fijo por ser estructural, se admite lo existente y deben adoptarse medidas compensatorias que reduzcan el riesgo
+C fixed part of a building that people may strike, for example too low or standing out; the measures named are signing it, for people with a visual impairment too, and more light; the authority may still ask for it to be changed{EX}
+R {own}
+S T237 q § deben adoptarse medidas compensatorias que reduzcan el riesgo
+L BLIND b210 A-NOSIGHT § c § personas con discapacidad visual § The note to this line asks that the thing be signed for people with a visual impairment too § REF-01276
+E Where the fixed element cannot be modified because it is structural, what exists is accepted and compensatory measures that reduce the risk must be adopted
+
+@z7 8 Tabla_A.1,_nota_1
+Q Cuando no sea posible instalar plataformas de las dimensiones anteriores pueden diseñarse plataformas verticales menores a las aquí establecidas que no serían utilizables por usuarios de silla de ruedas pero si por otras personas con movilidad reduci- da.
+C platform that goes straight up, smaller than 125 by 125, 110 by 140, 80 by 125 or 90 by 140 cm as the doors and the chair ask; a sign must then say that wheelchair users may not use it{EX}
+R f § ca § self § - § su § nd
+S P95 q § no serían utilizables por usuarios de silla de ruedas
+L MOB d465 A-REACH § n § usuarios de silla de ruedas
+H plataformas verticales menores § plataformas verticales menores a las aquí establecidas que no serían utilizables por usuarios de silla de ruedas § own_sample § named
+E Where it is not possible to install platforms of the above dimensions, vertical platforms smaller than those laid down here can be designed, which would not be usable by wheelchair users but would be by other people with reduced mobility.

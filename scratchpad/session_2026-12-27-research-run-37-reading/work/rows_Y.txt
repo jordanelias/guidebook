@@ -1,0 +1,47 @@
+@y1 6 Aseos
+Q Debe existir zócalo protector en puerta a una altura de 40 cm.
+C door of the toilet room{SC}
+R {no}
+S T585 q § zócalo protector en puerta a una altura de 40 cm
+{W}
+E There must be a protective plate on the door at a height of 40 cm.
+
+@y2 7 Aseos
+Q Altura de accesorios que dan servicio a la ducha: 90 cm.
+C accessories at the shower{SC}
+R {no}
+S P25 n § 90 § cm § =
+{W}
+E Height of accessories that serve the shower: 90 cm.
+
+@y3 7 Aseos
+Q Altura de mecanismos de accionamiento: entre 85 cm y 120 cm.
+C controls in the toilet and shower room in general{SC}
+R {no}
+S P25 r § 85 to 120 § cm § between
+{W}
+E Height of operating devices: between 85 cm and 120 cm.
+
+@y4 4 Accesibilidad._Conceptos_Básicos
+Q Que sean lo más cortos posible para evitar recorridos largos.
+C accessible routes{SC}
+R {own}
+S T048 q § lo más cortos posible
+L MOB d450 A-EFFORT § c § personas con discapacidad física y orgánica § The guide is by the confederation of people with physical and organic disabilities; a short way costs them less strength § REF-01275
+E That they be as short as possible to avoid long routes.
+
+@y5 4 Accesibilidad._Conceptos_Básicos
+Q Que dispongan de elementos de soporte y guía seguros. Es decir, pavimentos no resbaladizos, pasamanos, texturas diferentes etc.
+C accessible routes{SC}
+R {own}
+S T263 q § pavimentos no resbaladizos
+{A}
+E That they have safe elements of support and guidance. That is, non-slip floors, handrails, different textures etc.
+
+@y6 4 Accesibilidad._Conceptos_Básicos
+Q La posibilidad de estacionar el automóvil particular que conduce o transporta a una persona con discapacidad en las proximidades de su centro educativo
+C parking near a school, a home, a workplace or a building open to the public; no distance is given{SC}
+R {own}
+S T027 q § en las proximidades de su centro educativo
+{W}
+E The possibility of parking the private car that a person with a disability drives or that carries them close to their educational centre

@@ -1,0 +1,42 @@
+{
+"mO": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mE": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"sO": {
+"exec_id": 758,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"sE": {
+"exec_id": 759,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"c1": {
+"candidate_id": "1020",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "1021",
+"dry_run": false
+},
+"c3": {
+"candidate_id": "1022",
+"dry_run": false
+}
+}
