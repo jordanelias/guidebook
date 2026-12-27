@@ -382,7 +382,8 @@ with its own warrant on another basis retires the context link in the same call;
   (source, parameter) no `source_scans` row covers (record the reading first); `--extraction-status verified`
   (its writer is its only reader; `amend-extraction` marks it, given a full-scope covering reading (OR-11a) and, in `--reason`, the path of
   the second reader's report, `{"packet": "scratchpad/<session>/<file>.json", "rows": [{"id": N, "ok": true}]}`, whose shape and whose packet's are in `.claude/agents/second-reader.md`; a figure read as wrong is corrected and read again, and a change of its value, unit,
-  comparator, role, setting, `echo_of`, `root_type` or `root_ref_id` puts a verified one back to preliminary; a report
+  comparator, role, setting, `echo_of`, `root_type` or `root_ref_id` puts a verified one back to preliminary; a passed
+  reading adds no sentence to `notes`, so commit the report: it is what names the rows read; a report
   named in `--reason` that faults the row refuses the mark, whatever another says); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
   `--source-section` suffices below tier 4, the locator hierarchy (`--loc-division` … `--loc-subclause`) is
   required from tier 4 — unless `[UNVERIFIED-QUANT]` is in `--notes` (R3); `--verbatim-exempt` when a decodable body is held for the source (a fetched `text/*` page, a derived text, or a PDF
@@ -532,7 +533,8 @@ with its own warrant on another basis retires the context link in the same call;
      links that name no connecting source, OD-140) gets its own OPEN gap keyed by parameter and lens, whatever the
      cell's state, and a re-run does not file it twice.
   4. The recorded rationale is the derivation (which sources, what they state, the rule version), not an endorsement.
-- `raise-determination-gate` caps a cell at provisional; with `--verdict QUESTION` (no source, no tier) it records an objection to a published cell, which flags the cell and never caps it.
+- `raise-determination-gate` caps a cell at provisional; with `--verdict QUESTION` (no source, no tier) it records an objection to a published cell, which flags the cell and never caps it. One finding is one gate: raise the
+  same words once per lens it concerns and the writer adds each lens to the open gate that holds them.
 - Checks: `scripts/validate_evidence_state.py`, `scripts/audit/derivation_handshake_integrity.py`.
 
 ## 7. render — read from the database at render time; commit nothing generated

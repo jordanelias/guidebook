@@ -127,7 +127,8 @@ only its own data; anything earlier is reached by pointer on the shared referenc
 committed data migration INSERTs can be dropped only by a schema migration the replay plan orders after every one of them**
 (`migrate_db.build_plan()`; an `-- AFTER_DATA:` line places it): grep `scripts/migrations/data_*` first, then
 writer-retire, reader-retire, NULL forward.
-→ **NOT ENFORCED — you are the gate.**
+→ **PARTLY ENFORCED** by `copied_text_audit` (blocking), for text a change writes again; its docstring says what it
+does not see.
 
 **6. Commit the scratchpad AND the agent transcripts at every natural break**, not at session end.
 `python3 scripts/preserve_transcripts.py` copies them out of ephemeral container storage; `--check`

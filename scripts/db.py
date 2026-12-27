@@ -12445,8 +12445,29 @@ def raise_determination_gate(*, parameter_id: int, verdict: str, detail: str,
                     f"established. Fix the source, or raise the gate without a ref_id and "
                     f"state the strength as your own finding.")
             trigger_tier, trigger_evidence_type = src["tier"], src["evidence_type"]
-        row = {"parameter_id": parameter_id, "identity_code": identity, "icf_code": icf,
-               "needs_code": needs,
+        # ONE FINDING IS ONE GATE (owner 2026-12-27, OD-203). The same words raised for another lens are added to the
+        # open gate that holds them, which also keeps each from reaching the others' answers: a gate reaches every cell
+        # that carries no DIFFERENT code in a lens it names, so three one-lens gates reach far more than their three.
+        lenses = {"identity_code": identity, "icf_code": icf, "needs_code": needs}
+        for held in conn.execute(
+                "SELECT gate_id, identity_code, icf_code, needs_code FROM determination_gates WHERE resolved_at IS NULL "
+                "AND parameter_id=? AND verdict=? AND detail=? AND trigger_ref_id IS ? AND trigger_tier IS ? "
+                "AND trigger_evidence_type IS ? ORDER BY gate_id",
+                [parameter_id, verdict, detail, trigger_ref_id, trigger_tier, trigger_evidence_type]).fetchall():
+            now = {c: held[c] for c in lenses}
+            add = {c: v for c, v in lenses.items() if v and now[c] != v}
+            if any(now.values()):             # a gate naming no lens already reaches every cell
+                if not any(lenses.values()) or any(now[c] for c in add):
+                    continue                  # wider than the held gate, or another code of a lens it names
+                if add:
+                    conn.execute(f"UPDATE determination_gates SET {', '.join(f'{c}=?' for c in add)} WHERE gate_id=?",
+                                 [*add.values(), held["gate_id"]])
+                    now.update(add)
+            else:
+                add = {}
+            return {"gate_id": held["gate_id"], "parameter_id": parameter_id, **now, "verdict": verdict,
+                    "added_to_open_gate": sorted(add), "dry_run": dry_run}
+        row = {"parameter_id": parameter_id, **lenses,
                "verdict": verdict, "trigger_ref_id": trigger_ref_id,
                "trigger_tier": trigger_tier,
                "trigger_evidence_type": trigger_evidence_type, "detail": detail,
@@ -15026,6 +15047,11 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
                         f"or audited against it asserts no absolute value, so "
                         f"figure_role cannot be 'claim'. Leave it 'finding'.")
 
+        # A PASSED SECOND READING WRITES NO SENTENCE (owner 2026-12-27, OD-203). The status and the update stamp say
+        # it, and the reader's report `_read_as_right` demanded names this row; the same line appended to every row read
+        # was copied text.
+        passed = field == "extraction_status" and value == "verified"
+
         if old == value:
             # THE REASON IS STILL RECORDED. This path used to return early and DISCARD
             # --reason, although the flag's own help says it is "Appended to notes, never
@@ -15044,9 +15070,10 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
             conn.execute(
                 "UPDATE source_value_extractions SET notes=?, updated_at=?, "
                 "updated_by_session=? WHERE extraction_id=?",
-                ((row["notes"] or "").rstrip() + marker, stamp, session, extraction_id))
+                (row["notes"] if passed else (row["notes"] or "").rstrip() + marker, stamp, session, extraction_id))
             return {"extraction_id": extraction_id, "field": field, "changed": False,
-                    "reason": "already this value; the reason is recorded on notes",
+                    "reason": "already this value; " + ("the reading is its report's to record" if passed
+                                                        else "the reason is recorded on notes"),
                     "dry_run": dry_run}
 
         if field == "figure_role" and row["figure_role"] == "derived" and value != "derived" \
@@ -15107,8 +15134,8 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         old_disp = "NULL" if old is None else old
         marker = f" || {stamp[:10]} {field} SET {old_disp} -> {'NULL' if value is None else value} ({reason})"
         status, said = _unread(row, [field])
-        new = {field: value, **status, "notes": (row["notes"] or "").rstrip() + marker + said, "updated_at": stamp,
-               "updated_by_session": session}
+        new = {field: value, **status, "updated_at": stamp, "updated_by_session": session,
+               **({} if passed else {"notes": (row["notes"] or "").rstrip() + marker + said})}
         conn.execute("UPDATE source_value_extractions SET " + ", ".join(f"{c}=?" for c in new) + " WHERE extraction_id=?",
                      [*new.values(), extraction_id])
         if field == "figure_role" and value == "derived":

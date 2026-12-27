@@ -613,10 +613,11 @@ else:
     record("V05b", "amend-extraction refuses to call a skimmed figure read when only an abstract was (skimmed values are "
            "not publishable)", r and "only skimmed" in r, r)
 full_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND "
-                  "parameter_id<=? AND extraction_status<>'verified' AND retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
+                  "parameter_id<=? AND retired_at IS NULL ORDER BY extraction_status='verified' LIMIT 1", FULL_REF, FULL_CV)
 if full_row is None:
-    skip("V06", "every extraction of the full-scope source is already verified")
+    skip("V06", "the full-scope source holds no live extraction")
 else:
+    hand("UPDATE source_value_extractions SET extraction_status='preliminary' WHERE extraction_id=?", full_row)
     _root = dbcore.REPO_ROOT
     with tempfile.TemporaryDirectory() as _d:
         dbcore.REPO_ROOT = pathlib.Path(_d)
@@ -671,6 +672,15 @@ else:
         _put("packet.json", rows=[{k: v for k, v in _now.items() if k != "echo_of"}])
         x = _mark("Second reader: scratchpad/read.json.")
         record("V06f", "a packet lacking an origin cell is refused naming it", x and "lacks echo_of" in x, x)
+        _put("packet.json", rows=[_now])
+        _cell = lambda: tuple(scalar(f"SELECT {c} FROM source_value_extractions WHERE extraction_id=?", full_row)  # noqa: E731
+                              for c in ("extraction_status", "notes"))
+        _was = _cell()
+        _, err = ok(db.amend_extraction, full_row, "extraction_status", "verified", "Second reader: scratchpad/read.json.",
+                    session=S, dry_run=False)
+        record("V06h", "a passed second reading marks the figure and writes no sentence on it: the report names the row",
+               err is None and _cell() == ("verified", _was[1]), (err, _was, _cell()))
+        hand("UPDATE source_value_extractions SET extraction_status=? WHERE extraction_id=?", _was[0], full_row)
     dbcore.REPO_ROOT = _root
     with scratch() as c:
         # HAND: the row is marked and in no live determination; then each origin cell is changed by the verb.
@@ -1284,6 +1294,25 @@ else:
                        icf="ICF-NO-SUCH", session=S, dry_run=True)
         record("T021-09", "a lens code that does not exist is refused, naming the table and the listing query",
                _bad and "--icf" in _bad and "base_icf" in _bad and "SELECT icf_code FROM base_icf" in _bad, _bad)
+        # ONE FINDING IS ONE GATE (OD-203)
+        _ident = c.execute("SELECT identity_code FROM base_taxonomy_identity WHERE status='active' ORDER BY 1 LIMIT 2").fetchall()
+        _say = "the same objection, raised for each lens it concerns"
+        _q = lambda **k: db.raise_determination_gate(parameter_id=_P_Q, verdict="QUESTION", detail=_say, session=S,  # noqa: E731
+                                                     dry_run=False, **k)
+        _first = _q(identity=_ident[0][0])
+        _second, _third = _q(icf=_ICF), _q(needs=_NEED)
+        _held = c.execute("SELECT identity_code, icf_code, needs_code FROM determination_gates WHERE detail=?", (_say,)).fetchall()
+        record("T021-13", "the same words raised for another lens join the open gate that holds them: one row, naming all three",
+               [tuple(r) for r in _held] == [(_ident[0][0], _ICF, _NEED)]
+               and {_first["gate_id"]} == {_second["gate_id"], _third["gate_id"]}
+               and _second["added_to_open_gate"] == ["icf_code"], (_held, _second, _third))
+        _again, _other_code, _no_lens = _q(icf=_ICF), _q(identity=_ident[1][0]), _q()
+        _held = c.execute("SELECT identity_code, icf_code, needs_code FROM determination_gates WHERE detail=?", (_say,)).fetchall()
+        record("T021-14", "a repeat adds nothing; another code of a lens the gate names, or no lens at all, is its own gate",
+               _again["gate_id"] == _first["gate_id"] and _again["added_to_open_gate"] == []
+               and sorted(map(tuple, _held), key=repr) == sorted(
+                   [(_ident[0][0], _ICF, _NEED), (_ident[1][0], None, None), (None, None, None)], key=repr)
+               and _q(identity=_ident[1][0])["gate_id"] == _other_code["gate_id"], (_held, _again, _other_code, _no_lens))
         res2, err2 = ok(db.resolve_determination_gate, gate_id=res["gate_id"], rationale="answered in the ledger",
                         session=S, dry_run=False)
         record("T021-10", "a question is closed only through resolve-determination-gate with a rationale, and then leaves the open view",

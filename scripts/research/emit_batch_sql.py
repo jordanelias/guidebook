@@ -45,6 +45,8 @@ from pathlib import Path
 # so the default resolves to data/guidebook.db in normal use.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import dbcore                                                      # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "audit"))
+import copied_text_audit                                            # noqa: E402
 
 DEFAULT_CANONICAL = os.environ.get("GUIDEBOOK_DB_PATH", "data/guidebook.db")
 
@@ -257,6 +259,11 @@ def emit(scratch_path, canonical_path, out_path, allow_delete=(), replay_path=No
         "",
     ]
     text = "\n".join(header + lines).rstrip() + "\n"
+    # A run meets the copied-text check here, before it can write its changes out (OD-203); CI meets it again.
+    red, debt, summary = copied_text_audit.audit(canonical_path, scratch_path)
+    if red:
+        copied_text_audit.report(red, debt, summary)
+        sys.exit("ERROR: the batch copies text it could point to (RED lines above). Nothing written.")
     if out_path == "-":
         sys.stdout.write(text)
     else:

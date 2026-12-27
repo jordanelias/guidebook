@@ -249,6 +249,19 @@ checks:
   level: blocking
   basis: cross_stage/reproducibility-invariant
   min_items: 1
+- id: copied_text_audit
+  cmd:
+  - python3
+  - scripts/audit/copied_text_audit.py
+  - --base
+  - '@BASE@'
+  battery: data
+  kinds:
+  - data
+  - schema
+  level: blocking
+  basis: cross_stage/point-do-not-copy
+  min_items: 1
 - id: migration_reproducibility_deep
   cmd:
   - python3
