@@ -19,5 +19,19 @@
     "bytes": 402815,
     "agent_id_prefix": "af671cea",
     "file": "2026-12-27T01-18-17_other_af671cea.jsonl"
+  },
+  {
+    "started": "2026-12-27T01:20:23",
+    "role": "antagonist",
+    "bytes": 1182912,
+    "agent_id_prefix": "a8ebb2ea",
+    "file": "2026-12-27T01-20-23_antagonist_a8ebb2ea.jsonl"
+  },
+  {
+    "started": "2026-12-27T01:28:04",
+    "role": "other",
+    "bytes": 1187772,
+    "agent_id_prefix": "adb0727f",
+    "file": "2026-12-27T01-28-04_other_adb0727f.jsonl"
   }
 ]
