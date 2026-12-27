@@ -3,13 +3,12 @@
 for this"; OD-203, stop new copying, the old copies stay).
 
 One question for each text cell the change wrote: does this text already stand in its column, or in the row it points
-to? A column is RED when what the change copies into it outweighs what is new there and fills at least one page. A
-column the base already fails that way is a DEBT: listed, never red. The file is RED when it grows by more than its
-new text accounts for, at the base's own bytes of file per byte of new text, plus a page for each table and index
-written. No limit is typed here.
+to? A column is RED when what the change copies into it outweighs what is new there and reaches ALLOWED bytes. A
+column the base already fails that way is a DEBT: listed, never red, however much more it takes.
 
-It does not see reworded copies, a quotation inside a longer text the row does not point to, copied numbers, the run
-stamps (who and when, which every writer sets on every row), or a list rewritten for a changed answer."""
+It sees only exact copies of a whole cell, or of 20 characters or more of the row pointed to. A copy with a word or a
+number changed, a sentence added to different cells, a quotation from a row not pointed to, copied numbers and link
+rows, and the who-and-when stamps all pass."""
 import argparse
 import gzip
 import re
@@ -20,7 +19,12 @@ import tempfile
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+import dbcore                                                      # noqa: E402
 STAMP = re.compile(r"(_at|_by_session)$")
+# What one change may repeat in one column. Small repeats are ordinary (one reason for forty retired figures, one
+# question raised for three lenses); the repeats that filled the database were 65,000 bytes and up a run.
+ALLOWED = 32 * 1024
 
 
 def _columns(c, schema, table):
@@ -41,12 +45,19 @@ def _quoted(names):
     return ",".join(f'"{n}"' for n in names)
 
 
-def _weigh(c, schema, table, before):
-    """{column: [bytes copied, bytes new, bytes copied from the row pointed to]} over the cells of `schema`.`table`
-    that differ from `before`.`table` by key. `before` None weighs every cell."""
+def _content(c, schema, table, column):
+    pk = _columns(c, schema, table)[1]
+    return frozenset(c.execute(f'SELECT {_quoted(pk + [column])} FROM {schema}."{table}" WHERE "{column}" IS NOT NULL'))
+
+
+def _weigh(c, schema, table, before, gone=()):
+    """{column: [bytes copied, bytes new, bytes copied from the row pointed to, cells]} over the cells of
+    `schema`.`table` that differ from `before`.`table` by key. `before` None weighs every cell. A column the base does
+    not have, holding exactly what a removed column held (`gone`), is a rename and is not weighed."""
     cols, pk = _columns(c, schema, table)
     names = _text_columns(c, schema, table)
     had = [k for k in names if before and k in _columns(c, before, table)[0]]
+    names = [k for k in names if k in had or not gone or _content(c, schema, table, k) not in gone]
     old = {r[:len(pk)]: dict(zip(had, r[len(pk):])) for r in
            c.execute(f'SELECT {_quoted(pk + had)} FROM {before}."{table}"')} if had else {}
     stands = {k: {r[0] for r in c.execute(f'SELECT DISTINCT "{k}" FROM {before}."{table}"')} if k in had else set()
@@ -59,7 +70,7 @@ def _weigh(c, schema, table, before):
             if keep:
                 parents[column] = {r[0]: [x for x in r[1:] if isinstance(x, str)] for r in
                                    c.execute(f'SELECT {_quoted([ref] + keep)} FROM {schema}."{parent}"')}
-    out = {k: [0, 0, 0] for k in names}
+    out = {k: [0, 0, 0, 0] for k in names}
     for r in c.execute(f'SELECT {_quoted(cols)} FROM {schema}."{table}"'):
         row = dict(zip(cols, r))
         was = old.get(tuple(row[k] for k in pk), {})
@@ -68,6 +79,7 @@ def _weigh(c, schema, table, before):
             if not isinstance(text, str) or was.get(k) == text:
                 continue
             size = len(text.encode())
+            out[k][3] += 1
             above = any(text == x or (len(text) >= 20 and text in x)
                         for column, held in parents.items() for x in held.get(row[column], ()))
             if above or text in stands[k]:
@@ -84,37 +96,25 @@ def audit(base_db, changed_db):
     c = sqlite3.connect(f"file:{changed_db}?mode=ro", uri=True)
     try:
         c.execute("ATTACH ? AS b", (f"file:{base_db}?mode=ro",))
-        one = lambda q, *a: c.execute(q, a).fetchone()[0]                                   # noqa: E731
-        page = one("PRAGMA main.page_size")
-        used = lambda s: page * (one(f"PRAGMA {s}.page_count") - one(f"PRAGMA {s}.freelist_count"))  # noqa: E731
-        fails = lambda copied, new: copied > new and copied >= page                        # noqa: E731
+        tables = {s: [r[0] for r in c.execute(f"SELECT name FROM {s}.sqlite_master WHERE type='table' AND "
+                                              "name NOT LIKE 'sqlite_%' AND name<>'data_migrations' ORDER BY 1")
+                      if _columns(c, s, r[0])[1]] for s in ("main", "b")}
+        gone = {_content(c, "b", t, k) for t in tables["b"] for k in _text_columns(c, "b", t)
+                if t not in tables["main"] or k not in _columns(c, "main", t)[0]} - {frozenset()}
+        fails = lambda v: v[0] > v[1] and v[0] >= ALLOWED                                  # noqa: E731
         red, debt = [], []
-        copied_all = new_all = base_new = trees = seen = owing = 0
-        tables = [r[0] for r in c.execute("SELECT name FROM main.sqlite_master WHERE type='table' AND "
-                                          "name NOT LIKE 'sqlite_%' AND name<>'data_migrations' ORDER BY 1")]
-        for table in tables:
-            if not _columns(c, "main", table)[1]:
-                continue
-            held = one("SELECT count(*) FROM b.sqlite_master WHERE type='table' AND name=?", table)
-            now = _weigh(c, "main", table, "b" if held else None)
-            then = _weigh(c, "b", table, None) if held else {}
-            base_new += sum(v[1] for v in then.values())
-            if any(v[0] + v[1] for v in now.values()):
-                trees += 1 + one("SELECT count(*) FROM main.sqlite_master WHERE type='index' AND tbl_name=?", table)
-            for column, (copied, new, above) in now.items():
-                seen, copied_all, new_all = seen + 1, copied_all + copied, new_all + new
-                if fails(copied, new):
-                    owed = column in then and fails(*then[column][:2])
-                    owing += copied * owed
-                    (debt if owed else red).append((copied, f"{table}.{column}: {copied:,} bytes copied, {new:,} new"
-                                                    + (f"; {above:,} stand in the row it points to" if above else "")))
-        grew, rate = used("main") - used("b"), used("b") / max(base_new, 1)
-        allowed = rate * (new_all + owing) + trees * page
-        if grew > allowed:
-            red.append((grew, f"file: grew {grew:,} bytes; its new text and listed debts allow {allowed:,.0f}, at "
-                              f"{rate:.2f} bytes of file per byte of text and a page for each table and index written"))
-        summary = (f"EXAMINED: {seen} text columns; {new_all:,} bytes new, {copied_all:,} copied; "
-                   f"file {used('main') / 1e6:.1f} MB, grew {grew:,}")
+        cells = copied_all = new_all = 0
+        for table in tables["main"]:
+            held = table in tables["b"]
+            now = _weigh(c, "main", table, "b" if held else None, gone)
+            then = _weigh(c, "b", table, None) if held and any(map(fails, now.values())) else {}
+            for column, v in now.items():
+                cells, copied_all, new_all = cells + v[3], copied_all + v[0], new_all + v[1]
+                if fails(v):
+                    owed = column in then and fails(then[column])
+                    (debt if owed else red).append((v[0], f"{table}.{column}: {v[0]:,} bytes copied, {v[1]:,} new"
+                                                    + (f"; {v[2]:,} stand in the row it points to" if v[2] else "")))
+        summary = f"EXAMINED: {cells} text cells written; {new_all:,} bytes new, {copied_all:,} copied"
     finally:
         c.close()
     lines = lambda rows: [line for _, line in sorted(rows, reverse=True)]                  # noqa: E731
@@ -147,21 +147,18 @@ def database_at(ref, folder):
 
 def planted_cases_failed():
     """The names of the planted cases the rules get wrong. Run before every audit, so a rule that can no longer go red
-    on a copy, or goes red on new text, fails the check itself."""
-    words = "a reason long enough to fill a page when it is written again and again " * 3
+    on a copy, or goes red on new text or a rename, fails the check itself."""
+    words = "w" * (ALLOWED // 50)
     with tempfile.TemporaryDirectory() as tmp:
-        def build(name, rows, padding=0):
+        def build(name, rows, column="note"):
             path = Path(tmp) / name
             c = sqlite3.connect(path)
             c.execute("CREATE TABLE why (why_id INTEGER PRIMARY KEY, note TEXT)")
-            c.execute("CREATE TABLE said (said_id INTEGER PRIMARY KEY, why_id INTEGER REFERENCES why, note TEXT, "
+            c.execute(f"CREATE TABLE said (said_id INTEGER PRIMARY KEY, why_id INTEGER REFERENCES why, {column} TEXT, "
                       "other TEXT, created_by_session TEXT)")
             c.execute("INSERT INTO why VALUES (1, ?)", (words,))
             c.executemany("INSERT INTO said VALUES (?,1,?,?,'session_x')",
-                          [(i, f"{i} {'base words ' * 20}", None) for i in range(200)] + rows)
-            if padding:
-                c.execute("CREATE TABLE pad (pad_id INTEGER PRIMARY KEY, blank BLOB)")
-                c.execute("INSERT INTO pad VALUES (1, zeroblob(?))", (padding,))
+                          [(i, f"{i} {words}", None) for i in range(200)] + rows)
             c.commit()
             c.close()
             return path
@@ -170,10 +167,11 @@ def planted_cases_failed():
         ids = range(200, 260)
         cases = {
             "new text passes": (build("new.db", [(i, f"{i} {words}", None) for i in ids]), []),
-            "one text written many times fails": (build("same.db", [(i, words + "!", None) for i in ids]), ["file", "said.note"]),
+            "one text written many times fails": (build("same.db", [(i, words + "!", None) for i in ids]),
+                                                  ["said.note"]),
             "a parent's words under another name fail": (build("up.db", [(i, f"{i}", words) for i in ids]),
-                                                         ["file", "said.other"]),
-            "a file that grows without new text fails": (build("fat.db", [], padding=400_000), ["file"]),
+                                                         ["said.other"]),
+            "a renamed column passes": (build("renamed.db", [], "remark"), []),
         }
         failed = []
         for label, (path, want) in cases.items():
@@ -186,13 +184,15 @@ def planted_cases_failed():
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--base", default="origin/main", help="git ref whose database the change is measured from")
-    ap.add_argument("--db", default=str(REPO_ROOT / "data" / "guidebook.db"), help="the changed database")
+    ap.add_argument("--db", help="the changed database (default: GUIDEBOOK_DB_PATH, else the repository's)")
     args = ap.parse_args(argv)
     if failed := planted_cases_failed():
         print("COPIED TEXT: FAIL. The check is wrong on its own planted cases: " + "; ".join(failed))
         return 1
+    changed = Path(args.db) if args.db else dbcore.db_path()
+    dbcore.unpack_db(changed)
     with tempfile.TemporaryDirectory() as tmp:
-        return report(*audit(database_at(args.base, tmp), args.db))
+        return report(*audit(database_at(args.base, tmp), changed))
 
 
 if __name__ == "__main__":

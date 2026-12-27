@@ -4144,7 +4144,7 @@ def main():
     # second row and a contest (D-0168), not an overwrite.
     p_amx = sub.add_parser("amend-extraction",
                            help="Change a gradeable field (see --field) on an existing "
-                                "row, with a reason ledgered into notes")
+                                "row; the reason goes on notes, except for a passed reading")
     p_amx.add_argument("--extraction-id", dest="extraction_id", type=int,
                        required=True)
     # No choices=: the amendable set is every live column less the named exclusions (GAP-013), so
@@ -4160,7 +4160,8 @@ def main():
     p_amx_v.add_argument("--value")
     p_amx_v.add_argument("--clear", action="store_true", help=f"empty the field; only {', '.join(_CLEARABLE_SVE)}")
     p_amx.add_argument("--reason", required=True,
-                       help="Why. Appended to notes, never overwriting it.")
+                       help="Why. Appended to notes, never overwriting it; a passed reading "
+                            "(extraction_status verified) writes none.")
     p_amx.add_argument("--session", required=True)
     p_amx.add_argument("--dry-run", action="store_true")
 
@@ -12445,29 +12446,8 @@ def raise_determination_gate(*, parameter_id: int, verdict: str, detail: str,
                     f"established. Fix the source, or raise the gate without a ref_id and "
                     f"state the strength as your own finding.")
             trigger_tier, trigger_evidence_type = src["tier"], src["evidence_type"]
-        # ONE FINDING IS ONE GATE (owner 2026-12-27, OD-203). The same words raised for another lens are added to the
-        # open gate that holds them, which also keeps each from reaching the others' answers: a gate reaches every cell
-        # that carries no DIFFERENT code in a lens it names, so three one-lens gates reach far more than their three.
-        lenses = {"identity_code": identity, "icf_code": icf, "needs_code": needs}
-        for held in conn.execute(
-                "SELECT gate_id, identity_code, icf_code, needs_code FROM determination_gates WHERE resolved_at IS NULL "
-                "AND parameter_id=? AND verdict=? AND detail=? AND trigger_ref_id IS ? AND trigger_tier IS ? "
-                "AND trigger_evidence_type IS ? ORDER BY gate_id",
-                [parameter_id, verdict, detail, trigger_ref_id, trigger_tier, trigger_evidence_type]).fetchall():
-            now = {c: held[c] for c in lenses}
-            add = {c: v for c, v in lenses.items() if v and now[c] != v}
-            if any(now.values()):             # a gate naming no lens already reaches every cell
-                if not any(lenses.values()) or any(now[c] for c in add):
-                    continue                  # wider than the held gate, or another code of a lens it names
-                if add:
-                    conn.execute(f"UPDATE determination_gates SET {', '.join(f'{c}=?' for c in add)} WHERE gate_id=?",
-                                 [*add.values(), held["gate_id"]])
-                    now.update(add)
-            else:
-                add = {}
-            return {"gate_id": held["gate_id"], "parameter_id": parameter_id, **now, "verdict": verdict,
-                    "added_to_open_gate": sorted(add), "dry_run": dry_run}
-        row = {"parameter_id": parameter_id, **lenses,
+        row = {"parameter_id": parameter_id, "identity_code": identity, "icf_code": icf,
+               "needs_code": needs,
                "verdict": verdict, "trigger_ref_id": trigger_ref_id,
                "trigger_tier": trigger_tier,
                "trigger_evidence_type": trigger_evidence_type, "detail": detail,

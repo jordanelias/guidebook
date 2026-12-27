@@ -533,8 +533,7 @@ with its own warrant on another basis retires the context link in the same call;
      links that name no connecting source, OD-140) gets its own OPEN gap keyed by parameter and lens, whatever the
      cell's state, and a re-run does not file it twice.
   4. The recorded rationale is the derivation (which sources, what they state, the rule version), not an endorsement.
-- `raise-determination-gate` caps a cell at provisional; with `--verdict QUESTION` (no source, no tier) it records an objection to a published cell, which flags the cell and never caps it. One finding is one gate: raise the
-  same words once per lens it concerns and the writer adds each lens to the open gate that holds them.
+- `raise-determination-gate` caps a cell at provisional; with `--verdict QUESTION` (no source, no tier) it records an objection to a published cell, which flags the cell and never caps it.
 - Checks: `scripts/validate_evidence_state.py`, `scripts/audit/derivation_handshake_integrity.py`.
 
 ## 7. render — read from the database at render time; commit nothing generated

@@ -9,16 +9,22 @@ Built:
 
 - **The check**, `scripts/audit/copied_text_audit.py`. It compares the database a change produces with the one on
   `main`. A research run meets it before it can write its changes out (`emit_batch_sql.py`), and every pull request
-  meets it again. It stops a change that copies into a column more than it newly writes there (from one page of
-  bytes up), or that grows the file by more than its new text accounts for. Columns `main` already repeats are
-  listed as debts and take more copies without failing.
+  meets it again. It stops a change that writes into a column more copied text than new text, from the size set in
+  `ALLOWED` up. Columns `main` already repeats past that size are listed as debts and take more copies without
+  failing.
 - **A passed second reading writes no sentence on the figure** (`db.py amend-extraction`). The reader's report names
   the rows it read.
-- **One finding is one open question** (`db.py raise-determination-gate`): the same words raised for another lens
-  join the entry that holds them.
 - **An answer that comes back unchanged keeps its row** and gains only the new links (`assess_cell.py`, migration 184).
 
-The check cannot see reworded copies, a quotation inside a longer text the row does not point to, copied numbers,
-who-and-when stamps, or a list written again because its answer changed.
+**What still grows.** Columns that already repeat keep repeating, mainly the reason written on each link from a
+figure to a group of disabled people, and the translation review notes. Stopping those needs a table that holds each
+reason once. The check also sees only exact copies: a changed word or number passes, as do repeated link rows and a
+list written again because its answer changed.
+
+**Dropped after an independent critic's trials.** Folding the same open question into one row would have narrowed the
+answers the question flags. A rule on the size of the file failed ordinary work that wrote no text.
+
+**Tried.** On the past changes to the database, with the passed-reading sentences left out: the latest runs and value
+sessions pass. With those sentences in, research runs 28 to 31, 35 and 37 fail.
 
 Not built, by the answer above: converting the tables to remove copies already stored (the earlier steps 2 to 4).

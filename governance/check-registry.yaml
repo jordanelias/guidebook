@@ -261,7 +261,7 @@ checks:
   - schema
   level: blocking
   basis: cross_stage/point-do-not-copy
-  min_items: 1
+  no_floor: changeset-scoped — counts the text cells the change wrote; a change that writes none is correct
 - id: migration_reproducibility_deep
   cmd:
   - python3
