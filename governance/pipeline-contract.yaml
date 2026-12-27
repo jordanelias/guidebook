@@ -372,6 +372,11 @@ cross_stage:
     `--cross-ref` pass, retained by DR-2026-08-19 §10).
   references: governance/doctrine-recheck.md §2.3; DR-2026-08-19 §10
   check: scripts/doctrine_recheck.py
+- id: point-do-not-copy
+  criterion: A change to the database does not write text it already holds where it could point to it; columns that
+    already repeat are listed as debts.
+  references: CLAUDE.md rule 5; references/project-standards.md, OD-203 (2026-12-27)
+  check: scripts/audit/copied_text_audit.py
 - id: doctrine-currency
   criterion: A ruling that supersedes binding text elsewhere carries a SUPERSEDES/BY back-pointer at the
     superseded text itself, anchored on quotes occurring exactly once at both ends -- never a currency

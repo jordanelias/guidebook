@@ -382,7 +382,8 @@ with its own warrant on another basis retires the context link in the same call;
   (source, parameter) no `source_scans` row covers (record the reading first); `--extraction-status verified`
   (its writer is its only reader; `amend-extraction` marks it, given a full-scope covering reading (OR-11a) and, in `--reason`, the path of
   the second reader's report, `{"packet": "scratchpad/<session>/<file>.json", "rows": [{"id": N, "ok": true}]}`, whose shape and whose packet's are in `.claude/agents/second-reader.md`; a figure read as wrong is corrected and read again, and a change of its value, unit,
-  comparator, role, setting, `echo_of`, `root_type` or `root_ref_id` puts a verified one back to preliminary; a report
+  comparator, role, setting, `echo_of`, `root_type` or `root_ref_id` puts a verified one back to preliminary; a passed
+  reading adds no sentence to `notes`, so commit the report: it is what names the rows read; a report
   named in `--reason` that faults the row refuses the mark, whatever another says); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
   `--source-section` suffices below tier 4, the locator hierarchy (`--loc-division` … `--loc-subclause`) is
   required from tier 4 — unless `[UNVERIFIED-QUANT]` is in `--notes` (R3); `--verbatim-exempt` when a decodable body is held for the source (a fetched `text/*` page, a derived text, or a PDF

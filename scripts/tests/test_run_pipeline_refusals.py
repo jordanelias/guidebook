@@ -613,10 +613,11 @@ else:
     record("V05b", "amend-extraction refuses to call a skimmed figure read when only an abstract was (skimmed values are "
            "not publishable)", r and "only skimmed" in r, r)
 full_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND "
-                  "parameter_id<=? AND extraction_status<>'verified' AND retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
+                  "parameter_id<=? AND retired_at IS NULL ORDER BY extraction_status='verified' LIMIT 1", FULL_REF, FULL_CV)
 if full_row is None:
-    skip("V06", "every extraction of the full-scope source is already verified")
+    skip("V06", "the full-scope source holds no live extraction")
 else:
+    hand("UPDATE source_value_extractions SET extraction_status='preliminary' WHERE extraction_id=?", full_row)
     _root = dbcore.REPO_ROOT
     with tempfile.TemporaryDirectory() as _d:
         dbcore.REPO_ROOT = pathlib.Path(_d)
@@ -671,6 +672,15 @@ else:
         _put("packet.json", rows=[{k: v for k, v in _now.items() if k != "echo_of"}])
         x = _mark("Second reader: scratchpad/read.json.")
         record("V06f", "a packet lacking an origin cell is refused naming it", x and "lacks echo_of" in x, x)
+        _put("packet.json", rows=[_now])
+        _cell = lambda: tuple(scalar(f"SELECT {c} FROM source_value_extractions WHERE extraction_id=?", full_row)  # noqa: E731
+                              for c in ("extraction_status", "notes"))
+        _was = _cell()
+        _, err = ok(db.amend_extraction, full_row, "extraction_status", "verified", "Second reader: scratchpad/read.json.",
+                    session=S, dry_run=False)
+        record("V06h", "a passed second reading marks the figure and writes no sentence on it: the report names the row",
+               err is None and _cell() == ("verified", _was[1]), (err, _was, _cell()))
+        hand("UPDATE source_value_extractions SET extraction_status=? WHERE extraction_id=?", _was[0], full_row)
     dbcore.REPO_ROOT = _root
     with scratch() as c:
         # HAND: the row is marked and in no live determination; then each origin cell is changed by the verb.

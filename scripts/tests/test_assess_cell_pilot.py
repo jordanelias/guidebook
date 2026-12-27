@@ -2812,17 +2812,29 @@ def main():
         expect("KEEP-03: a difference in one stored link reason alone is a difference: a new row replaces the retired one",
                _rk.returncode == 0 and "KEPT:" not in _rk.stdout and max(_rows) > _live and _ptr(_rows, _live) == max(_rows)
                and _rows[_live]["retired_at"] is not None, f"{_rk.stdout[-300:]} {_rk.stderr[-200:]}")
-        _live, _, _rk, _ = _again(_a, "val", "2026-01-01 00:04", (
+        _links_of = lambda f, i: _sql_on(f, "SELECT extraction_id, role, created_at, created_by_session FROM "  # noqa: E731
+                                            "specification_extraction_links WHERE specification_id=? ORDER BY 1", i)
+        _held = _links_of(_a, max(_full(_a)))
+        _live, _retd, _rk, _sk = _again(_a, "val", "2026-01-01 00:04", (
             "INSERT INTO source_value_extractions (ref_id, parameter_id, claim_type, claimed_value, figure_role, claim_text, slug, extraction_method, "
             "created_at, created_by_session, updated_at, updated_by_session) SELECT ref_id, parameter_id, 'qualitative', 'worse', 'finding', "
             "'TASK-FIXTURE', slug, extraction_method, '2026-01-01 00:00', 'syn', '2026-01-01 00:00', 'syn' FROM source_value_extractions WHERE parameter_id = ? AND retired_at IS NULL LIMIT 1",
             _cell[0]))
         _rows = _full(_a)
-        expect("KEEP-04: a figure added to the parameter since is a difference (K02): a new row is written and links it",
-               _rk.returncode == 0 and "KEPT:" not in _rk.stdout and max(_rows) > _live and _rows[_live]["retired_at"] is not None
-               and _sql_on(_a, "SELECT COUNT(*) FROM specification_extraction_links WHERE specification_id=?", max(_rows))[0][0]
-               == _sql_on(_a, "SELECT COUNT(*) FROM specification_extraction_links WHERE specification_id=?", _live)[0][0] + 1,
-               f"{_rk.stdout[-300:]} {_rk.stderr[-200:]}")
+        _got = _links_of(_a, _live)
+        _new_links = [r for r in _got if r not in _held]
+        expect("KEEP-04: a figure added to the parameter that leaves the answer as it was: the retired row stands again, no row "
+               "is written, and only the new link is added, under this run's stamp",
+               _rk.returncode == 0 and "KEPT:" in _rk.stdout and max(_rows) == _live and _rows[_live]["retired_at"] is None
+               and len(_got) == len(_held) + 1 and set(_held) <= set(_got)
+               and [r[2:] for r in _new_links] == [("2026-01-01 00:04", _SESS)],
+               f"{_rk.stdout[-300:]} {_rk.stderr[-200:]} {_new_links}")
+        _cc = sqlite3.connect(_retd)
+        _cc.executescript(open(_sk).read())
+        _cc.commit()
+        _cc.close()
+        expect("KEEP-04b: replaying its SQL on the copy as it stood before the engine ran gives the same rows",
+               _dump(_retd) == _dump(_a))
         # a retirement already saved: the saved database here is the copy that records it
         _was_live = _sql_on(_a, f"SELECT specification_id {_CELLQ} AND retired_at IS NULL", *_cell)[0][0]
         os.environ["GUIDEBOOK_SAVED_DB_PATH"] = os.path.join(_tmp, "saved-retired.db")

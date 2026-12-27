@@ -1524,7 +1524,9 @@ def run_checks(db_path):
     # ── N: specification_extraction_links, a view since migration 183 ────────
     print("\n[N] the view over specification_extraction_roles")
     # Each column read straight from its own home; LEFT JOINs, so a row the view drops is still expected.
-    want = ("SELECT l.specification_id, l.extraction_id, l.role, r.reason, s.created_at, s.created_by_session "
+    # A link added to an answer after it was made carries its own stamps (migration 184); every other has its answer's.
+    want = ("SELECT l.specification_id, l.extraction_id, l.role, r.reason, COALESCE(l.added_at, s.created_at), "
+            "COALESCE(l.added_by_session, s.created_by_session) "
             "FROM specification_extraction_roles l LEFT JOIN specifications s USING (specification_id) "
             "LEFT JOIN exclusion_reasons r USING (reason_id)")
     view = "SELECT * FROM specification_extraction_links"
@@ -1541,23 +1543,29 @@ def run_checks(db_path):
     mem = sqlite3.connect(":memory:")
     conn.backup(mem)
     row = mem.execute(f"{view} WHERE role = 'excluded' LIMIT 1").fetchone()
-    refused, back, row2 = [], None, None
+    refused, got = [], []
     if row:
-        row2 = row[:3] + ("a reason no row holds yet",) + row[4:]
         add = "INSERT INTO specification_extraction_links VALUES (?,?,?,?,?,?)"
-        mem.execute("DELETE FROM specification_extraction_roles WHERE specification_id=? AND extraction_id=?", row[:2])
+        drop = "DELETE FROM specification_extraction_roles WHERE specification_id=? AND extraction_id=?"
+        row2 = row[:3] + ("a reason no row holds yet",) + row[4:]
+        mem.execute(drop, row[:2])
         for i in (4, 5):        # created_at, created_by_session
             try:
-                mem.execute(add, row2[:i] + ("not the specification's",) + row2[i + 1:])
+                mem.execute(add, row2[:i] + (None,) + row2[i + 1:])
             except sqlite3.IntegrityError:
                 refused.append(i)
-        mem.execute(add, row2)
-        back = mem.execute(f"{view} WHERE specification_id=? AND extraction_id=?", row[:2]).fetchone()
+        for sent, stored in ((row2, (None, None)), (row2[:4] + ("added later", "a later session"),
+                                                    ("added later", "a later session"))):
+            mem.execute(drop, row[:2])
+            mem.execute(add, sent)
+            got.append(mem.execute(f"{view} WHERE specification_id=? AND extraction_id=?", row[:2]).fetchone() == sent
+                       and mem.execute("SELECT added_at, added_by_session FROM specification_extraction_roles WHERE "
+                                       "specification_id=? AND extraction_id=?", row[:2]).fetchone() == stored)
     mem.close()
-    record("N02", "an INSERT into the view stores the row, and one naming another created_at or "
-           "created_by_session than the specification's is refused",
-           not row or (refused == [4, 5] and back == row2),
-           f"refused columns {refused}, read back {back}", subject=1 if row else 0)
+    record("N02", "an INSERT into the view stores the row; a missing stamp is refused, and only a stamp that is not the "
+           "specification's is stored on the link",
+           not row or (refused == [4, 5] and got == [True, True]),
+           f"refused columns {refused}, read back {got}", subject=1 if row else 0)
 
     behind = {"exclusion_reasons", "specification_extraction_roles"} - set(dbcore.writable_tables(conn))
     record("N03", "a research batch captures both tables behind the view",

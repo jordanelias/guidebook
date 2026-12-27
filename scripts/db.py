@@ -4144,7 +4144,7 @@ def main():
     # second row and a contest (D-0168), not an overwrite.
     p_amx = sub.add_parser("amend-extraction",
                            help="Change a gradeable field (see --field) on an existing "
-                                "row, with a reason ledgered into notes")
+                                "row; the reason goes on notes, except for a passed reading")
     p_amx.add_argument("--extraction-id", dest="extraction_id", type=int,
                        required=True)
     # No choices=: the amendable set is every live column less the named exclusions (GAP-013), so
@@ -4160,7 +4160,8 @@ def main():
     p_amx_v.add_argument("--value")
     p_amx_v.add_argument("--clear", action="store_true", help=f"empty the field; only {', '.join(_CLEARABLE_SVE)}")
     p_amx.add_argument("--reason", required=True,
-                       help="Why. Appended to notes, never overwriting it.")
+                       help="Why. Appended to notes, never overwriting it; a passed reading "
+                            "(extraction_status verified) writes none.")
     p_amx.add_argument("--session", required=True)
     p_amx.add_argument("--dry-run", action="store_true")
 
@@ -15026,6 +15027,11 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
                         f"or audited against it asserts no absolute value, so "
                         f"figure_role cannot be 'claim'. Leave it 'finding'.")
 
+        # A PASSED SECOND READING WRITES NO SENTENCE (owner 2026-12-27, OD-203). The status and the update stamp say
+        # it, and the reader's report `_read_as_right` demanded names this row; the same line appended to every row read
+        # was copied text.
+        passed = field == "extraction_status" and value == "verified"
+
         if old == value:
             # THE REASON IS STILL RECORDED. This path used to return early and DISCARD
             # --reason, although the flag's own help says it is "Appended to notes, never
@@ -15044,9 +15050,10 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
             conn.execute(
                 "UPDATE source_value_extractions SET notes=?, updated_at=?, "
                 "updated_by_session=? WHERE extraction_id=?",
-                ((row["notes"] or "").rstrip() + marker, stamp, session, extraction_id))
+                (row["notes"] if passed else (row["notes"] or "").rstrip() + marker, stamp, session, extraction_id))
             return {"extraction_id": extraction_id, "field": field, "changed": False,
-                    "reason": "already this value; the reason is recorded on notes",
+                    "reason": "already this value; " + ("the reading is its report's to record" if passed
+                                                        else "the reason is recorded on notes"),
                     "dry_run": dry_run}
 
         if field == "figure_role" and row["figure_role"] == "derived" and value != "derived" \
@@ -15107,8 +15114,8 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         old_disp = "NULL" if old is None else old
         marker = f" || {stamp[:10]} {field} SET {old_disp} -> {'NULL' if value is None else value} ({reason})"
         status, said = _unread(row, [field])
-        new = {field: value, **status, "notes": (row["notes"] or "").rstrip() + marker + said, "updated_at": stamp,
-               "updated_by_session": session}
+        new = {field: value, **status, "updated_at": stamp, "updated_by_session": session,
+               **({} if passed else {"notes": (row["notes"] or "").rstrip() + marker + said})}
         conn.execute("UPDATE source_value_extractions SET " + ", ".join(f"{c}=?" for c in new) + " WHERE extraction_id=?",
                      [*new.values(), extraction_id])
         if field == "figure_role" and value == "derived":

@@ -11092,3 +11092,17 @@ ACTION: (1) The search-pass and admission checks do not hold such a session red.
 SUPERSEDES: references/project-standards.md :: "A batch that searches nothing and admits nothing is red on R1, R9a and R9b by construction"
 [OD-84 was resolved under delegation. Its other clauses stand. A carry-only batch that wrote no row at all still fails.]
 DATE: 2026-12-27 — owner statement, quoted above.
+
+## Owner answer 2026-12-27: OD-203 — stop new copying; the old copies stay
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, in answer to OD-203. Quoted:
+
+> "yes follow your recommendation"
+
+The recommendation he answered: "building only what stops new copying: the compliance check, the two small fixes it needs so normal research runs pass it, and no more rewriting of answers that haven't changed. The old copies would stay."
+
+OD-203 STATUS: ANSWERED BY THE OWNER: yes.
+
+CONDITION: any change to `data/guidebook.db` after this date, and the remaining steps of `workplan/2026-12-27-pruning/DESIGN.md`.
+ACTION: (1) Build the check that goes red when a change copies where it should point. (2) Fix the writers so a normal research run passes it. (3) Do not retire and rewrite an answer that has not changed. (4) Do not convert the tables to remove copies already stored.
+DATE: 2026-12-27 — owner statement, quoted above.

@@ -49,6 +49,10 @@ DB_NAME = "guidebook.db"
 # rather than quietly covering for it. A `None` delegate is a standing
 # exemption justified by `reason` alone.
 EXEMPT = {
+    "scripts/audit/copied_text_audit.py": {
+        "delegates_to": "scripts/dbcore.py",
+        "reason": "resolves the path through dbcore.db_path()",
+    },
     "scripts/assess/assess_cell.py": {
         "delegates_to": None,
         "reason": "requires --db and actively refuses the canonical database; "

@@ -2637,16 +2637,32 @@ REINSTATE_SQL = ("UPDATE specifications SET retired_at=NULL, retired_by_session=
 
 
 def stored_answer(conn, specification_id):
-    """Everything stored of a determination except `_BOOKKEEPING`: its row, its weighing and its links, reasons
-    included. A column added later is compared without being named here."""
+    """Everything stored of a determination except `_BOOKKEEPING` and the derivation_sha (a fingerprint of the links,
+    which are compared themselves): its row, its weighing and its links, reasons included. A column added later is
+    compared without being named here."""
     def rows(table, key, value):
-        cols = [r[1] for r in conn.execute(f"PRAGMA table_info({table})") if r[1] not in _BOOKKEEPING]
+        cols = [r[1] for r in conn.execute(f"PRAGMA table_info({table})")
+                if r[1] not in _BOOKKEEPING and r[1] != "derivation_sha"]
         return sorted(conn.execute(f"SELECT {', '.join(cols)} FROM {table} WHERE {key} IS ?", (value,)).fetchall(), key=repr)
     conv = conn.execute("SELECT convergence_id FROM specifications WHERE specification_id=?",
                         (specification_id,)).fetchone()[0]
     return ([rows(t, "specification_id", specification_id)
              for t in ("specifications", "specification_source_links", "specification_extraction_links")]
             + [rows(t, "convergence_id", conv) for t in ("convergence_assessment", "convergence_sources")])
+
+
+def only_added(old, new):
+    """The links `new` has beyond `old` (both from `stored_answer`), as (figure links, weighed sources), when that is
+    all that differs: the same determination row, governing sources and weighing, and every old link unchanged.
+    None when anything else differs."""
+    if old[0] != new[0] or old[1] != new[1] or old[3] != new[3]:
+        return None
+    extra = []
+    for before, after in ((old[2], new[2]), (old[4], new[4])):
+        if Counter(before) - Counter(after):
+            return None
+        extra.append(sorted((Counter(after) - Counter(before)).elements(), key=repr))
+    return tuple(extra)
 
 
 def retirement_saved(specification_id):
@@ -3065,24 +3081,41 @@ def main():
                              f"VALUES (" + ", ".join(q(v) for v in _xlink) + ");")
 
         # THE SAME ANSWER IS NOT WRITTEN TWICE. A session retires a cell's answer to correct a figure the answer locks,
-        # and often the answer comes back the same. When this session retired the row, nothing has replaced it and
-        # nothing stored differs, the copy (one link row per figure of the parameter) is undone and the row stands
-        # again. A row retired by another session, or whose retirement is already saved, is history and stays retired.
-        kept = bool(_retired and _retired[0][1] is None and _retired[0][2] == SESSION
-                    and not retirement_saved(_retired[0][0])
-                    and stored_answer(conn, _retired[0][0]) == stored_answer(conn, specification_id))
+        # or because figures arrived since, and often the answer comes back the same. When this session retired the row
+        # and nothing has replaced it, the copy (one link row per figure of the parameter) is undone, the row stands
+        # again and only the links it did not have are added, under this session's stamp (OD-203). A row retired by
+        # another session, or whose retirement is already saved, is history and stays retired.
+        added = None
+        if _retired and _retired[0][1] is None and _retired[0][2] == SESSION and not retirement_saved(_retired[0][0]):
+            added = only_added(stored_answer(conn, _retired[0][0]), stored_answer(conn, specification_id))
+        kept = added is not None
         if kept:
             conn.execute("ROLLBACK TO determination")
             del sql_lines[_mark:]
             specification_id = _retired[0][0]
             this_conv = conn.execute("SELECT convergence_id FROM specifications WHERE specification_id=?",
                                      (specification_id,)).fetchone()[0]
-            _vals = (STAMP, SESSION, specification_id)
-            conn.execute(REINSTATE_SQL, _vals)
-            _it = iter(q(v) for v in _vals)
-            sql_lines.append(re.sub(r"\?", lambda _m: next(_it), REINSTATE_SQL) + ";")
-            print(f"KEPT: nothing stored differs from specification {specification_id}, which this session retired; it "
-                  f"stands again and no new row is written.")
+
+            def _write(statement, values):
+                conn.execute(statement, values)
+                _it = iter(q(v) for v in values)        # one pass over the template: a `?` inside a value is data
+                sql_lines.append(re.sub(r"\?", lambda _m: next(_it), statement) + ";")
+
+            _write(REINSTATE_SQL, (STAMP, SESSION, specification_id))
+            _links, _sources = added
+            if conn.execute("SELECT derivation_sha FROM specifications WHERE specification_id=?",
+                            (specification_id,)).fetchone()[0] != det["derivation_sha"]:
+                _write("UPDATE specifications SET derivation_sha=? WHERE specification_id=?",
+                       (det["derivation_sha"], specification_id))
+            for _extraction, _role, _why in _links:
+                _write("INSERT INTO specification_extraction_links (specification_id, extraction_id, role, "
+                       "exclusion_reason, created_at, created_by_session) VALUES (?,?,?,?,?,?)",
+                       (specification_id, _extraction, _role, _why, STAMP, SESSION))
+            for _ref, _role in _sources:
+                _write("INSERT INTO convergence_sources (convergence_id, ref_id, role, created_at, "
+                       "created_by_session) VALUES (?,?,?,?,?)", (this_conv, _ref, _role, STAMP, SESSION))
+            print(f"KEPT: specification {specification_id}, which this session retired, gives the same answer and stands "
+                  f"again; no new row is written, {len(_links)} figure link(s) and {len(_sources)} weighed source(s) added.")
 
         report.append({k: det[k] for k in
                        ("value_min", "value_max", "value_unit", "value_note",
