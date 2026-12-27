@@ -1,0 +1,547 @@
+{
+"s1847": {
+"table": "source_value_extractions",
+"extraction_id": 1847,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"dry_run": false
+},
+"s1848": {
+"table": "source_value_extractions",
+"extraction_id": 1848,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; only where the change of height stays within 100 cm"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; only where the change of height stays within 100 cm"
+},
+"dry_run": false
+},
+"s1849": {
+"table": "source_value_extractions",
+"extraction_id": 1849,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; only where the change of height stays within 100 cm"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; only where the change of height stays within 100 cm"
+},
+"dry_run": false
+},
+"s1850": {
+"table": "source_value_extractions",
+"extraction_id": 1850,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at slopes of 1:12 and 1:10"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at slopes of 1:12 and 1:10"
+},
+"dry_run": false
+},
+"s1851": {
+"table": "source_value_extractions",
+"extraction_id": 1851,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"dry_run": false
+},
+"s1852": {
+"table": "source_value_extractions",
+"extraction_id": 1852,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; the longest way without a rest at which the slopes 1:20 and 1:15 were found alike; by chart 3.1.2-3 one of the two who drove an all-round manual chair themselves gave up after about 20 m at 1:15"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; the longest way without a rest at which the slopes 1:20 and 1:15 were found alike; by chart 3.1.2-3 one of the two who drove an all-round manual chair themselves gave up after about 20 m at 1:15; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s1853": {
+"table": "source_value_extractions",
+"extraction_id": 1853,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; the way between rests at a slope of 1:10"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; the way between rests at a slope of 1:10"
+},
+"dry_run": false
+},
+"s1854": {
+"table": "source_value_extractions",
+"extraction_id": 1854,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:20, for 24 m without a rest"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:20, for 24 m without a rest; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s1855": {
+"table": "source_value_extractions",
+"extraction_id": 1855,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:15, for 24 m without a rest"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:15, for 24 m without a rest; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s1857": {
+"table": "source_value_extractions",
+"extraction_id": 1857,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"dry_run": false
+},
+"s1858": {
+"table": "source_value_extractions",
+"extraction_id": 1858,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"dry_run": false
+},
+"s1859": {
+"table": "source_value_extractions",
+"extraction_id": 1859,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"dry_run": false
+},
+"s1860": {
+"table": "source_value_extractions",
+"extraction_id": 1860,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair"
+},
+"dry_run": false
+},
+"s1861": {
+"table": "source_value_extractions",
+"extraction_id": 1861,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; the summary table counts 3 of 21 who found it considerably heavy at 1:10 and 5 of 21 considerably or too heavy at 1:8.57"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; the summary table counts 3 of 21 who found it considerably heavy at 1:10 and 5 of 21 considerably or too heavy at 1:8.57"
+},
+"dry_run": false
+},
+"s1862": {
+"table": "source_value_extractions",
+"extraction_id": 1862,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:8.57"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:8.57"
+},
+"dry_run": false
+},
+"s1863": {
+"table": "source_value_extractions",
+"extraction_id": 1863,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; what everyone tested managed at slopes of 1:20 to 1:10"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; what everyone tested managed at slopes of 1:20 to 1:10"
+},
+"dry_run": false
+},
+"s1864": {
+"table": "source_value_extractions",
+"extraction_id": 1864,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; all manual chairs carried a wheel against tipping; on the slippery short ramp two people did report great risk"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; all manual chairs carried a wheel against tipping; on the slippery short ramp two people did report great risk"
+},
+"dry_run": false
+},
+"s1865": {
+"table": "source_value_extractions",
+"extraction_id": 1865,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; speed of five users of active manual chairs"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; speed of five users of active manual chairs"
+},
+"dry_run": false
+},
+"s1949": {
+"table": "source_value_extractions",
+"extraction_id": 1949,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:10; a user of an all-round manual chair, who had bad blisters on one hand and a chair not balanced for them, because their own had a puncture"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:10; a user of an all-round manual chair, who had bad blisters on one hand and a chair not balanced for them, because their own had a puncture"
+},
+"dry_run": false
+},
+"s1950": {
+"table": "source_value_extractions",
+"extraction_id": 1950,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:10; with the one who gave up after 10 m, 7 of 21 did not go the whole 60 m; the 14 include the five chairs pushed by staff without disabilities"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:10; with the one who gave up after 10 m, 7 of 21 did not go the whole 60 m; the 14 include the five chairs pushed by staff without disabilities; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s1951": {
+"table": "source_value_extractions",
+"extraction_id": 1951,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:20; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:20; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s1952": {
+"table": "source_value_extractions",
+"extraction_id": 1952,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:15; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:15; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s1953": {
+"table": "source_value_extractions",
+"extraction_id": 1953,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:12; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:12; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s1954": {
+"table": "source_value_extractions",
+"extraction_id": 1954,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:10; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:10; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s1955": {
+"table": "source_value_extractions",
+"extraction_id": 1955,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:8.57, which one of the rollator users chose not to try; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:8.57, which one of the rollator users chose not to try; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s1956": {
+"table": "source_value_extractions",
+"extraction_id": 1956,
+"was": {
+"setting": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at which slope is not told"
+},
+"now": {
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at which slope is not told"
+},
+"dry_run": false
+},
+"s9963": {
+"table": "source_value_extractions",
+"extraction_id": 9963,
+"was": {
+"setting": "ramp 12 m long outdoors in Norway, set at five slopes from 1:20 to 1:8.57; mean speed after 60 metres, of those who finished only; the authors warn against reading much into the means, because those who did not finish are left out; nine people with a rollator, elderly and with considerable impairments, and helpers pushing a wheelchair; people who push their own wheelchair went slower the steeper it was"
+},
+"now": {
+"setting": "laboratory ramp indoors in Norway, 12 m long, meant to stand for a slope outdoors, set at five slopes from 1:20 to 1:8.57; mean speed after 60 metres, of those who finished only; the authors warn against reading much into the means, because those who did not finish are left out; nine people with a rollator, elderly and with considerable impairments, and helpers pushing a wheelchair; people who push their own wheelchair went slower the steeper it was; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"s9964": {
+"table": "source_value_extractions",
+"extraction_id": 9964,
+"was": {
+"setting": "ramp 12 m long outdoors in Norway, set at five slopes from 1:20 to 1:8.57; mean speed after 60 metres, of those who finished only; the authors warn against reading much into the means, because those who did not finish are left out; people who push their own wheelchair; with a rollator, or with a helper pushing, the slope made little difference"
+},
+"now": {
+"setting": "laboratory ramp indoors in Norway, 12 m long, meant to stand for a slope outdoors, set at five slopes from 1:20 to 1:8.57; mean speed after 60 metres, of those who finished only; the authors warn against reading much into the means, because those who did not finish are left out; people who push their own wheelchair; with a rollator, or with a helper pushing, the slope made little difference; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+},
+"dry_run": false
+},
+"c1863": {
+"extraction_id": 1863,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"x116": {
+"link_id": 103,
+"extraction_id": 116,
+"retired": true,
+"dry_run": false
+},
+"n116MOB": {
+"link_id": 39726,
+"extraction_id": 116,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"n116d465": {
+"link_id": 39727,
+"extraction_id": 116,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"n116d450": {
+"link_id": 39728,
+"extraction_id": 116,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"n116A-EFFORT": {
+"link_id": 39729,
+"extraction_id": 116,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x9454BLIND": {
+"link_id": 39658,
+"extraction_id": 9454,
+"retired": true,
+"dry_run": false
+},
+"m9454BLIND": {
+"link_id": 39730,
+"extraction_id": 9454,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"x9454b210": {
+"link_id": 39659,
+"extraction_id": 9454,
+"retired": true,
+"dry_run": false
+},
+"m9454b210": {
+"link_id": 39731,
+"extraction_id": 9454,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"x9454A-NOSIGHT": {
+"link_id": 39660,
+"extraction_id": 9454,
+"retired": true,
+"dry_run": false
+},
+"m9454A-NOSIGHT": {
+"link_id": 39732,
+"extraction_id": 9454,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"de3": {
+"extraction_id": 11518,
+"ref_id": "REF-01040",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39733,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39734,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39735,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 39736,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"de3.en": {
+"translation_id": 7015,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g34": {
+"gate_id": 34,
+"parameter_id": 66,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gn34": {
+"gate_id": 68,
+"parameter_id": 66,
+"identity_code": null,
+"icf_code": "d450",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+}
+}

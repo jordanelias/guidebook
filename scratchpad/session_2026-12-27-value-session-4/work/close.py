@@ -1,0 +1,6 @@
+from lib import *
+r = Run("close_ids"); M = "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql"
+for f in (*range(1336, 1344), 1346, 1347, 1348, 1349): r(f"f{f}", "dispose-adversarial-finding", "--finding-id", f, "--disposition", "REPAIRED", "--ref", M)
+r("f1344", "dispose-adversarial-finding", "--finding-id", 1344, "--disposition", "REJECTED", "--reason", "The edges do not run to a slope figure, the shape GAP-119 is about, but to the guide's own sentence that the shorter lengths hold only where 5 percent cannot be had. Without them half a metre would be shown as the answer for every ramp. The gap had not been named; it names the three edges now, and they follow if its question is ruled otherwise. The Brussels rows give no answer")
+r("f1345", "dispose-adversarial-finding", "--finding-id", 1345, "--disposition", "REJECTED", "--reason", "The note counts only figures that could take the answer: 7521 holds under a condition and 8215 is from an unreviewed source, so neither can, and 4316 and 2751 are conditioned too. The text beside the answer names the Finnish and the English figure")
+r("close", "close-adversarial-pass", "--pass-id", 66); r("load", "load-issues", "--folder", f"scratchpad/{S}"); r.end()

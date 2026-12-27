@@ -1,0 +1,125 @@
+{
+"f1336": {
+"finding_id": 1336,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1337": {
+"finding_id": 1337,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1338": {
+"finding_id": 1338,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1339": {
+"finding_id": 1339,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1340": {
+"finding_id": 1340,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1341": {
+"finding_id": 1341,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1342": {
+"finding_id": 1342,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1343": {
+"finding_id": 1343,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1346": {
+"finding_id": 1346,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1347": {
+"finding_id": 1347,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1348": {
+"finding_id": 1348,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1349": {
+"finding_id": 1349,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227013158_2026-12-27-value-session-4.sql",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1344": {
+"finding_id": 1344,
+"disposition": "REJECTED",
+"disposition_ref": "The edges do not run to a slope figure, the shape GAP-119 is about, but to the guide's own sentence that the shorter lengths hold only where 5 percent cannot be had. Without them half a metre would be shown as the answer for every ramp. The gap had not been named; it names the three edges now, and they follow if its question is ruled otherwise. The Brussels rows give no answer",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"f1345": {
+"finding_id": 1345,
+"disposition": "REJECTED",
+"disposition_ref": "The note counts only figures that could take the answer: 7521 holds under a condition and 8215 is from an unreviewed source, so neither can, and 4316 and 2751 are conditioned too. The text beside the answer names the Finnish and the English figure",
+"disposed_by_session": "session_2026-12-27-value-session-4",
+"disposed_at": "2026-12-27 01:32"
+},
+"close": {
+"pass_id": 66,
+"closed_at": "2026-12-27 01:32",
+"findings": 18,
+"unresolved": {},
+"database_only": {}
+},
+"load": {
+"session": "session_2026-12-27-value-session-4",
+"occurrences_added": 17,
+"gaps_opened": [
+"GAP-1387",
+"GAP-1388",
+"GAP-1389",
+"GAP-1390"
+],
+"handfixes_added": 0,
+"read": {
+"refusals": 14,
+"issues": 3,
+"spot_repairs": 0
+},
+"problems": [],
+"dry_run": false
+}
+}

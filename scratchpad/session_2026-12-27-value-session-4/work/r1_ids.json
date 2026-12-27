@@ -1,0 +1,987 @@
+{
+"rs421": {
+"specification_id": 421,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs422": {
+"specification_id": 422,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs423": {
+"specification_id": 423,
+"parameter_id": 3,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs424": {
+"specification_id": 424,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs425": {
+"specification_id": 425,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs426": {
+"specification_id": 426,
+"parameter_id": 11,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs427": {
+"specification_id": 427,
+"parameter_id": 11,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs428": {
+"specification_id": 428,
+"parameter_id": 11,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs429": {
+"specification_id": 429,
+"parameter_id": 11,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs430": {
+"specification_id": 430,
+"parameter_id": 11,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs431": {
+"specification_id": 431,
+"parameter_id": 12,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs432": {
+"specification_id": 432,
+"parameter_id": 12,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs433": {
+"specification_id": 433,
+"parameter_id": 12,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs434": {
+"specification_id": 434,
+"parameter_id": 12,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs438": {
+"specification_id": 438,
+"parameter_id": 70,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs439": {
+"specification_id": 439,
+"parameter_id": 70,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs440": {
+"specification_id": 440,
+"parameter_id": 70,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs441": {
+"specification_id": 441,
+"parameter_id": 70,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs442": {
+"specification_id": 442,
+"parameter_id": 70,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs443": {
+"specification_id": 443,
+"parameter_id": 70,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs444": {
+"specification_id": 444,
+"parameter_id": 71,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs445": {
+"specification_id": 445,
+"parameter_id": 71,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs446": {
+"specification_id": 446,
+"parameter_id": 71,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs447": {
+"specification_id": 447,
+"parameter_id": 71,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs448": {
+"specification_id": 448,
+"parameter_id": 71,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs449": {
+"specification_id": 449,
+"parameter_id": 71,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"w242": {
+"relation_id": 1604,
+"withdrawn": true,
+"dry_run": false
+},
+"j242": {
+"relation_id": 1606,
+"from_extraction_id": 242,
+"relation": "same_case_as",
+"dry_run": false
+},
+"w11116": {
+"relation_id": 1605,
+"withdrawn": true,
+"dry_run": false
+},
+"x39651": {
+"link_id": 39651,
+"extraction_id": 8759,
+"retired": true,
+"dry_run": false
+},
+"x39655": {
+"link_id": 39655,
+"extraction_id": 8759,
+"retired": true,
+"dry_run": false
+},
+"x39650": {
+"link_id": 39650,
+"extraction_id": 10368,
+"retired": true,
+"dry_run": false
+},
+"x39654": {
+"link_id": 39654,
+"extraction_id": 10368,
+"retired": true,
+"dry_run": false
+},
+"b34007": {
+"table": "extraction_lens_links",
+"link_id": 34007,
+"was": {
+"basis_reason": "The Norwegian tests of wheelchairs on a slope outdoors found it harder the steeper it was"
+},
+"now": {
+"basis_reason": "The Norwegian test of wheelchairs on a ramp set up indoors, meant to stand for slopes outdoors, found it harder the steeper it was"
+},
+"dry_run": false
+},
+"b34008": {
+"table": "extraction_lens_links",
+"link_id": 34008,
+"was": {
+"basis_reason": "The Norwegian tests of wheelchairs on a slope outdoors found it harder the steeper it was"
+},
+"now": {
+"basis_reason": "The Norwegian test of wheelchairs on a ramp set up indoors, meant to stand for slopes outdoors, found it harder the steeper it was"
+},
+"dry_run": false
+},
+"b33999": {
+"table": "extraction_lens_links",
+"link_id": 33999,
+"was": {
+"basis_reason": "The Norwegian tests of wheelchairs on a slope outdoors found it harder the steeper it was"
+},
+"now": {
+"basis_reason": "The Norwegian test of wheelchairs on a ramp set up indoors, meant to stand for slopes outdoors, found it harder the steeper it was"
+},
+"dry_run": false
+},
+"b34009": {
+"table": "extraction_lens_links",
+"link_id": 34009,
+"was": {
+"basis_reason": "The Norwegian tests of wheelchairs on a slope outdoors found it harder the steeper it was"
+},
+"now": {
+"basis_reason": "The Norwegian test of wheelchairs on a ramp set up indoors, meant to stand for slopes outdoors, found it harder the steeper it was"
+},
+"dry_run": false
+},
+"b39571": {
+"table": "extraction_lens_links",
+"link_id": 39571,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39572": {
+"table": "extraction_lens_links",
+"link_id": 39572,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39573": {
+"table": "extraction_lens_links",
+"link_id": 39573,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39574": {
+"table": "extraction_lens_links",
+"link_id": 39574,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39575": {
+"table": "extraction_lens_links",
+"link_id": 39575,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39576": {
+"table": "extraction_lens_links",
+"link_id": 39576,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39577": {
+"table": "extraction_lens_links",
+"link_id": 39577,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39578": {
+"table": "extraction_lens_links",
+"link_id": 39578,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39579": {
+"table": "extraction_lens_links",
+"link_id": 39579,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39580": {
+"table": "extraction_lens_links",
+"link_id": 39580,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39581": {
+"table": "extraction_lens_links",
+"link_id": 39581,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39582": {
+"table": "extraction_lens_links",
+"link_id": 39582,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39583": {
+"table": "extraction_lens_links",
+"link_id": 39583,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39584": {
+"table": "extraction_lens_links",
+"link_id": 39584,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39585": {
+"table": "extraction_lens_links",
+"link_id": 39585,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39586": {
+"table": "extraction_lens_links",
+"link_id": 39586,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39587": {
+"table": "extraction_lens_links",
+"link_id": 39587,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39588": {
+"table": "extraction_lens_links",
+"link_id": 39588,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39589": {
+"table": "extraction_lens_links",
+"link_id": 39589,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39590": {
+"table": "extraction_lens_links",
+"link_id": 39590,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"b39591": {
+"table": "extraction_lens_links",
+"link_id": 39591,
+"was": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet"
+},
+"now": {
+"basis_reason": "The regulation names no group. The autistic adults asked in REF-01140 were troubled most often by noise and light, and spoke for control over what the senses meet; that study asked 42 adults in Québec about their homes and neighbourhoods, not about streets, transport or museums"
+},
+"dry_run": false
+},
+"no6": {
+"extraction_id": 11519,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39761,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39762,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39763,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 39764,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "på lengre strekk enn 6 meter selv om man ikke har hvileareal",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"no6.en": {
+"translation_id": 7016,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"no5": {
+"extraction_id": 11520,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39765,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39766,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39767,
+"lens": "icf_code",
+"code": "d450"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Det har lite med om kjørestrekket er 5 \nmeter for hvert hvileareal eller om det er 10 meter",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"no5.en": {
+"translation_id": 7017,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"gr69": {
+"gate_id": 69,
+"parameter_id": 11,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr70": {
+"gate_id": 70,
+"parameter_id": 11,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr71": {
+"gate_id": 71,
+"parameter_id": 11,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr72": {
+"gate_id": 72,
+"parameter_id": 11,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr73": {
+"gate_id": 73,
+"parameter_id": 11,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr74": {
+"gate_id": 74,
+"parameter_id": 12,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr75": {
+"gate_id": 75,
+"parameter_id": 12,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr76": {
+"gate_id": 76,
+"parameter_id": 70,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr77": {
+"gate_id": 77,
+"parameter_id": 70,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr78": {
+"gate_id": 78,
+"parameter_id": 70,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr79": {
+"gate_id": 79,
+"parameter_id": 70,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr81": {
+"gate_id": 81,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr82": {
+"gate_id": 82,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr83": {
+"gate_id": 83,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr84": {
+"gate_id": 84,
+"parameter_id": 71,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gr25": {
+"gate_id": 25,
+"parameter_id": 3,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gn25": {
+"gate_id": 85,
+"parameter_id": 3,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"gr26": {
+"gate_id": 26,
+"parameter_id": 3,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-27-value-session-4",
+"dry_run": false
+},
+"gn26": {
+"gate_id": 86,
+"parameter_id": 3,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-EFFORT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q11.0": {
+"gate_id": 87,
+"parameter_id": 11,
+"identity_code": "BLIND",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q11.1": {
+"gate_id": 88,
+"parameter_id": 11,
+"identity_code": null,
+"icf_code": "b210",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q11.2": {
+"gate_id": 89,
+"parameter_id": 11,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q11t.0": {
+"gate_id": 90,
+"parameter_id": 11,
+"identity_code": "TALL",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q12.0": {
+"gate_id": 91,
+"parameter_id": 12,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-EFFORT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q12w.0": {
+"gate_id": 92,
+"parameter_id": 12,
+"identity_code": null,
+"icf_code": "d450",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q70.0": {
+"gate_id": 93,
+"parameter_id": 70,
+"identity_code": "MOB",
+"icf_code": "d450",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q70b.0": {
+"gate_id": 94,
+"parameter_id": 70,
+"identity_code": "BLIND",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q70b.1": {
+"gate_id": 95,
+"parameter_id": 70,
+"identity_code": null,
+"icf_code": "b210",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q70b.2": {
+"gate_id": 96,
+"parameter_id": 70,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q71.0": {
+"gate_id": 97,
+"parameter_id": 71,
+"identity_code": "MOB",
+"icf_code": "d450",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q71b.0": {
+"gate_id": 98,
+"parameter_id": 71,
+"identity_code": "BLIND",
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q71b.1": {
+"gate_id": 99,
+"parameter_id": 71,
+"identity_code": null,
+"icf_code": "b210",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q71b.2": {
+"gate_id": 100,
+"parameter_id": 71,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"f12": {
+"table": "gaps",
+"gap_id": "GAP-1379",
+"was": {
+"description": "How far a person who walks with difficulty can go up a ramp before a rest is needed is not known. In the one test held nine elderly people with a rollator were among 21 people who all went at least 10 m; which of them gave up after that is not told apart. Owed: a test with people who walk with a stick, crutches or a rollator, or without an aid."
+},
+"now": {
+"description": "How far a person who walks with difficulty can go up a ramp before a rest is needed is not known. Two tests with people who walk are held. An American one of 1979 found that 65 of 67 disabled people without a wheelchair went 9 to 12 m up at 1:12 (REF-01005, table 11 B; no row holds it) and says that some may have difficulty with steep ramps (extraction 55). In the Norwegian one nine elderly people with a rollator were among 21 people who all went at least 10 m; which of them gave up after that is not told apart. Owed: a test with people who walk with a stick, crutches or a rollator, or without an aid."
+},
+"dry_run": false
+},
+"f71": {
+"table": "gaps",
+"gap_id": "GAP-1382",
+"was": {
+"description": "Why a step should not be lower than 100, 125 or 150 mm, as several rules and guides ask, no source held says; it may be that a very low step is overlooked. Owed: a study of low steps with people who walk with difficulty and with people who see little."
+},
+"now": {
+"description": "Why a step should not be lower than 100, 125 or 150 mm, as several rules and guides ask, no source held says; it may be that a very low step is overlooked. Two sources warn of that for low obstacles and a shallow kerb, not for stairs (extractions 1051 and 7412). Owed: a study of low steps with people who walk with difficulty and with people who see little."
+},
+"dry_run": false
+},
+"gE": {
+"gap_id": "GAP-1383",
+"dry_run": false
+},
+"gA": {
+"gap_id": "GAP-1384",
+"dry_run": false
+},
+"n119": {
+"table": "gaps",
+"gap_id": "GAP-119",
+"was": {
+"description": "Five live condition edges run from a parameter-12 claim to a parameter-3 claim, making the parameter-12 row a branch and leaving its parameter-3 partner in the headline; the data repair needs an owner || CORRECTED 2026-12-04: Adjudication of 2026-12-04: the hold on REF-00992 Table 1's rise rows is not applied consistently (extractions 232 and 233 are live, as are Irish rows of the same shape), and REF-01032 (PT) has the same shape and is held here. Extractions 237 and 238 (REF-01032) were retired as the ramp's level difference; clause 2.5.5 of that decree ties the 0.6 m to the flight, so the retirement rests on a reading the clause contradicts. The ruling that decides Table 1 decides these. || CORRECTED 2026-12-04: CORRECTION of the 2026-12-04 note above, after an Opus-class read: the Table 1 hold did not apply to rows 232 and 233, which were written (2026-11-28 03:38) before OD-126 set the hold; they are verbatim figures from the source's Maximum rise column and stay live, so the hold is not inconsistent, and the Irish rows 229 to 231 likewise. The real hazard is that rows 229 to 233 carry no condition_on edges, so under lower_is_better the 166 mm row would be read as an unconditional ceiling; OD-127 bars parameter 13 convergence and specification meanwhile. The shape of the edge is the owner's. When it is answered: relate-extraction --from 232 --relation condition_on --to-extraction <the going or gradient row> --stated named --quote '5m 1:15 333mm' (and the same for 233, 230 and 231). The retirement of rows 237 and 238 (REF-01032) is withdrawn as a reading: clause 2.5.5 ties item 2.5.1 to each flight. No verb un-retires a row; the figures (and item 2.5.2's two rows, with a setting) are refiled with add-extraction once this gap is answered. || CORRECTED 2026-12-04: OWED-ITEMS RULING of 2026-12-04 (Opus-class read). REF-01032 refile HELD, not for want of a reading but of a writer: add-extraction requires --relation, and 'none' states the figure is absolute, which is false for every item of 2.5.1 and 2.5.2 (each is one coordinate of a triple of slope, level difference and horizontal projection); any real edge presupposes the answer to this gap. The reading stands (2.5.5 ties each item to cada lanco, so the desnivel is the rise of one flight). Four rows are specified in scratchpad/session_2026-12-02-ccr-ca753641-j4c63c/adjudication-p13-owed.md section 3 (2.5.1(1) 0.6 m, 2.5.1(2) 0.4 m, 2.5.2(1) 0.2 m, 2.5.2(2) 0.1 m, all <=, claim texts verbatim from the PT source) for when this is answered; a targeted parameter 13 scan of items 2.5.1, 2.5.2 and 2.5.5 is to be recorded first, and 2.5.2(1)'s 10% gradient has no parameter 3 row. RECOMMENDATION (owner's to rule; not applied): each rise row of Table 1 and its Irish counterpart is condition_on the gradient of the same table row, the shape of the existing parameter 12 to parameter 3 edges: from 232 to 125 ('5m 1:15 333mm'), 233 to 26 ('2m 1:12 166mm'), 229 to 81, 230 to 126, 231 to 127; row 228 (para 1.26(c), no flight with a rise over 500 mm) stays absolute. Reasons: PT indexes its situations by inclinacao; UK 1.26(b) binds gradient and going jointly. Rows 236 (SE) and 250 (FI) may share the shape [UNVERIFIED]. If the owner rules the existing 12-to-3 edges wrong, these follow that ruling (the alternative target is the going rows 130 to 134). The count of existing 12-to-3 edges in the note of 2026-12-04 ('five') is stale; derive it: select count(*) from extraction_relations er join source_value_extractions a on a.extraction_id=er.from_extraction_id join source_value_extractions b on b.extraction_id=er.to_extraction_id where a.parameter_id=12 and b.parameter_id=3. || CORRECTED 2026-12-07: D-01 decided by Opus-class writer under the pipeline protocol: classified OWNER-RESERVED (class B), not decided. The length-cap question of GAP-394 (is a length cap tied to a steeper gradient a parameter 3 row conditioned on length, or a parameter 12 row conditioned on gradient) is this gap's question, as GAP-394 itself says. Finding for the owner: session_2026-12-06-ccr-806a116d-ef0v1t wrote the opposite shape to the older edges while this gap was open. Edges 64-72 and 76-79 run from a parameter 3 row to a parameter 12 (or 13) row (e.g. 322 '8 %' condition_on 324 '2 m'; 327 '10 %' condition_on 329 '2 m'), whereas edges 43-59 run from parameter 12 to parameter 3 (e.g. 131 '2 m' condition_on 26 '1:12'). In the new shape the parameter 12 cap rows (259, 261, 262, 283, 285, 287, 300, 301, 324, 325, 329, 330) carry no outgoing edge, so under lower_is_better a 2 m or 0.5 m cap reads as an unconditional ceiling on the run: the hazard this gap names for rows 229-233. Edge 73 (294 rise condition_on 303 gradient) follows the older shape. Nothing repaired: the shape is the owner's (OD-126 'the edge shape is the owner's open question'). Two further per-flight rise figures wait on this answer (D-04): GB 55019-2021 2.3.1(1) 150 mm (REF-01042, partner row 338) and D.M. 236/1989 8.2.1 15 cm (REF-01039, partner row 339). Owner question Q1 in scratchpad/session_2026-12-06-ccr-806a116d-ef0v1t/owner-questions.md."
+},
+"now": {
+"description": "Five live condition edges run from a parameter-12 claim to a parameter-3 claim, making the parameter-12 row a branch and leaving its parameter-3 partner in the headline; the data repair needs an owner || CORRECTED 2026-12-04: Adjudication of 2026-12-04: the hold on REF-00992 Table 1's rise rows is not applied consistently (extractions 232 and 233 are live, as are Irish rows of the same shape), and REF-01032 (PT) has the same shape and is held here. Extractions 237 and 238 (REF-01032) were retired as the ramp's level difference; clause 2.5.5 of that decree ties the 0.6 m to the flight, so the retirement rests on a reading the clause contradicts. The ruling that decides Table 1 decides these. || CORRECTED 2026-12-04: CORRECTION of the 2026-12-04 note above, after an Opus-class read: the Table 1 hold did not apply to rows 232 and 233, which were written (2026-11-28 03:38) before OD-126 set the hold; they are verbatim figures from the source's Maximum rise column and stay live, so the hold is not inconsistent, and the Irish rows 229 to 231 likewise. The real hazard is that rows 229 to 233 carry no condition_on edges, so under lower_is_better the 166 mm row would be read as an unconditional ceiling; OD-127 bars parameter 13 convergence and specification meanwhile. The shape of the edge is the owner's. When it is answered: relate-extraction --from 232 --relation condition_on --to-extraction <the going or gradient row> --stated named --quote '5m 1:15 333mm' (and the same for 233, 230 and 231). The retirement of rows 237 and 238 (REF-01032) is withdrawn as a reading: clause 2.5.5 ties item 2.5.1 to each flight. No verb un-retires a row; the figures (and item 2.5.2's two rows, with a setting) are refiled with add-extraction once this gap is answered. || CORRECTED 2026-12-04: OWED-ITEMS RULING of 2026-12-04 (Opus-class read). REF-01032 refile HELD, not for want of a reading but of a writer: add-extraction requires --relation, and 'none' states the figure is absolute, which is false for every item of 2.5.1 and 2.5.2 (each is one coordinate of a triple of slope, level difference and horizontal projection); any real edge presupposes the answer to this gap. The reading stands (2.5.5 ties each item to cada lanco, so the desnivel is the rise of one flight). Four rows are specified in scratchpad/session_2026-12-02-ccr-ca753641-j4c63c/adjudication-p13-owed.md section 3 (2.5.1(1) 0.6 m, 2.5.1(2) 0.4 m, 2.5.2(1) 0.2 m, 2.5.2(2) 0.1 m, all <=, claim texts verbatim from the PT source) for when this is answered; a targeted parameter 13 scan of items 2.5.1, 2.5.2 and 2.5.5 is to be recorded first, and 2.5.2(1)'s 10% gradient has no parameter 3 row. RECOMMENDATION (owner's to rule; not applied): each rise row of Table 1 and its Irish counterpart is condition_on the gradient of the same table row, the shape of the existing parameter 12 to parameter 3 edges: from 232 to 125 ('5m 1:15 333mm'), 233 to 26 ('2m 1:12 166mm'), 229 to 81, 230 to 126, 231 to 127; row 228 (para 1.26(c), no flight with a rise over 500 mm) stays absolute. Reasons: PT indexes its situations by inclinacao; UK 1.26(b) binds gradient and going jointly. Rows 236 (SE) and 250 (FI) may share the shape [UNVERIFIED]. If the owner rules the existing 12-to-3 edges wrong, these follow that ruling (the alternative target is the going rows 130 to 134). The count of existing 12-to-3 edges in the note of 2026-12-04 ('five') is stale; derive it: select count(*) from extraction_relations er join source_value_extractions a on a.extraction_id=er.from_extraction_id join source_value_extractions b on b.extraction_id=er.to_extraction_id where a.parameter_id=12 and b.parameter_id=3. || CORRECTED 2026-12-07: D-01 decided by Opus-class writer under the pipeline protocol: classified OWNER-RESERVED (class B), not decided. The length-cap question of GAP-394 (is a length cap tied to a steeper gradient a parameter 3 row conditioned on length, or a parameter 12 row conditioned on gradient) is this gap's question, as GAP-394 itself says. Finding for the owner: session_2026-12-06-ccr-806a116d-ef0v1t wrote the opposite shape to the older edges while this gap was open. Edges 64-72 and 76-79 run from a parameter 3 row to a parameter 12 (or 13) row (e.g. 322 '8 %' condition_on 324 '2 m'; 327 '10 %' condition_on 329 '2 m'), whereas edges 43-59 run from parameter 12 to parameter 3 (e.g. 131 '2 m' condition_on 26 '1:12'). In the new shape the parameter 12 cap rows (259, 261, 262, 283, 285, 287, 300, 301, 324, 325, 329, 330) carry no outgoing edge, so under lower_is_better a 2 m or 0.5 m cap reads as an unconditional ceiling on the run: the hazard this gap names for rows 229-233. Edge 73 (294 rise condition_on 303 gradient) follows the older shape. Nothing repaired: the shape is the owner's (OD-126 'the edge shape is the owner's open question'). Two further per-flight rise figures wait on this answer (D-04): GB 55019-2021 2.3.1(1) 150 mm (REF-01042, partner row 338) and D.M. 236/1989 8.2.1 15 cm (REF-01039, partner row 339). Owner question Q1 in scratchpad/session_2026-12-06-ccr-806a116d-ef0v1t/owner-questions.md. || NOTE 2026-12-27 (value session 4): three more ramp lengths (9170, 9172, 9174) are now conditioned, not on a slope figure but on the guide's own sentence that they hold only where 5 percent cannot be had (extraction 11512); without it half a metre would be shown as the answer for every ramp. The like rows of the Brussels rules (9297, 9299, 9301) are not conditioned; they give no answer. If the shape is ruled otherwise, these three follow."
+},
+"dry_run": false
+},
+"n1376": {
+"table": "gaps",
+"gap_id": "GAP-1376",
+"was": {
+"description": "scripts/db.py log-mining: The forward mark is set on readings whose own note says that what cites the source was not looked for; REF-01273 and REF-00986 of this run are two. Count: select count(*) from citation_mining where forward=1 and notes like '%not looked for%'. No verb lowers the mark. For a tooling session: refuse the mark without a search, and lower the false ones. || CORRECTED 2026-12-27: The two marks of this run rest on a look-up since (OpenAlex, 2026-12-27; searches of this session). The older ones stand as they were."
+},
+"now": {
+"description": "scripts/db.py log-mining: The forward mark is set on readings whose own note says that what cites the source was not looked for; REF-01273 and REF-00986 of this run are two. Count: select count(*) from citation_mining where forward=1 and notes like '%not looked for%'. No verb lowers the mark. For a tooling session: refuse the mark without a search, and lower the false ones. || CORRECTED 2026-12-27: The two marks of this run rest on a look-up since (OpenAlex, 2026-12-27; searches of this session). The older ones stand as they were. || CORRECTED 2026-12-27 (critic of value session 4): only the mark of REF-00986 rests on a look-up of what cites it. For REF-01273 the search was for words of its title, and whether the works found cite it was not checked; that mark is still not earned."
+},
+"dry_run": false
+},
+"eng": {}
+}

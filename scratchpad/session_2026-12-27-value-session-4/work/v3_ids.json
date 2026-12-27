@@ -1,0 +1,96 @@
+{
+"ir1": {
+"extraction_id": 11516,
+"ref_id": "REF-01018",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39708,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39709,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39710,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a person using or\npushing a wheelchair may not have sufficient strength to travel up the ramp",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1603
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"uk2": {
+"extraction_id": 11517,
+"ref_id": "REF-00992",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39711,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39712,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 39713,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "to be able to stop frequently",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s116": {
+"table": "source_value_extractions",
+"extraction_id": 116,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "ramp of at most 6 % at a workplace, Germany; leaflet of the accident insurers; the leaflet names people who depend on a wheelchair or a rollator; a longer ramp takes landings of at least 150 cm"
+},
+"dry_run": false
+}
+}
