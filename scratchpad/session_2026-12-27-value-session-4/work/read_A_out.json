@@ -1,0 +1,341 @@
+{
+ "packet": "scratchpad/session_2026-12-27-value-session-4/work/read_A.json",
+ "rows": [
+  {
+   "id": 11512,
+   "ok": true
+  },
+  {
+   "id": 11513,
+   "ok": true
+  },
+  {
+   "id": 11514,
+   "ok": true
+  },
+  {
+   "id": 11515,
+   "ok": true
+  },
+  {
+   "id": 11516,
+   "ok": true
+  },
+  {
+   "id": 11517,
+   "ok": true
+  },
+  {
+   "id": 1587,
+   "ok": true
+  },
+  {
+   "id": 242,
+   "ok": true
+  },
+  {
+   "id": 116,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Only MOB is linked, 'carried', with no words from the leaflet. The leaflet itself names 'Menschen, die auf einen Rollstuhl oder Rollator angewiesen sind' (PDF p. 1), and the question text on walking (q12w) leans on it for the rollator.",
+     "correct": "MOB, d465, d450, A-EFFORT on the words 'auf einen Rollstuhl oder Rollator angewiesen'"
+    }
+   ]
+  },
+  {
+   "id": 9168,
+   "ok": true
+  },
+  {
+   "id": 9170,
+   "ok": true
+  },
+  {
+   "id": 9172,
+   "ok": true
+  },
+  {
+   "id": 9174,
+   "ok": true
+  },
+  {
+   "id": 1852,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The test was held indoors: section 2.7, PDF p. 20, 'Testene foregår innendørs i oppvarmede lokaler'; the setting says 'a sloped way outdoors, tried on a ramp', so what was managed reads as managed outdoors, and the question texts repeat it as 'a test outdoors'. Here the sentence draws a claim for ways outdoors from it, so the place of the test is what is missing.",
+     "correct": "laboratory ramp indoors, 12 m long, with a surface of concrete slabs, set at five slopes and meant to stand for a sloped way outdoors; (rest as stored)"
+    },
+    {
+     "field": "setting",
+     "problem": "The distance is a sum of climbs of 12 m: section 2.2 (PDF p. 12) says each person went up the ramp, at once down again, and then started the next climb, at most 5 times. The setting lets 24, 48 or 60 m read as one unbroken slope.",
+     "correct": "add: the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+    }
+   ]
+  },
+  {
+   "id": 1853,
+   "ok": true
+  },
+  {
+   "id": 1863,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The test was held indoors: section 2.7, PDF p. 20, 'Testene foregår innendørs i oppvarmede lokaler'; the setting says 'a sloped way outdoors, tried on a ramp', so what was managed reads as managed outdoors, and the question texts repeat it as 'a test outdoors'.",
+     "correct": "laboratory ramp indoors, 12 m long, with a surface of concrete slabs, set at five slopes and meant to stand for a sloped way outdoors; (rest as stored)"
+    },
+    {
+     "field": "comparator",
+     "problem": "The sentence says 'minst en stigningslengde på 10 meter', at least 10 metres; '=' makes it a plain point.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 1950,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The test was held indoors: section 2.7, PDF p. 20, 'Testene foregår innendørs i oppvarmede lokaler'; the setting says 'a sloped way outdoors, tried on a ramp', so what was managed reads as managed outdoors, and the question texts repeat it as 'a test outdoors'.",
+     "correct": "laboratory ramp indoors, 12 m long, with a surface of concrete slabs, set at five slopes and meant to stand for a sloped way outdoors; (rest as stored)"
+    },
+    {
+     "field": "setting",
+     "problem": "The distance is a sum of climbs of 12 m: section 2.2 (PDF p. 12) says each person went up the ramp, at once down again, and then started the next climb, at most 5 times. The setting lets 24, 48 or 60 m read as one unbroken slope.",
+     "correct": "add: the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+    }
+   ]
+  },
+  {
+   "id": 1951,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The test was held indoors: section 2.7, PDF p. 20, 'Testene foregår innendørs i oppvarmede lokaler'; the setting says 'a sloped way outdoors, tried on a ramp', so what was managed reads as managed outdoors, and the question texts repeat it as 'a test outdoors'.",
+     "correct": "laboratory ramp indoors, 12 m long, with a surface of concrete slabs, set at five slopes and meant to stand for a sloped way outdoors; (rest as stored)"
+    },
+    {
+     "field": "setting",
+     "problem": "The distance is a sum of climbs of 12 m: section 2.2 (PDF p. 12) says each person went up the ramp, at once down again, and then started the next climb, at most 5 times. The setting lets 24, 48 or 60 m read as one unbroken slope.",
+     "correct": "add: the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+    }
+   ]
+  },
+  {
+   "id": 1952,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The test was held indoors: section 2.7, PDF p. 20, 'Testene foregår innendørs i oppvarmede lokaler'; the setting says 'a sloped way outdoors, tried on a ramp', so what was managed reads as managed outdoors, and the question texts repeat it as 'a test outdoors'.",
+     "correct": "laboratory ramp indoors, 12 m long, with a surface of concrete slabs, set at five slopes and meant to stand for a sloped way outdoors; (rest as stored)"
+    },
+    {
+     "field": "setting",
+     "problem": "The distance is a sum of climbs of 12 m: section 2.2 (PDF p. 12) says each person went up the ramp, at once down again, and then started the next climb, at most 5 times. The setting lets 24, 48 or 60 m read as one unbroken slope.",
+     "correct": "add: the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+    }
+   ]
+  },
+  {
+   "id": 1953,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The test was held indoors: section 2.7, PDF p. 20, 'Testene foregår innendørs i oppvarmede lokaler'; the setting says 'a sloped way outdoors, tried on a ramp', so what was managed reads as managed outdoors, and the question texts repeat it as 'a test outdoors'.",
+     "correct": "laboratory ramp indoors, 12 m long, with a surface of concrete slabs, set at five slopes and meant to stand for a sloped way outdoors; (rest as stored)"
+    },
+    {
+     "field": "setting",
+     "problem": "The distance is a sum of climbs of 12 m: section 2.2 (PDF p. 12) says each person went up the ramp, at once down again, and then started the next climb, at most 5 times. The setting lets 24, 48 or 60 m read as one unbroken slope.",
+     "correct": "add: the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+    }
+   ]
+  },
+  {
+   "id": 1954,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The test was held indoors: section 2.7, PDF p. 20, 'Testene foregår innendørs i oppvarmede lokaler'; the setting says 'a sloped way outdoors, tried on a ramp', so what was managed reads as managed outdoors, and the question texts repeat it as 'a test outdoors'.",
+     "correct": "laboratory ramp indoors, 12 m long, with a surface of concrete slabs, set at five slopes and meant to stand for a sloped way outdoors; (rest as stored)"
+    },
+    {
+     "field": "setting",
+     "problem": "The distance is a sum of climbs of 12 m: section 2.2 (PDF p. 12) says each person went up the ramp, at once down again, and then started the next climb, at most 5 times. The setting lets 24, 48 or 60 m read as one unbroken slope.",
+     "correct": "add: the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+    }
+   ]
+  },
+  {
+   "id": 1955,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The test was held indoors: section 2.7, PDF p. 20, 'Testene foregår innendørs i oppvarmede lokaler'; the setting says 'a sloped way outdoors, tried on a ramp', so what was managed reads as managed outdoors, and the question texts repeat it as 'a test outdoors'.",
+     "correct": "laboratory ramp indoors, 12 m long, with a surface of concrete slabs, set at five slopes and meant to stand for a sloped way outdoors; (rest as stored)"
+    },
+    {
+     "field": "setting",
+     "problem": "The distance is a sum of climbs of 12 m: section 2.2 (PDF p. 12) says each person went up the ramp, at once down again, and then started the next climb, at most 5 times. The setting lets 24, 48 or 60 m read as one unbroken slope.",
+     "correct": "add: the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs"
+    }
+   ]
+  },
+  {
+   "id": 8759,
+   "ok": true
+  },
+  {
+   "id": 8813,
+   "ok": true
+  },
+  {
+   "id": 4996,
+   "ok": true
+  },
+  {
+   "id": 8433,
+   "ok": true
+  },
+  {
+   "id": 8486,
+   "ok": true
+  },
+  {
+   "id": 10368,
+   "ok": true
+  },
+  {
+   "id": 5675,
+   "ok": true
+  },
+  {
+   "id": 5676,
+   "ok": true
+  },
+  {
+   "id": 9454,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The words the BLIND, b210 and A-NOSIGHT links stand on, 'frihøjde', are not in the source, which writes 'den fri højde'. The groups themselves are warranted.",
+     "correct": "basis words 'fri højde'"
+    }
+   ]
+  },
+  {
+   "id": 6031,
+   "ok": true
+  },
+  {
+   "id": 6033,
+   "ok": true
+  },
+  {
+   "id": 6036,
+   "ok": true
+  },
+  {
+   "id": 5429,
+   "ok": true
+  },
+  {
+   "id": 8837,
+   "ok": true
+  },
+  {
+   "id": 6679,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "DIN 18040-1:2010-10, 4.2.1 (REF-01040); the same in part 2",
+   "page": 9,
+   "quote": "Sie darf bis zu 6 % betragen, wenn in Abständen von höchstens 10 m Zwischenpodeste mit einem Längsgefälle von höchstens 3 % angeordnet werden.",
+   "what": "Footpath outdoors at up to 6 percent: landings at most 10 m apart. The text q12 states it, and no row holds it."
+  }
+ ],
+ "judgment": [
+  {
+   "which": "direction headroom clearance (11), higher_is_better, REF-00995",
+   "ok": true,
+   "why": "The report to article 12 says the free height is important for tall people and for people with a visual handicap, who must be able to count on enough of it all along their route so as not to strike their heads. No row held for parameter 11 says that more height is worse for anyone."
+  },
+  {
+   "which": "direction landing length (35), higher_is_better, REF-00992",
+   "ok": true,
+   "why": "Paragraph 1.23 says what the reason says, for wheelchair users. One held row sets a limit: 1103 (REF-01139, Quebec, people with a visual impairment) asks for at least 2120 mm between an entrance door and the first step of an outdoor stair, 'sans toutefois être d'une profondeur excessive'. It is about stairs and gives no figure, so it does not turn the direction, but the reason should name it."
+  },
+  {
+   "which": "direction ramp run length (12), lower_is_better, REF-01018",
+   "ok": true,
+   "why": "1.1.3.4 says that where an individual flight is too long a person using or pushing a wheelchair may not have the strength to travel up it. No row held for parameter 12 finds a shorter run worse; rows 1852 and 1853 say only that a longer one can do."
+  },
+  {
+   "which": "same case 242 -> 9168",
+   "ok": true,
+   "why": "Both are the greatest length of one ramp run between level places, in or at a building open to the public, and both carry MOB, d465, d450 and A-EFFORT. The German limit holds for every ramp up to 6 percent, so for 5 percent too. No held row finds a shorter run worse. Two notes: the same German standard lets a footpath outdoors of up to 6 percent have landings 10 m apart (4.2.1), so the 6 m is for ramps, not for sloping paths; and the Norwegian test was held indoors on a 12 m ramp."
+  }
+ ],
+ "questions": [
+  {
+   "key": "q11",
+   "ok": false,
+   "faults": [
+    "'Indoors no source held asks for as much': row 4834 (REF-01072) asks for 2.6 m at parking bays for disabled people and the ways to them, and speaks of underground car parks, for the height of vehicles: say 'Indoors no source held asks for as much above people on foot'."
+   ]
+  },
+  {
+   "key": "q11t",
+   "ok": true,
+   "faults": []
+  },
+  {
+   "key": "q12",
+   "ok": false,
+   "faults": [
+    "'In a Norwegian test outdoors all 21 people ...': the test was held indoors (REF-01161, 2.7: 'Testene foregår innendørs'): say 'In a Norwegian test on a ramp indoors, meant to stand for slopes outdoors, ...'.",
+    "'at 1:10 one gave up after 10 m, four after 24 m and two after 48 m': the ramp was 12 m long and people went up, at once down again, and up once more, so 24 and 48 m are sums of climbs, not one slope: say so. The one who gave up after 10 m had blisters and a borrowed chair that was not balanced for them (row 1949).",
+    "'At 5 percent (1:20) guidance in England, Ireland and Scotland ... allow 10 m': true of those named, but it leaves out that held rows allow more at 1:20: 12 m in the Danish handbook (11109), 15 m in row 138 (REF-00139) and 18 m in the guide of the occupational therapists of an English city (8208). A reader takes 10 m for the longest anyone allows: add that some allow 12 to 18 m."
+   ]
+  },
+  {
+   "key": "q12w",
+   "ok": false,
+   "faults": [
+    "'In a Norwegian test outdoors nine people with a rollator ...': the test was held indoors (REF-01161, 2.7): say 'In a Norwegian test on a ramp indoors'.",
+    "'The Danish handbook on streets wants a landing to rest on every 12 m': that holds for ramps between 1:25 and 1:20; at 1:25 or less it sets no greatest length (rows 11108, 11109): add 'on ramps steeper than 1:25'."
+   ]
+  },
+  {
+   "key": "q70",
+   "ok": false,
+   "faults": [
+    "'Two figures go further, each for a case of its own': a third held row goes further still: 0.75 m for stairs in the street with a step 0.125 to 0.15 m high, in the Portuguese rule (4264, REF-01032): say 'Three figures go further' and name it, with its low step."
+   ]
+  },
+  {
+   "key": "q70b",
+   "ok": true,
+   "faults": []
+  },
+  {
+   "key": "q35",
+   "ok": true,
+   "faults": []
+  }
+ ]
+}

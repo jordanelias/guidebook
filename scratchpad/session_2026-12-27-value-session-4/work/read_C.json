@@ -1,0 +1,347 @@
+{
+"rows": [
+{
+"id": 1949,
+"ref": "REF-01161",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"claimed_value": "en person som ga seg etter 10 kjørte meter",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:10; a user of an all-round manual chair, who had bad blisters on one hand and a chair not balanced for them, because their own had a puncture",
+"quote": "Ved stigningsforholdet 1:10 var det en person som ga seg etter 10 kjørte meter.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, printed p. 67 (PDF p. 68)",
+"english": "At the slope 1:10 there was one person who gave up after 10 metres driven.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-EFFORT (heading): 'rullestol'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the slope 1:10",
+"stated": "unnamed",
+"quote": "Ved stigningsforholdet 1:10 var det en person som ga seg etter 10 kjørte meter."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "manual_self_propelled",
+"harm_finding": 1
+},
+{
+"id": 1859,
+"ref": "REF-01161",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"claimed_value": "Ved stigningsforholdet 1:15 har ingen registrert «Vesentlig» eller «For tung» tyngde",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair",
+"quote": "Ved stigningsforholdet 1:15 har ingen registrert «Vesentlig» eller «For tung» tyngde.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.1.3 Drøfting av testresultatet for stigningsforhold, printed p. 32 (PDF p. 33)",
+"english": "At the slope 1:15 no one has recorded “considerable” or “too heavy” going.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-EFFORT (heading): 'rullestol'",
+"d450 (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 1850,
+"ref": "REF-01161",
+"subject": "rise",
+"definition": "The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+"claimed_value": "100",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at slopes of 1:12 and 1:10",
+"quote": "Stigningsforhold 1:12 og 1:10 kan anvendes innenfor 100 cm høydeendring.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 5 Konklusjon, printed p. 70 (PDF p. 71)",
+"english": "Slopes of 1:12 and 1:10 can be used within a change of height of 100 cm.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-EFFORT (heading): 'rullestol'",
+"d450 (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 1854,
+"ref": "REF-01161",
+"subject": "rise",
+"definition": "The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+"claimed_value": "120",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:20, for 24 m without a rest; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs",
+"quote": "For stigningsforholdet 1:20 utgjør dette en høydeendring på 120 cm, for stigningsforholdet 1:15 utgjør dette en høydeendring på 160 cm.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, printed p. 66 (PDF p. 67)",
+"english": "For the slope 1:20 this comes to a change of height of 120 cm, for the slope 1:15 it comes to a change of height of 160 cm.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-EFFORT (heading): 'rullestol'",
+"d450 (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "derived_calculation",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 1855,
+"ref": "REF-01161",
+"subject": "rise",
+"definition": "The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+"claimed_value": "160",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "laboratory ramp indoors, 12 m long, meant to stand for a slope outdoors, set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:15, for 24 m without a rest; the distance is made up of climbs of 12 m, each followed at once by the way down, at most five climbs",
+"quote": "For stigningsforholdet 1:20 utgjør dette en høydeendring på 120 cm, for stigningsforholdet 1:15 utgjør dette en høydeendring på 160 cm.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, printed p. 66 (PDF p. 67)",
+"english": "For the slope 1:20 this comes to a change of height of 120 cm, for the slope 1:15 it comes to a change of height of 160 cm.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-EFFORT (heading): 'rullestol'",
+"d450 (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "derived_calculation",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 11241,
+"ref": "REF-01271",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"claimed_value": "ikke forhindringer i hovedhøjde",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "streets; people who walk with a guide dog; no source is named",
+"quote": "En førerhund kan lede uden om forhindringer i op til ca. 1.5 m højde, den finder altså heller ikke forhindringer i hovedhøjde",
+"where": "1.4.2, p. 26",
+"english": "A guide dog can lead round obstacles up to a height of about 1.5 m, so it does not find obstacles at the height of the head either",
+"groups": [
+"BLIND (context): 'førerhund' -- Guide dogs lead blind people [source that joins group and measure: REF-01139]",
+"b210 (context): 'førerhund' -- Guide dogs lead blind people [source that joins group and measure: REF-01139]",
+"A-NOSIGHT (context): 'førerhund' -- Guide dogs lead blind people [source that joins group and measure: REF-01139]"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "clear height over a way",
+"stated": "unnamed",
+"quote": "den finder altså heller ikke forhindringer i hovedhøjde"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01271",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 6870,
+"ref": "REF-01018",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"claimed_value": "A larger going helps avoid accidents on a stair particularly on descent",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight",
+"quote": "The rise of each step should be between 150 mm and 180 mm and have a going of at least 300 mm. Rationale: A larger going helps avoid accidents on a stair particularly on descent, as it allows a person to place more of their foot on the step;",
+"where": "1.3.4.3 (i), Internal Stairs Suitable for Ambulant Disabled People, PDF p. 81",
+"english": null,
+"groups": [
+"MOB (context): 'stairs suitable for ambulant disabled people' -- People who walk with difficulty use it [source that joins group and measure: REF-00992]",
+"d450 (context): 'stairs suitable for ambulant disabled people' -- People who walk with difficulty use it [source that joins group and measure: REF-00992]",
+"A-STABLE (context): 'stairs suitable for ambulant disabled people' -- People who walk with difficulty use it [source that joins group and measure: REF-00992]"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01018",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9721,
+"ref": "REF-01263",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"claimed_value": "a going in excess of the minimum, resulting in a figure in the upper end of the range in note 5 above, will increase both safety and amenity",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "stair in or to a non-domestic building, Scotland; so long as twice the rise and the going together stay near 700 mm",
+"quote": "The most comfortable combination of rise and going varies between individuals but in general, a going in excess of the minimum, resulting in a figure in the upper end of the range in note 5 above, will increase both safety and amenity.",
+"where": "4.3.2 Rise, going, tread and pitch of stairs, p. 469",
+"english": null,
+"groups": [
+"MOB (context): 'person with reduced mobility' -- A person who walks with difficulty climbs safely only by steps, rests and rails that suit them [source that joins group and measure: REF-01018]",
+"d450 (context): 'person with reduced mobility' -- A person who walks with difficulty climbs safely only by steps, rests and rails that suit them [source that joins group and measure: REF-01018]",
+"A-STABLE (context): 'person with reduced mobility' -- A person who walks with difficulty climbs safely only by steps, rests and rails that suit them [source that joins group and measure: REF-01018]"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01263",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10183,
+"ref": "REF-01265",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"claimed_value": "i gra- dini verticali chiusi con pe- date corte possono essere pericolosi quando si scende",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "stairs with closed risers, Switzerland; treads shorter than 26 cm",
+"quote": "In caso di superficie di ap- poggio troppo piccola, i gra- dini verticali chiusi con pe- date corte possono essere pericolosi quando si scende. Quando si sale si rischia di inciampare. Pedata p ≥ 26 cm",
+"where": "III, Forma dei gradini, p. 11",
+"english": "Where the surface to stand on is too small, vertical closed steps with short treads can be dangerous when going down. When going up there is a risk of stumbling. Tread p ≥ 26 cm",
+"groups": [
+"MOB (context): 'problemi di orientamento o mobilità' -- A person who walks with difficulty climbs safely only by steps, landings and rails that suit them [source that joins group and measure: REF-01018]",
+"d450 (context): 'problemi di orientamento o mobilità' -- A person who walks with difficulty climbs safely only by steps, landings and rails that suit them [source that joins group and measure: REF-01018]",
+"A-STABLE (context): 'problemi di orientamento o mobilità' -- A person who walks with difficulty climbs safely only by steps, landings and rails that suit them [source that joins group and measure: REF-01018]"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "superficie di ap- poggio troppo piccola",
+"stated": "unnamed",
+"quote": "possono essere pericolosi quando si scende"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01265",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7208,
+"ref": "REF-01018",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"claimed_value": "the varying tread width of a tapered step can cause people to misjudge distances and can lead to falls",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "steps to a new home, Ireland, so that visitors can use it, and stairs inside it (3.3.2.2 (f)); where they are needed they stand at the foot of the flight, going at least 280 mm at 270 mm from the narrow edge",
+"quote": "(f) The use of tapered steps should be avoided as the varying tread width of a tapered step can cause people to misjudge distances and can lead to falls.",
+"where": "3.1.2.5 (f), Stepped Access Route, PDF p. 160",
+"english": null,
+"groups": [
+"MOB (context): 'lead to falls' -- People who walk with difficulty use it [source that joins group and measure: REF-00992]",
+"d450 (context): 'lead to falls' -- People who walk with difficulty use it [source that joins group and measure: REF-00992]",
+"A-STABLE (context): 'lead to falls' -- People who walk with difficulty use it [source that joins group and measure: REF-00992]",
+"BLIND (context): 'misjudge distances' -- A person who sees badly may fall or knock against it [source that joins group and measure: REF-00992]",
+"b210 (context): 'misjudge distances' -- A person who sees badly may fall or knock against it [source that joins group and measure: REF-00992]"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "tapered steps",
+"stated": "unnamed",
+"quote": "the varying tread width of a tapered step can cause people to misjudge distances and can lead to falls"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01018",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 6705,
+"ref": "REF-01018",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"claimed_value": "Excessively high risers may result in strain being placed on knee and/or hip joints when descending",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "steps outside a building other than a home, or the common parts of a block of flats, Ireland",
+"quote": "The rise of each step should be between 150 mm and 180 mm. Rationale: Excessively high risers may result in strain being placed on knee and/or hip joints when descending and should thus be avoided;",
+"where": "1.1.3.5 (k), Stepped Access Routes, PDF p. 43",
+"english": null,
+"groups": [
+"MOB (context): 'strain being placed on knee and/or hip joints' -- People who walk with difficulty use it [source that joins group and measure: REF-01270]",
+"d450 (context): 'strain being placed on knee and/or hip joints' -- People who walk with difficulty use it [source that joins group and measure: REF-01270]",
+"A-EFFORT (context): 'strain being placed on knee and/or hip joints' -- People who walk with difficulty use it [source that joins group and measure: REF-01270]"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "excessively high risers",
+"stated": "unnamed",
+"quote": "Excessively high risers may result in strain being placed on knee and/or hip joints"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01018",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

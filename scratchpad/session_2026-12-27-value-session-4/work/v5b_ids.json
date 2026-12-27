@@ -1,0 +1,102 @@
+{
+"d1949": {
+"extraction_id": 1949,
+"field": "device_class",
+"old": "mixed",
+"new": "manual_self_propelled",
+"changed": true,
+"dry_run": false
+},
+"h1850": {
+"link_id": 39737,
+"extraction_id": 1850,
+"lens": "icf_code",
+"code": "d450",
+"basis": "heading",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"h1854": {
+"link_id": 39738,
+"extraction_id": 1854,
+"lens": "icf_code",
+"code": "d450",
+"basis": "heading",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"h1855": {
+"link_id": 39739,
+"extraction_id": 1855,
+"lens": "icf_code",
+"code": "d450",
+"basis": "heading",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"h1859": {
+"link_id": 39740,
+"extraction_id": 1859,
+"lens": "icf_code",
+"code": "d450",
+"basis": "heading",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+}
+}
