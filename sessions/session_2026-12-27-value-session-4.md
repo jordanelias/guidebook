@@ -80,7 +80,7 @@ Nothing was changed by hand in the database.
 
 ## Size of the database
 
-SIZELINE
+87.2 MB at the start, 88.4 MB at the end. GitHub refuses a file over 100 MiB.
 
 ## Questions for the owner
 
