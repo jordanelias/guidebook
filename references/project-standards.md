@@ -11054,3 +11054,15 @@ OD-200 STATUS: ANSWERED BY THE OWNER: yes. The snapshot is branch `snapshot/2026
 CONDITION: preparing `main` after that snapshot.
 ACTION: (1) Remove the session transcript files. (2) Delete the database rows that came from invalid research runs before 2026-12.
 DATE: 2026-12-27 — owner statement, quoted above.
+
+## Owner answer 2026-12-27: OD-202 — the database is committed compressed
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, in answer to OD-202. Quoted:
+
+> "compress the database and keep it on github, I think"
+
+OD-202 STATUS: ANSWERED BY THE OWNER: yes.
+
+CONDITION: committing `data/guidebook.db`.
+ACTION: (1) The repository holds the one database compressed; tools unpack it. (2) Nothing inside the database changes. (3) This keeps OD-199's answer: the database stays on GitHub.
+DATE: 2026-12-27 — owner statement, quoted above.
