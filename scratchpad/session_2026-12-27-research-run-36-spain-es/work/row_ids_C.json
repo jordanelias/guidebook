@@ -1114,50 +1114,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"c20": {
-"extraction_id": 11466,
-"ref_id": "REF-01273",
-"parameter_id": null,
-"provision_term_id": "TERM-158",
-"lens": [
-{
-"link_id": 39409,
-"lens": "identity_code",
-"code": "ID"
-},
-{
-"link_id": 39410,
-"lens": "icf_code",
-"code": "b164"
-},
-{
-"link_id": 39411,
-"lens": "needs_code",
-"code": "A-PLAIN"
-}
-],
-"identities_proposed": [
-"BRAIN",
-"DEM",
-"ID"
-],
-"identities_written": [
-"ID"
-],
-"claim_type": "qualitative",
-"claimed_value": "si no son fáciles de comprender- es posible que provoquen una experiencia frustrante",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"c20.en": {
-"translation_id": 6968,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "c21": {
 "extraction_id": 11467,
 "ref_id": "REF-01273",
@@ -2867,6 +2823,96 @@
 },
 "c50.en": {
 "translation_id": 6999,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn c20": {
+"extraction_id": 11466,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-158",
+"lens": [
+{
+"link_id": 39409,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39410,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39411,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "si no son fáciles de comprender- es posible que provoquen una experiencia frustrante",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn c20.en": {
+"translation_id": 6968,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c20": {
+"extraction_id": 11501,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-158",
+"lens": [
+{
+"link_id": 39528,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39529,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39530,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "si no son fáciles de comprender- es posible que provoquen una experiencia frustrante",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1597
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c20.en": {
+"translation_id": 7002,
 "status": "translated",
 "supersedes": null,
 "dry_run": false

@@ -1,0 +1,42 @@
+{
+"x1": {
+"extraction_id": 11502,
+"ref_id": "REF-00986",
+"parameter_id": 104,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39531,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39532,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39533,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a transfer to a non-level surface or to a more distant place",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

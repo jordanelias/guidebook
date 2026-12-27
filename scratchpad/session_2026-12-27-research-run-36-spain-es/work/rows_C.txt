@@ -160,9 +160,10 @@ E it makes no sense to evaluate and improve the accessibility of a museum if the
 @c20 45 La_cadena_de_accesibilidad
 Q si no son fáciles de comprender- es posible que provoquen una experiencia frustrante
 C {gu}; the example is lockers in a museum where every visitor must leave a bag
-R {own}
+R {un}
 S T158 q § si no son fáciles de comprender- es posible que provoquen una experiencia frustrante
 {P}
+H lockers that are hard to understand § es posible que provoquen una experiencia frustrante § unnamed § unnamed
 E if they are not easy to understand – they may cause a frustrating experience
 
 @c21 48 Fase_2._Observación_participante

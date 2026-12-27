@@ -1,0 +1,330 @@
+{
+"x11391": {
+"extraction_id": 11391,
+"retired": true,
+"retired_at": "2026-12-27 00:25",
+"dry_run": false
+},
+"x11403": {
+"extraction_id": 11403,
+"retired": true,
+"retired_at": "2026-12-27 00:25",
+"dry_run": false
+},
+"x11443": {
+"extraction_id": 11443,
+"retired": true,
+"retired_at": "2026-12-27 00:25",
+"dry_run": false
+},
+"x11466": {
+"extraction_id": 11466,
+"retired": true,
+"retired_at": "2026-12-27 00:25",
+"dry_run": false
+},
+"s11400": {
+"table": "source_value_extractions",
+"extraction_id": 11400,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; a duty of the state's own disability body, three years from publication; the ministry is then to press for its use; until then no pictogram is preferred"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; a duty of the state's own disability body, three years from publication; the ministry is then to press for its use; the aim is to set one of the existing pictograms as the preferred one"
+},
+"dry_run": false
+},
+"s11413": {
+"table": "source_value_extractions",
+"extraction_id": 11413,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets and squares; the order's article 41 is on signs that everyone can read"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets and squares: developed public spaces newly built, and existing ones when they are renovated (art. 7.3)"
+},
+"dry_run": false
+},
+"s11414": {
+"table": "source_value_extractions",
+"extraction_id": 11414,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; buildings; the regulation adds no measure of its own for them"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+},
+"dry_run": false
+},
+"s11415": {
+"table": "source_value_extractions",
+"extraction_id": 11415,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+},
+"dry_run": false
+},
+"s11416": {
+"table": "source_value_extractions",
+"extraction_id": 11416,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+},
+"dry_run": false
+},
+"s11417": {
+"table": "source_value_extractions",
+"extraction_id": 11417,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+},
+"dry_run": false
+},
+"s11418": {
+"table": "source_value_extractions",
+"extraction_id": 11418,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+},
+"dry_run": false
+},
+"s11419": {
+"table": "source_value_extractions",
+"extraction_id": 11419,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"dry_run": false
+},
+"s11420": {
+"table": "source_value_extractions",
+"extraction_id": 11420,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; which places these are is not said"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; which places these are is not said; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"dry_run": false
+},
+"s11421": {
+"table": "source_value_extractions",
+"extraction_id": 11421,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"dry_run": false
+},
+"s11422": {
+"table": "source_value_extractions",
+"extraction_id": 11422,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"dry_run": false
+},
+"s11423": {
+"table": "source_value_extractions",
+"extraction_id": 11423,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; stimuli such as light, sound or movement, as far as possible"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; stimuli such as light, sound or movement, as far as possible; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"dry_run": false
+},
+"s11424": {
+"table": "source_value_extractions",
+"extraction_id": 11424,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; for disabled people who need such a person to use the services there"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; for disabled people who need such a person to use the services there; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+},
+"dry_run": false
+},
+"s11433": {
+"table": "source_value_extractions",
+"extraction_id": 11433,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; shops and other goods and services open to the public; beside mechanical and electronic means and assistive products"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; shops and other goods and services open to the public; beside mechanical and electronic means and assistive products; staff only where the case calls for them (\"en su caso\")"
+},
+"dry_run": false
+},
+"s11434": {
+"table": "source_value_extractions",
+"extraction_id": 11434,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; emergency departments of hospitals and of animal clinics"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; health emergency services and veterinary emergency services"
+},
+"dry_run": false
+},
+"s11437": {
+"table": "source_value_extractions",
+"extraction_id": 11437,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; court offices and the professional bodies of lawyers and court agents; for people who ask"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; court offices and the professional bodies of lawyers and court agents; for people who ask; whether to apply for free legal aid, report an offence or file papers for which no lawyer is needed"
+},
+"dry_run": false
+},
+"s11438": {
+"table": "source_value_extractions",
+"extraction_id": 11438,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; leaflets and information panels of museums, libraries, archives, concert halls, theatres and other cultural centres owned and run by the state or the regions; other owners are not bound; also in another format than writing"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; leaflets and information panels of museums, libraries, archives, concert halls, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them; other owners are not bound; also in another format than writing"
+},
+"dry_run": false
+},
+"s11439": {
+"table": "source_value_extractions",
+"extraction_id": 11439,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them"
+},
+"dry_run": false
+},
+"s11440": {
+"table": "source_value_extractions",
+"extraction_id": 11440,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them"
+},
+"dry_run": false
+},
+"s11441": {
+"table": "source_value_extractions",
+"extraction_id": 11441,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions; an endeavour, not a duty"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them; an endeavour, not a duty"
+},
+"dry_run": false
+},
+"s11442": {
+"table": "source_value_extractions",
+"extraction_id": 11442,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions; an endeavour, not a duty"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them; an endeavour, not a duty"
+},
+"dry_run": false
+},
+"s11468": {
+"table": "source_value_extractions",
+"extraction_id": 11468,
+"was": {
+"setting": "any building or street already built; guide of the Spanish movement of people with intellectual or developmental disabilities (2018); a method, not a rule; the visit to the place that is judged"
+},
+"now": {
+"setting": "any building or street already built; guide of the Spanish movement of people with intellectual or developmental disabilities (2018); a method, not a rule; the visit to the place that is judged; except places of organisations used both by regular visitors and by newcomers, where a second team of people who know the place is recommended beside one of people who do not (p. 30)"
+},
+"dry_run": false
+},
+"s11477": {
+"table": "source_value_extractions",
+"extraction_id": 11477,
+"was": {
+"setting": "way on foot to a museum in a Spanish city, about 10 minutes from the metro, and its entrance; a visit by an evaluating team in two groups, reported as the example in the guide of the movement of people with intellectual or developmental disabilities (2018); one place, how many took part is not said; past a car park that is not made for people on foot; the team had taken the door of the offices for that of the museum"
+},
+"now": {
+"setting": "way on foot to a museum in a Spanish city, about 10 minutes from the metro, and its entrance; a visit by an evaluating team in two groups, reported as the example in the guide of the movement of people with intellectual or developmental disabilities (2018); one place, how many took part is not said; past a car park that is not made for people on foot; one of the two groups had taken the door of the offices for that of the museum"
+},
+"dry_run": false
+},
+"s11488": {
+"table": "source_value_extractions",
+"extraction_id": 11488,
+"was": {
+"setting": "the museum of the example; what the evaluating team proposes; guide of the Spanish movement of people with intellectual or developmental disabilities (2018); at the corner where the two groups had doubted"
+},
+"now": {
+"setting": "the museum of the example; what the evaluating team proposes; guide of the Spanish movement of people with intellectual or developmental disabilities (2018); at the corner where one group took the entrance of the offices for that of the museum and the other doubted the way"
+},
+"dry_run": false
+},
+"w": {
+"extraction_id": 11448,
+"field": "source_section",
+"old": "¿Qué es la accesibilidad cognitiva?, p. 14",
+"new": "¿A quiénes beneficia la accesibilidad cognitiva?, p. 14",
+"changed": true,
+"dry_run": false
+},
+"e11452": {
+"extraction_id": 11452,
+"field": "echo_of",
+"old": null,
+"new": "Belinchón y cols., 2014",
+"changed": true,
+"dry_run": false
+},
+"e11453": {
+"extraction_id": 11453,
+"field": "echo_of",
+"old": null,
+"new": "Belinchón y cols., 2014",
+"changed": true,
+"dry_run": false
+},
+"rr": {
+"extraction_id": 11452,
+"field": "root_ref_id",
+"old": "REF-01273",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"rt": {
+"extraction_id": 11452,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+}
+}

@@ -78,7 +78,7 @@ H a slope pushed up over a longer time § possibly resulting in a less stable sh
 Q manual wheelchair users rarely propel longer distances over inclinations of more than 3|are seldom observed (de Vries et al., 2024)
 C daily life of people who push their own wheelchair; an earlier study as this one reports it; it does not say whether they avoid such slopes or meet few
 R f § mp § - § de Vries et al., 2024 § ip § manual_self_propelled
-S P3 q § rarely propel longer distances over inclinations of more than 3
+S P3 q § rarely propel longer distances over inclinations of more than 3◦
 {W}
 
 @a12 6 4

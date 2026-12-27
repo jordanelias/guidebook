@@ -1,0 +1,31 @@
+@y1 17 Annex,_art._8.1
+Q En la adaptación de las infraestructuras de transportes se priorizarán aquellas con mayor tránsito.
+C {es}; transport; within the fifteen years the article gives for signs and notices; air transport only where European rules leave room
+R {own}
+S T028 q § se priorizarán aquellas con mayor tránsito
+{O}
+E In the adaptation of transport infrastructure, priority shall be given to that with the most traffic.
+
+@y2 18 Annex,_art._9.1_c)
+Q Se tendrá en cuenta que el apoyo ofrecido deberá adaptarse si las dificultades cognitivas cursan con otro tipo de dificultades físicas o sensoriales.
+C {es}; shops and other goods and services open to the public
+R {own}
+S T:staff q § deberá adaptarse si las dificultades cognitivas cursan con otro tipo de dificultades físicas o sensoriales
+{I}
+E It shall be taken into account that the support offered must be adapted if the cognitive difficulties occur together with other kinds of difficulties, physical or sensory.
+
+@y3 11 Third_final_provision,_new_art._3.4
+Q se permitirá que las personas con dificultades cognitivas acudan con una persona de apoyo de su elección
+C {es}; polling places on the day of a vote; the support person's explanations keep to the voting itself
+R {own}
+S T:support q § una persona de apoyo de su elección
+{I}
+E people with cognitive difficulties shall be allowed to come with a support person of their choice
+
+@y4 11 Third_final_provision,_new_art._3.5
+Q se incluya contenido en materia de accesibilidad universal y ajustes razonables
+C {es}; training of the people whom the authorities appoint for the polling places
+R {own}
+S T:staff q § contenido en materia de accesibilidad universal y ajustes razonables
+{I}
+E content on universal accessibility and reasonable accommodation shall be included

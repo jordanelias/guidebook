@@ -1,0 +1,44 @@
+@z1 17 La_metodología_debe_ser_participativa_e_inclusiva
+Q consideramos que la evaluación de la accesibilidad cognitiva de entornos sólo puede realizarse
+C {gu}; the sentence ends on the next page: "by means of a participatory methodology"
+R {own}
+S T521 q § sólo puede realizarse
+{P}
+E we consider that the evaluation of the cognitive accessibility of environments can only be carried out
+
+@z2 22 ¿Por_qué_es_importante_mejorar_la_accesibilidad_cognitiva?
+Q Sentimos bienestar emocional, ya que el entorno no nos limita y sentimos control sobre el miedo.
+C {gu}; what follows from surroundings that are easy to understand; taken from a study on schools which it names
+R f § un § - § Belinchón y cols., 2014 § su § nd
+S T232 q § Sentimos bienestar emocional, ya que el entorno no nos limita
+{P}
+L - d240 A-CALM § n § control sobre el miedo
+E We feel emotional well-being, since the environment does not limit us and we feel in control of fear.
+
+@z3 115 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q Según van confirmando el camino y se apoyan en el mapa sienten más tranquilidad.
+C {mu}; a map printed from the web
+R {pf}
+S T028 q § Según van confirmando el camino y se apoyan en el mapa sienten más tranquilidad
+{Q}
+L - d240 A-CALM § n § sienten más tranquilidad
+E As they confirm the way and lean on the map they feel calmer.
+
+@z4 116 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q dudó sobre el camino correcto porque la verja del museo resulta uniforme en ambas direcciones y no hay señalización
+C {mu}; one of the two groups, at a corner; it chose rightly after seeing more people on one side
+R {pf}
+S T028 q § la verja del museo resulta uniforme en ambas direcciones y no hay señalización
+{Q}
+H a corner without a sign, alike on both sides § dudó sobre el camino correcto § unnamed § unnamed
+E was in doubt about the right way because the railings of the museum look the same in both directions and there is no sign
+
+@z5 106 Modelo_de_informe
+Q sistemas de transporte público que no explican bien sus horarios, rutas o condiciones de uso
+C {gu}; examples of barriers met in the surroundings
+R {un}
+S T086 q § no explican bien sus horarios, rutas o condiciones de uso
+{P}
+{X}
+H public transport that explains itself badly § no explican bien sus horarios, rutas o condiciones de uso § unnamed § unnamed
+E public transport systems that do not explain well their timetables, routes or conditions of use

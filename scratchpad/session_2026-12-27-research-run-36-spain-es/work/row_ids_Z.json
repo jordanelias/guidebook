@@ -1,0 +1,455 @@
+{
+"z1": {
+"extraction_id": 11507,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39546,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39547,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39548,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "sólo puede realizarse",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"z1.en": {
+"translation_id": 7007,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"z2": {
+"extraction_id": 11508,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 39549,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39550,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39551,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Sentimos bienestar emocional, ya que el entorno no nos limita",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"z2.d240": {
+"link_id": 39552,
+"extraction_id": 11508,
+"lens": "icf_code",
+"code": "d240",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"z2.A-CALM": {
+"link_id": 39553,
+"extraction_id": 11508,
+"lens": "needs_code",
+"code": "A-CALM",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"DEM",
+"ID",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"z2.en": {
+"translation_id": 7008,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"z3": {
+"extraction_id": 11509,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39554,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39555,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39556,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Según van confirmando el camino y se apoyan en el mapa sienten más tranquilidad",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"z3.d240": {
+"link_id": 39557,
+"extraction_id": 11509,
+"lens": "icf_code",
+"code": "d240",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"z3.A-CALM": {
+"link_id": 39558,
+"extraction_id": 11509,
+"lens": "needs_code",
+"code": "A-CALM",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"DEM",
+"ID",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"z3.en": {
+"translation_id": 7009,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"z4": {
+"extraction_id": 11510,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39559,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39560,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39561,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "la verja del museo resulta uniforme en ambas direcciones y no hay señalización",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1598
+],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"z4.en": {
+"translation_id": 7010,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"z5": {
+"extraction_id": 11511,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-086",
+"lens": [
+{
+"link_id": 39562,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39563,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39564,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "no explican bien sus horarios, rutas o condiciones de uso",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1599
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"z5.AUT": {
+"link_id": 39565,
+"extraction_id": 11511,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT"
+],
+"dry_run": false
+},
+"z5.NDV": {
+"link_id": 39566,
+"extraction_id": 11511,
+"lens": "identity_code",
+"code": "NDV",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV"
+],
+"dry_run": false
+},
+"z5.BRAIN": {
+"link_id": 39567,
+"extraction_id": 11511,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN"
+],
+"dry_run": false
+},
+"z5.MH": {
+"link_id": 39568,
+"extraction_id": 11511,
+"lens": "identity_code",
+"code": "MH",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH"
+],
+"dry_run": false
+},
+"z5.DEM": {
+"link_id": 39569,
+"extraction_id": 11511,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH",
+"DEM"
+],
+"dry_run": false
+},
+"z5.A-LOWLOAD": {
+"link_id": 39570,
+"extraction_id": 11511,
+"lens": "needs_code",
+"code": "A-LOWLOAD",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"ADHD",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH",
+"DEM"
+],
+"dry_run": false
+},
+"z5.en": {
+"translation_id": 7011,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,177 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-36-spain-es/work/q1.json",
+ "rows": [
+  {
+   "id": 11498,
+   "ok": true
+  },
+  {
+   "id": 11502,
+   "ok": true
+  },
+  {
+   "id": 11400,
+   "ok": true
+  },
+  {
+   "id": 11413,
+   "ok": true
+  },
+  {
+   "id": 11414,
+   "ok": true
+  },
+  {
+   "id": 11415,
+   "ok": true
+  },
+  {
+   "id": 11416,
+   "ok": true
+  },
+  {
+   "id": 11417,
+   "ok": true
+  },
+  {
+   "id": 11418,
+   "ok": true
+  },
+  {
+   "id": 11419,
+   "ok": true
+  },
+  {
+   "id": 11420,
+   "ok": true
+  },
+  {
+   "id": 11421,
+   "ok": true
+  },
+  {
+   "id": 11422,
+   "ok": true
+  },
+  {
+   "id": 11423,
+   "ok": true
+  },
+  {
+   "id": 11424,
+   "ok": true
+  },
+  {
+   "id": 11433,
+   "ok": true
+  },
+  {
+   "id": 11434,
+   "ok": true
+  },
+  {
+   "id": 11437,
+   "ok": true
+  },
+  {
+   "id": 11438,
+   "ok": true
+  },
+  {
+   "id": 11439,
+   "ok": true
+  },
+  {
+   "id": 11440,
+   "ok": true
+  },
+  {
+   "id": 11441,
+   "ok": true
+  },
+  {
+   "id": 11442,
+   "ok": true
+  },
+  {
+   "id": 11499,
+   "ok": true
+  },
+  {
+   "id": 11500,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Reads as if only signs and ways set up for the day are meant; the source guarantees accessible signage of the polling places as a whole and gives those set up for the day special attention.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; polling places on the day of a vote; all signs of the polling place, with special attention to notices and ways set up for that day"
+    }
+   ]
+  },
+  {
+   "id": 11503,
+   "ok": true
+  },
+  {
+   "id": 11504,
+   "ok": true
+  },
+  {
+   "id": 11505,
+   "ok": true
+  },
+  {
+   "id": 11506,
+   "ok": true
+  },
+  {
+   "id": 11448,
+   "ok": true
+  },
+  {
+   "id": 11452,
+   "ok": true
+  },
+  {
+   "id": 11453,
+   "ok": true
+  },
+  {
+   "id": 11468,
+   "ok": true
+  },
+  {
+   "id": 11477,
+   "ok": true
+  },
+  {
+   "id": 11488,
+   "ok": true
+  },
+  {
+   "id": 11501,
+   "ok": true
+  },
+  {
+   "id": 11507,
+   "ok": true
+  },
+  {
+   "id": 11508,
+   "ok": true
+  },
+  {
+   "id": 11509,
+   "ok": true
+  },
+  {
+   "id": 11510,
+   "ok": true
+  },
+  {
+   "id": 11511,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

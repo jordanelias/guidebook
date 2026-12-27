@@ -397,53 +397,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"b9": {
-"extraction_id": 11403,
-"ref_id": "REF-01272",
-"parameter_id": null,
-"provision_term_id": "TERM-167",
-"lens": [
-{
-"link_id": 39206,
-"lens": "identity_code",
-"code": "ID"
-},
-{
-"link_id": 39207,
-"lens": "icf_code",
-"code": "b164"
-},
-{
-"link_id": 39208,
-"lens": "needs_code",
-"code": "A-LOWLOAD"
-}
-],
-"identities_proposed": [
-"ADHD",
-"BRAIN",
-"COM",
-"DEM",
-"ID",
-"NDV"
-],
-"identities_written": [
-"ID"
-],
-"claim_type": "qualitative",
-"claimed_value": "haciendo accesible lo más usado y menos accesible lo más inseguro",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"b9.en": {
-"translation_id": 6905,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "b10": {
 "extraction_id": 11404,
 "ref_id": "REF-01272",
@@ -2295,50 +2248,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"b47": {
-"extraction_id": 11443,
-"ref_id": "REF-01272",
-"parameter_id": null,
-"provision_term_id": "TERM-028",
-"lens": [
-{
-"link_id": 39331,
-"lens": "identity_code",
-"code": "ID"
-},
-{
-"link_id": 39332,
-"lens": "icf_code",
-"code": "b114"
-},
-{
-"link_id": 39333,
-"lens": "needs_code",
-"code": "A-PLAIN"
-}
-],
-"identities_proposed": [
-"BRAIN",
-"DEM",
-"ID"
-],
-"identities_written": [
-"ID"
-],
-"claim_type": "qualitative",
-"claimed_value": "señalización accesible de los locales electorales para asegurar la comprensión del entorno",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 7,
-"dry_run": false
-},
-"b47.en": {
-"translation_id": 6945,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "b48": {
 "extraction_id": 11444,
 "ref_id": "REF-01272",
@@ -2444,6 +2353,188 @@
 },
 "b50.en": {
 "translation_id": 6948,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn b9": {
+"extraction_id": 11403,
+"ref_id": "REF-01272",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 39206,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39207,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39208,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "haciendo accesible lo más usado y menos accesible lo más inseguro",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn b9.en": {
+"translation_id": 6905,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn b47": {
+"extraction_id": 11443,
+"ref_id": "REF-01272",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39331,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39332,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39333,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "señalización accesible de los locales electorales para asegurar la comprensión del entorno",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"withdrawn b47.en": {
+"translation_id": 6945,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b9": {
+"extraction_id": 11499,
+"ref_id": "REF-01272",
+"parameter_id": null,
+"provision_term_id": "TERM-017",
+"lens": [
+{
+"link_id": 39522,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39523,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39524,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "haciendo accesible lo más usado y menos accesible lo más inseguro",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b9.en": {
+"translation_id": 7000,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b47": {
+"extraction_id": 11500,
+"ref_id": "REF-01272",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39525,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39526,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39527,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "señalización accesible de los locales electorales para asegurar la comprensión del entorno",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"b47.en": {
+"translation_id": 7001,
 "status": "translated",
 "supersedes": null,
 "dry_run": false

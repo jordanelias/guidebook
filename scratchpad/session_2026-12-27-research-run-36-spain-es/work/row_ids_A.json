@@ -401,46 +401,6 @@
 "siblings_for_this_subject": 10,
 "dry_run": false
 },
-"a11": {
-"extraction_id": 11391,
-"ref_id": "REF-00986",
-"parameter_id": 3,
-"provision_term_id": null,
-"lens": [
-{
-"link_id": 39168,
-"lens": "identity_code",
-"code": "MOB"
-},
-{
-"link_id": 39169,
-"lens": "icf_code",
-"code": "d465"
-},
-{
-"link_id": 39170,
-"lens": "needs_code",
-"code": "A-EFFORT"
-}
-],
-"identities_proposed": [
-"COM",
-"MOB",
-"MS",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"MOB"
-],
-"claim_type": "qualitative",
-"claimed_value": "rarely propel longer distances over inclinations of more than 3",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 11,
-"dry_run": false
-},
 "a12": {
 "extraction_id": 11392,
 "ref_id": "REF-00986",
@@ -585,6 +545,86 @@
 "relation_id": 1578,
 "from_extraction_id": 11386,
 "relation": "condition_on",
+"dry_run": false
+},
+"withdrawn a11": {
+"extraction_id": 11391,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39168,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39169,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39170,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "rarely propel longer distances over inclinations of more than 3",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a11": {
+"extraction_id": 11498,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39519,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39520,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39521,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "rarely propel longer distances over inclinations of more than 3◦",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
 "dry_run": false
 }
 }

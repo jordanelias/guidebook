@@ -70,7 +70,7 @@ E presenting the information in different formats, optimising the contrast, the 
 Q deben reducirse las consecuencias de los errores en el uso cuando no sean intencionados|haciendo accesible lo más usado y menos accesible lo más inseguro
 C {es}; a principle for every field of the regulation
 R {own}
-S T167 q § haciendo accesible lo más usado y menos accesible lo más inseguro
+S T017 q § haciendo accesible lo más usado y menos accesible lo más inseguro
 L ID b164 A-LOWLOAD § c § personas con dificultades cognitivas § The regulation is made for people with cognitive difficulties; article 3 defines intellectual disability among what they come from § REF-01272
 E the consequences of errors in use must be reduced when they are not intentional, by giving warnings, calling the person's attention when there is a danger or risk, and making what is most used accessible and what is least safe less accessible
 
@@ -378,7 +378,7 @@ S T073 q § la posibilidad de personalización y control de los estímulos senso
 E Efforts shall be made to offer information in advance about the environmental conditions and the possibility of adjusting and controlling sensory stimuli.
 
 @b47 11 Third_final_provision,_new_art._3.6
-Q Se garantizará la señalización accesible de los locales electorales|proceso de votación.
+Q Se garantizará la señalización accesible de los locales electorales|a lo largo de todo el proceso de votación.
 C {es}; polling places on the day of a vote; signs and ways set up for that day
 R {own}
 S T028 q § señalización accesible de los locales electorales para asegurar la comprensión del entorno
