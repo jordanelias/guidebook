@@ -1,0 +1,996 @@
+[PDF page 1 of 13]
+15/01/2020 
+ 
+8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Guía básica de accesibilidad 
+para Centros Educativos 
+Área de Desarrollo Educativo y Profesional 
+COCEMFE Servicios Centrales 
+C/ Luis Cabrera, 63 - 28002 Madrid  
+educacion@cocemfe.es / www.cocemfe.es  
+T: 91 744 36 00  
+ 
+
+[PDF page 2 of 13]
+Guía básica de accesibilidad para centros educativos 
+ 
+ 
+ 
+ 
+ 
+9 
+ACCESIBILIDAD EN CENTROS EDUCATIVOS 
+Presentación COCEMFE 
+ 
+La Confederación Española de Personas 
+con Discapacidad Física y Orgánica 
+(COCEMFE) es una Organización no 
+Gubernamental sin ánimo de lucro 
+constituida en 1980. Su objetivo es 
+aglutinar, fortalecer, formar y coordinar 
+los esfuerzos y actividades de las 
+entidades que trabajan a favor de las 
+personas con discapacidad física y 
+orgánica para defender sus derechos y 
+mejorar su calidad de vida.  
+La Entidad congrega a más de 1.600 
+organizaciones divididas en 
+Confederaciones Autonómicas, Entidades 
+Estatales y Federaciones Provinciales 
+que, a su vez, agrupan a las diferentes 
+asociaciones locales. 
+Programas y Acciones  
+Empleo y formación: Con el fin de 
+mejorar la preparación de las personas 
+con discapacidad física y orgánica y su 
+acceso al empleo, COCEMFE y sus 
+entidades cuentan con una red nacional 
+de Servicios de Empleo, consiguiendo 
+una media de 4.000 inserciones 
+laborales al año en el ámbito rural y 
+urbano. 
+Accesibilidad: COCEMFE defiende el 
+cumplimiento de la ley en este ámbito y 
+apoya la eliminación de barreras 
+existentes en la sociedad, entendiendo 
+que los beneficios de la accesibilidad 
+universal es un beneficio para todas las 
+personas. La entidad proporciona 
+información y asesoramiento en la 
+materia, cuenta con el Observatorio de la 
+Accesibilidad y ha desarrollado la app 
+“Línea Accesibilidad”. 
+ 
+ 
+Educación: COCEMFE apuesta por la 
+educación inclusiva, de calidad y en 
+equidad como base esencial para el 
+desarrollo personal y profesional de las 
+personas con discapacidad. Por ello, 
+promueve proyectos con la participación 
+de toda la comunidad educativa. Más de 
+1.500 docentes y  cerca de 1.000 
+estudiantes con discapacidad al año se 
+benefician de su actividad. 
+Programas para entidades: COCEMFE 
+facilita a sus entidades miembros la 
+participación en convocatorias para 
+conseguir la financiación necesaria para 
+la puesta en marcha de sus proyectos 
+prioritarios. En 2017 se ha ejecutado un 
+total de 495 proyectos de los que se han 
+beneficiado casi 100.000 personas. 
+Servicios para entidades: COCEMFE 
+pone a disposición de sus entidades 
+miembros 38 servicios para cohesionar y 
+fortalecer el movimiento asociativo, y a su 
+vez, mejorar la calidad de vida, la plena 
+integración social y defensa de los 
+derechos de las personas con 
+discapacidad física y orgánica. 
+Fortalecimiento institucional: 
+COCEMFE mantiene una intensa agenda 
+de actos y participaciones con carácter 
+institucional y el objetivo de consolidar y 
+proporcionar apoyo a sus entidades 
+miembros, así como mantener y/o 
+potenciar su colaboración con las 
+principales organizaciones y 
+administraciones del país. 
+Igualdad: La igualdad entre mujeres y 
+hombres es una línea transversal de 
+trabajo fundamental para la organización, 
+y para ello se desarrollan diferentes 
+iniciativas dirigidas al empoderamiento, 
+desarrollo personal y mejora de la 
+empleabilidad, así como la promoción del 
+conocimiento en materia de género y 
+discapacidad. 
+ 
+
+[PDF page 3 of 13]
+ 
+ 
+4 
+ 
+Turismo accesible: COCEMFE 
+proporciona vacaciones accesibles y 
+adaptadas a más de 1.300 personas al 
+año y sus familias y/o cuidadores, dando 
+prioridad a las personas con mayor grado 
+de discapacidad y menores posibilidades 
+de viajar por sus circunstancias 
+socioeconómicas. 
+Cooperación para el desarrollo: 
+COCEMFE desarrolla proyectos de 
+Cooperación para el Desarrollo en varios 
+países de América Latina y el Caribe, 
+donde trabaja en defensa de los 
+derechos de las personas con 
+discapacidad, beneficiando anualmente a 
+más de 5.000 personas de nuestro grupo 
+social. 
+Nuevas líneas estratégicas 
+2018-2021 
+ 
+En el nuevo plan estratégico se ha dado  
+prioridad a la transparencia, la calidad y 
+la innovación tecnológica y se han 
+priorizado las siguientes líneas de 
+actuación. 
+Investigación: COCEMFE pretende ser 
+generadora de conocimiento en materia 
+de discapacidad en España a través de 
+nueva líneas de actuación, comenzando 
+por la autonomía personal y la atención a 
+las personas dependientes con 
+discapacidad física y orgánica. 
+Voluntariado: COCEMFE ha establecido 
+un sistema de certificación y acreditación 
+de competencias de voluntariado en 
+discapacidad física y orgánica. 
+Infancia: COCEMFE está promoviendo la 
+creación de aulas de atención temprana y 
+estimulación multisensorial, así como la 
+adquisición de vehículos adaptados 
+dirigidos a niños y niñas con 
+discapacidad.  
+ 
+ 
+ 
+Contribución al cumplimiento de los 
+Objetivos de desarrollo sostenible: 
+COCEMFE promueve acciones dirigidas al 
+cumplimiento de los ODS, en aquellos 
+aspectos que conciernen a las personas 
+con discapacidad y en acciones 
+transversales promoviendo y/o 
+colaborando  con el resto de la sociedad 
+civil. 
+Personas con discapacidad: Los ejes 
+fundamentales que orientan la acción 
+son los derechos, la participación social,  
+la plena ciudadanía y la autonomía 
+personal de las personas con 
+discapacidad física y orgánica del país.  
+Fundación COCEMFE 
+La Fundación COCEMFE gestiona en 
+Madrid una residencia, totalmente 
+adaptada, dirigida a proporcionar apoyos 
+y atención especializada a personas con 
+discapacidad física y/u orgánica 
+gravemente afectadas que no pueden 
+vivir de forma autónoma en sus hogares.  
+A través de las 36 plazas del centro, 
+COCEMFE facilita una respuesta 
+residencial a quienes no tienen 
+alternativa de alojamiento,  cuyo grado 
+medio de discapacidad se sitúa en torno 
+al 80%. Este centro ofrece servicios 
+básicos de vida independiente para 
+personas con mayor nivel de autonomía y 
+servicios complementarios para personas 
+en situación de dependencia. 
+AECEMCO 
+COCEMFE cuenta con una Asociación de 
+centros especiales de  empleo de 
+iniciativa social que agrupa a 55 
+empresas  que proporcionan empleo a 
+más de 4200 trabajadores/as 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 4 of 13]
+Guía básica de accesibilidad para centros educativos 
+ 
+ 
+ 
+ 
+ 
+9 
+Acesibilidad. 
+Conceptos Básicos 
+El buen diseño capacita y el mal diseño 
+discapacita (Declaración de Estocolmo 2004: 
+EIDD). 
+ 
+La accesibilidad es la cualidad de fácil 
+acceso para que cualquier persona, 
+incluso aquellas que tengan 
+limitaciones en la movilidad, la 
+comunicación o el entendimiento, 
+pueda llegar a un lugar, objeto o 
+servicio. 
+La accesibilidad universal es la 
+condición que deben cumplir los 
+entornos, procesos, bienes, productos 
+y servicios, así como los objetos o 
+instrumentos, herramientas y 
+dispositivos, para ser comprensibles, 
+utilizables y practicables por todas las 
+personas en condiciones de 
+seguridad, comodidad y de la forma 
+más autónoma y natural posible. 
+La mejor accesibilidad es la que no se 
+percibe porque está al servicio de 
+todos, es decir el diseño universal 
+ 
+Con el “diseño para todos” de los 
+objetos, espacios, instalaciones y 
+servicios se buscará y logrará la 
+autonomía de cada persona, con 
+seguridad y comodidad de uso. 
+Desde el punto de vista de la 
+accesibilidad, toda actividad que 
+desarrolla una persona tiene dos 
+componentes:  
+ El desplazamiento, es decir el 
+traslado hasta el lugar idóneo para 
+realizar la acción: poder moverse 
+libremente por el entorno sin 
+limitaciones ni obstáculos. 
+Moviéndose por pasillos, corredores, 
+dependencias, subiendo o bajando 
+peldaños, escaleras, rampas, etc. 
+ El uso, es decir el desarrollo de la 
+acción en sí, para poder disfrutar, 
+utilizar, y sacar provecho de lo que 
+hay a nuestro alrededor.  
+Para poder garantizar estos 
+componentes los itinerarios 
+accesibles deberán cumplir algunas 
+premisas: 
+o Prever itinerarios accesibles que 
+unan los diversos espacios entre 
+sí y con el exterior. 
+o Que estos sean llanos o con 
+pendiente suave. Ni los 
+escalones ni las rampas 
+pronunciadas son aptas para 
+toda la población. 
+o Que sean lo más cortos posible 
+para evitar recorridos largos. 
+o Que tengan un ámbito de paso 
+libre de obstáculos. 
+o Que dispongan de elementos de 
+soporte y guía seguros. Es decir, 
+pavimentos no resbaladizos, 
+pasamanos, texturas diferentes 
+etc.  
+o Transitabilidad: La posibilidad 
+de circular por patios, pasillos, 
+aceras, aulas; y en el entorno: 
+por plazas, senderos de parques 
+y jardines, cruzar calzadas sin 
+riesgos para cualquier persona 
+por sus propios medios. 
+o Estacionamiento: La posibilidad 
+de estacionar el automóvil 
+particular que conduce o 
+transporta a una persona con 
+discapacidad en las 
+proximidades de su centro 
+educativo, vivienda, lugar de 
+trabajo o edificios abiertos al 
+público a los que pueda acudir.  
+ 
+ 
+ 
+
+[PDF page 5 of 13]
+ 
+ 
+4 
+ 
+o Uso: La posibilidad de poder 
+utilizar el mobiliario y 
+equipamiento urbano al que se 
+aproxima cuando dispone de la 
+posibilidad de tránsito y 
+estacionamiento. 
+Los principales requerimientos de 
+accesibilidad del entorno urbano son:  
+• Integración con los entornos 
+arquitectónicos y del transporte.  
+• Ser accesible a cualquier 
+persona. 
+• Equilibrio estético-funcional.  
+• Minimizar los recorridos del 
+usuario.  
+• Garantizar la seguridad en los 
+recorridos.  
+• Soluciones integradas y 
+normalizadas.  
+• Áreas de aparcamiento 
+próximas y bien señalizadas. 
+• Facilitar el acceso a los 
+transportes públicos.  
+• Facilitar los accesos a edificios y 
+entorno construido.  
+• Eliminación de sustancias 
+nocivas y /o inflamables.  
+• Especial atención al mobiliario y 
+equipamiento urbano: diseño, 
+ubicación y dotación.  
+• Organización clara y sistemática 
+de los distintos flujos de 
+circulación. 
+• Fácil conservación, 
+mantenimiento y limpieza.  
+• Diseño anti vandálico.  
+• Diafanidad estructural evitando 
+zonas escondidas.  
+• Señalización clara y completa. 
+• Diseño, en su caso, acorde con 
+el carácter histórico del espacio 
+urbano. 
+ 
+ 
+ 
+ 
+ 
+ 
+Medidas básicas de 
+accesibilidad en el centro 
+educativo 
+ 
+Según la normativa estatal (Código 
+Técnico de la Edificación DB-SUA y 
+Orden VIV/561/2010 para espacios 
+públicos urbanos), y sin contemplar 
+normativa autonómica y local, se 
+debe tener presente que la 
+disposición adicional tercera del RDL 
+1/2013, de 29 de noviembre exige 
+que toda edificación debe ser 
+accesible antes del 4 de diciembre de 
+2017, en relación a: 
+o La movilidad horizontal 
+o La movilidad vertical 
+o Los aseos 
+o El mobiliario 
+
+[PDF page 6 of 13]
+15/01/2020 
+ 
+8 
+ 
+Para la movilidad horizontal 
+ 
+Anchura 
+mínima 
+o Itinerario accesible ≥ 120 cm.   
+o Espacios para el giro, vestíbulos Ø ≥ 150 cm no barrido por puertas. 
+o Huecos de paso: ≥ 80 cm. 
+o Cada 10 m de pasillos y al fondo, una zona libre de obstáculos de Ø ≥ 150 cm. 
+ 
+Alturas 
+o Libre de paso ≥ 220 cm. 
+o Mesas de juego ≤ 85 cm. 
+o Manivela de puertas de 80 cm a 120 cm. 
+o Mecanismos de mando y control de 80 cm a 120 cm. 
+o Mecanismos de corriente y señal de 40 cm a 120 cm. 
+o Mostradores ≤ 85 cm. 
+(altura bajo el mostrador ≥ 70 cm fondo ≥ 50 cm). 
+o Dispositivos manipulables (boca de contenedores, papeleras, buzones) de 70 cm a 
+90 cm. 
+o Fuentes de 80 cm a 90 cm. 
+Rampas 
+longitudinal
+es 
+o Anchura ≥ 120 cm. 
+o Sin descansillo, longitud máxima de 9 m. 
+o Pendiente ≤ 10% con longitud ≤ 3,00 m. 
+o Pendiente ≤ 8% con longitud >3,00 m y < 6,00 m. 
+o Pendiente ≤ 6% con longitud ≥ 6,00 m.  
+o Pasamanos a ambos lados y doble: entre 65 cm y 75 cm, y entre 90 cm y 110 cm 
+de altura 
+Pendiente 
+transversal 
+ 
+o ≤ 2 % 
+ 
+ 
+Para la movilidad vertical 
+ 
+ 
+ 
+Escaleras 
+o Ancho libre, mesetas, intermedias, embarque y desembarque ≥ 100 cm (según 
+usos). 
+o Número mínimo de peldaños: 3. 
+o Pasamanos a ambos lados y doble: entre 65 cm y 75 cm y entre 90 cm y 110 cm 
+de altura. 
+ 
+Ascensores 
+o Espacio colindante libre de obstáculos Ø ≥ 150 cm.  
+o Una puerta o dos puertas enfrentadas: 110 cm x 140 cm. 
+o Dos puertas en ángulo: 140 cm x 140 cm. 
+ 
+Aseos 
+ 
+Acceso 
+o Anchura libre de paso de puerta: 90 cm. 
+o Anchura libre de paso de puerta: 200 cm. 
+o Picaporte de puerta de presión o palanca a altura entre 85 cm y 120 cm. 
+o Altura de barra horizontal de sujeción: entre 85 cm y 120 cm. 
+o Altura de pestillo: entre 85 cm y 120 cm. 
+o Debe existir zócalo protector en puerta a una altura de 40 cm. 
+Comunica-
+ción y 
+maniobra 
+o Ancho de paso entre aparatos sanitarios: 80 cm. 
+o Espacio de giro de 360º sin obstáculos (sin contar el área de barrido de la 
+puerta):  Ø 150 cm de diámetro. 
+o Altura cilindro libre de obstáculos (sin contar con el área de barrido de la puerta): 
+70 cm. 
+o Espacio lateral y/o frontal libre del inodoro, bañera, ducha y bidé para realizar la 
+transferencia desde la silla de ruedas:  80 cm x 120 cm. 
+
+[PDF page 7 of 13]
+ 
+ 
+4 
+ 
+Lavabo 
+o Dimensiones del seno del lavabo: 60 cm x 70 cm. 
+o Altura superior: 85 cm.  
+o Altura libre inferior: 70 cm. 
+o Profundidad libre inferior: 50 cm. 
+o Distancia grifería a borde del lavabo: 46 cm.  
+o Altura borde inferior de espejo: 90 cm. 
+o Altura de mecanismos eléctricos y accesorios que den servicio al lavabo: 85 cm 
+a 120 cm. 
+o Distancia de los mecanismos y accesorios que den servicio al lavabo con 
+respecto a su eje: 100 cm. 
+Inodoro 
+o Altura de asiento: entre 45 cm y 50 cm.  
+o Espacio lateral libre para realizar la transferencia lateral desde la silla de ruedas:  
+Anchura: 80 cm. Profundidad: 120 cm. 
+o Altura barras auxiliares respecto al suelo: entre 70 cm y 75 cm. 
+o Altura de barras auxiliares respecto a asiento de inodoro: entre 20 cm y 25 cm. 
+o Distancia entre ejes de barras auxiliares: entre 65 cm y 70 cm. 
+o Distancia entre ejes de barras y eje de inodoro: entre 32.5 cm y 35 cm. 
+o Longitud de barras auxiliares: entre 80 cm y 90 cm. 
+o Diámetro de sección transversal de barras: entre 4 cm y 6 cm. 
+o Distancia entre la barra rígida y paramento vertical: 5 cm. 
+Ducha 
+ 
+o Pendiente de planos inclinados de plato de ducha: 2%. 
+o Diámetro de orificios de rejilla para evacuación de aguas: 8 mm. 
+o Ancho de paso hacia la ducha: entre 100 cm y 120 cm (en caso de rotación a 
+90º para acceder a la ducha). 
+o Plato de ducha: Anchura: 85 cm. Longitud: 120 cm. 
+o Si el recinto es de uso exclusivo para la ducha será de: 150 cm de anchura x 
+150 cm de profundidad. 
+o Asiento de ducha abatible: Dimensiones: 50 cm x 50 cm. Altura: entre: 43 cm y 
+47 cm. 
+o Espacio libre de obstáculos junto al lateral del asiento abatible:  80 cm de 
+anchura y 120 cm de profundidad. 
+o Barras auxiliares:  
+Altura de barra auxiliar horizontal: 75 cm. 
+Altura borde inferior de barra vertical: entre 70 cm y 80 cm. 
+Altura borde superior de barra vertical: entre 190 cm y 200 cm. 
+Longitud de las barras: entre 80 cm y 90 cm. 
+Distancia entre ejes de barras (equidistantes del eje longitudinal del asiento): 65 
+cm - 70 cm. 
+Distancia de las barras al eje del asiento de la ducha: entre 32,5 cm y 35 cm. 
+Diámetro circular de las barras: entre 4 cm y 6 cm. 
+o Altura de grifería tipo monomando: entre 70 cm y 120 cm. 
+o Distancia horizontal desde el asiento a la grifería: 60 cm. 
+o Altura de accesorios que dan servicio a la ducha: 90 cm.  
+Requisitos 
+generales 
+o Altura de mecanismos de accionamiento: entre 85 cm y 120 cm. 
+o Altura de enchufes: entre 40 cm y 120 cm. 
+o Distancia de los mecanismos de accionamiento a las esquinas: 60 cm. 
+o Radio de alcance máximo de los accesorios con respecto a los ejes del 
+aparato sanitario al que dan servicio: 100 cm. 
+o Altura del sistema de solicitud de ayuda: 40 cm. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 8 of 13]
+Guía básica de accesibilidad para centros educativos 
+ 
+ 
+ 
+ 
+ 
+9 
+Mobiliario 
+ 
+Tanto en las aulas como los espacios comunes deberá contemplar las siguientes medidas: 
+ 
+ 
+Mobiliario 
+de 
+atención al 
+público:  
+o Altura de mostrador a dos alturas: 72 cm y 85 cm. 
+o Altura libre de aproximación al mostrador: 70 cm. 
+o Anchura libre de aproximación al mostrador: 80 cm. 
+Altura de 
+sillas y 
+mesas 
+o Altura inferior de mesas sin elementos transversales en su interior: 70 cm. 
+o Altura de asiento en sillas: entre 40 cm y 55 cm. 
+Altura de 
+barra en 
+comedores 
+o Altura de barra de auto-servicio: 80 cm- 85 cm. 
+o Altura repisa inferior en barra: 45 cm. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Se debe incorporar la idea de accesibilidad como cadena.  El abordaje de 
+actuaciones puntuales en un centro educativo es insuficiente, debiendo existir 
+una estrategia global de accesibilidad que facilite el uso y disfrute, cómodo, 
+seguro y autónomo de toda la comunidad educativa. 
+Respetar la cadena de la accesibilidad facilita a las personas 
+desarrollar una vida en igualdad de condiciones. Implica 
+maniobrabilidad y usabilidad de forma continua en todos sus 
+elementos: 
+ 
+ Itinerarios  
+ Transporte público 
+ Espacios reservados  
+ Edificación  
+ Las tecnologías para la Información, el Aprendizaje y la 
+Comunicación (TIC/TAC). 
+ Localización, señalización, identificación de espacios 
+interiores. 
+ Comunicación: audioguías, lengua de signos, comunicación 
+alternativa y aumentativa, bucle magnético, etc.   
+
+[PDF page 9 of 13]
+15/01/2020 
+ 
+8 
+ 
+Normativa de referencia 
+ 
+Normativa estatal 
+ Real Decreto 505/2007, de 20 de 
+abril, por el que se aprueban las 
+condiciones básicas de accesibilidad 
+y no discriminación de las personas 
+con discapacidad para el acceso y 
+utilización de los espacios públicos 
+urbanizados y edificaciones. 
+ Real Decreto 1544/2007, de 23 de 
+noviembre, por el que se regulan las 
+condiciones básicas de accesibilidad 
+y no discriminación para el acceso y 
+utilización de los modos de 
+transporte para personas con 
+discapacidad. 
+ Ley 49/2007, de 26 de diciembre, 
+por la que se establece el régimen 
+de infracciones y sanciones en 
+materia de igualdad de 
+oportunidades, no discriminación y 
+accesibilidad universal de las 
+personas con discapacidad. 
+Normativa autonómica 
+ Andalucía 
+o Decreto 293/2009, de 7 de julio, 
+por el que se aprueba el 
+reglamento que regula las normas 
+para la accesibilidad en las 
+infraestructuras, el urbanismo, la 
+edificación y el transporte en 
+Andalucía. 
+ Principado de Asturias 
+o Ley 5/1995, de 6 de abril, de 
+promoción de la accesibilidad y 
+supresión de barreras. 
+ Canarias 
+o Ley 8/1995, de 6 de abril, de 
+accesibilidad y supresión de 
+barreras físicas y de la 
+comunicación. 
+ 
+ Cantabria 
+o Ley 3/1996, de 24 de 
+septiembre, sobre accesibilidad y 
+supresión de barreras 
+arquitectónicas, urbanísticas y de 
+la comunicación. 
+ Castilla – La Mancha 
+o Ley 1/1994, de 24 de mayo, de 
+accesibilidad y eliminación de 
+barreras en Castilla-La Mancha. 
+ Castilla y León 
+o Ley 3/1998, de 24 de junio, de 
+accesibilidad y supresión de 
+barreras. 
+ Catalunya 
+o Ley 13/2014, de 30 de octubre, 
+de accesibilidad. 
+ Ceuta 
+o Ordenanza para la Accesibilidad y 
+Eliminación de Barreras 
+Arquitectónicas, Urbanísticas, del 
+Transporte y de la Comunicación. 
+ Comunidad de Madrid 
+o Ley 8/1993, de 22 de junio, de 
+promoción de la accesibilidad y 
+supresión de barreras 
+arquitectónicas (Actualizado en 
+agosto de 2007). 
+ Comunidad de Navarra 
+o Ley Foral 5/2010, de 6 de abril, 
+de accesibilidad universal y 
+diseño para todas las personas. 
+
+[PDF page 10 of 13]
+Guía básica de accesibilidad para centros educativos 
+ 
+ 
+ 
+ 
+ 
+9 
+ Comunidad de Valencia 
+o Ley 9/2009, de 20 de noviembre, 
+de la Generalitat, de Accesibilidad 
+Universal al Sistema de 
+Transportes de la Comunitat 
+Valenciana. 
+o Ley 1/1998, de 5 de mayo, de 
+accesibilidad y supresión de 
+barreras arquitectónicas, 
+urbanísticas y de la 
+comunicación. 
+ Extremadura 
+o Ley 6/2002, de 27 de junio, de 
+medidas de apoyo en materia de 
+autopromoción de viviendas, 
+accesibilidad y suelo. 
+o Ley 8/1997, de 18 de junio, de 
+promoción de la accesibilidad en 
+Extremadura. 
+ Galicia 
+o Ley 8/1997, de 20 de agosto, de 
+accesibilidad y supresión de 
+barreras en la Comunidad 
+Autónoma de Galicia. 
+o Ley 10/2014, de 3 de diciembre, 
+de accesibilidad. 
+ Illes Balears 
+o Ley 3/1993, de 4 de mayo, para 
+la mejora de la accesibilidad y de 
+la supresión de las barreras 
+arquitectónicas. 
+o Ley 8/2017, de 3 de agosto, de 
+accesibilidad universal de las 
+Illes Balears. 
+ 
+ 
+ 
+ 
+ 
+ La Rioja 
+o Ley 5/1994, de 19 de julio, de 
+supresión de barreras 
+arquitectónicas y promoción de la 
+accesibilidad. 
+ Melilla 
+o Ordenanza de Accesibilidad y 
+Eliminación de Barreras 
+Arquitectónicas en la Ciudad 
+Autónoma de Melilla. 
+ País Vasco 
+o Decreto 59/1981 de 23 de 
+marzo, sobre normativa para la 
+supresión de barreras 
+urbanísticas. 
+o Ley 20/97, de 4 de diciembre, 
+para la promoción de la 
+accesibilidad. 
+ Región de Murcia 
+o Ley 5/1995, de 7 de abril, de 
+condiciones de habitabilidad en 
+edificios de viviendas y promoción 
+de la accesibilidad general. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 11 of 13]
+ 
+15/01/2020 
+ 
+8 
+ 
+Propuestas de actividades 
+para la mejora de la 
+accesibilidad de tu centro 
+educativo  
+ 
+1. Oficina del Defensor de la 
+Accesibilidad en el centro 
+ 
+Crea la Oficina del Defensor de la 
+accesibilidad en tu centro. Un equipo 
+mixto de Equipo directivo, profesorado, 
+alumnado y familias. 
+Esta oficina tendrá como funciones 
+esenciales: 
+• 
+Informar, sensibilizar y formar a la 
+comunidad educativa sobre los 
+conceptos de accesibilidad y diseño 
+universal.  
+• 
+Elaborar el informe de accesibilidad 
+del centro y su entorno. 
+• 
+Articular una fórmula de recogida de 
+las incidencias de accesibilidad. 
+• 
+Recogerlas y gestionarlas de forma 
+propositiva con las personas y 
+organismos responsables de su 
+solución. 
+• 
+Comunicar el resultado de gestión de 
+estas incidencias. 
+• 
+Estudiar y proponer mejoras globales 
+para la mejora de la accesibilidad del 
+centro. 
+• 
+Organizar una Jornada de Exposición 
+de Aprendizajes y resultados 
+obtenidos 
+ 
+ 
+ 
+ 
+2. Señalética accesible para 
+todas las personas 
+ 
+Crea grupos mixtos de diferentes edades 
+y composición para diseñar la señalética 
+del Centro (Experto/a, equipo directivo, 
+profesorado, alumnado y familias) con la 
+finalidad de facilitar el tránsito por todo el 
+centro y para todas las personas que 
+conforman la comunidad educativa. 
+Las actividades estarán relacionadas con 
+la adquisición y puesta en práctica de los 
+siguientes conocimientos y habilidades: 
+• 
+Señalética. Conceptos Generales. 
+• 
+Comunicación. Dificultades y 
+alternativas a las barreras de la 
+accesibilidad y la comunicación. 
+• 
+Simbología universal. 
+• 
+Innovación y creatividad. 
+• 
+Diseño. 
+• 
+Uso de las TIC. 
+Con los conocimientos adquiridos se 
+puede diseñar y realizar la “Señalética 
+del Centro” con la participación de los 
+equipos formados y otros nuevos que 
+puedan participar aprovechando el 
+conocimiento y la experiencia adquirida, 
+en función de las necesidades que se 
+hayan ido detectando. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2. Patios y Espacios Comunes 
+inclusivos y accesibles 
+Diseña para tu centro un proyecto de 
+patio inclusivo y accesible para la 
+diversidad de personas que conforman la 
+comunidad educativa. 
+
+[PDF page 12 of 13]
+Guía básica de accesibilidad para centros educativos 
+ 
+ 
+ 
+ 
+ 
+9 
+El concepto de patio inclusivo va más allá 
+del diseño de actividades inclusivas en el 
+tiempo de recreo o comedor. Se trata de 
+dotar al espacio con diversos rincones, 
+infraestructuras y diseños que dan 
+respuesta una gran variedad de 
+intereses, principalmente del alumnado, 
+pero que también puede dar respuesta a 
+otros usos. 
+ 
+Crea uno o varios equipos de diferentes 
+edades y composición para diseñar la 
+propuesta de Patio y Espacios Comunes 
+inclusivos (Experto/a, equipo directivo, 
+profesorado, alumnado y familias) con la 
+finalidad de: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+• 
+Conocer el concepto amplio de 
+patios y espacios inclusivos. 
+• 
+Realiza un autodiagnóstico de tu 
+centro educativo.  
+• 
+Conoce ejemplos actuales y 
+experiencias reales. 
+• 
+Realiza un proyecto de patio y 
+espacios inclusivos y accesibles para 
+desarrollar en tu propio centro 
+educativo.  
+• 
+Incorpora la naturaleza en el entorno 
+educativo. 
+• 
+Conoce y utilizas determinados 
+diseños y elementos arquitectónicos, 
+así como la diversidad de materiales 
+que pueden contribuir al diseño. 
+• 
+Analiza e incorpora los elementos de 
+accesibilidad universal que sean 
+necesarios 
+• 
+Preséntalo en el Centro a toda la 
+comunidad educativa. Implícala en el 
+proyecto. 
+• 
+Gestiona con los organismos 
+pertinentes la realización práctica 
+del proyecto. 
+ 
+ 
+Contacta con 
+COCEMFE: 
+ 
+C/ Luis Cabrera, 63 
+28002 Madrid 
+Tfno.: 91 744 36 00 
+Email: 
+educacion@cocemfe.es 
+
+[PDF page 13 of 13]
+ 
+ 
+4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Material elaborado con la 
+colaboración de: 

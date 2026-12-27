@@ -1,0 +1,201 @@
+{
+"w": {
+"ref_id": "REF-01003",
+"field": "processing_blocked_reason",
+"changed": true,
+"was_chars": 0,
+"now_chars": 9
+},
+"O": {
+"ref_id": "REF-01274",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "ES-608",
+"dry_run": false
+},
+"cO": {
+"candidate_id": 1001,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01274",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 737 --ref-id REF-01274 --reason ... --session ..."
+},
+"lO": {
+"exec_id": 737,
+"ref_id": "REF-01274",
+"changed": true,
+"edge_added": true,
+"candidates": [
+1001
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"tO": {
+"translation_id": 7018,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"E": {
+"ref_id": "REF-01275",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "ES-609",
+"dry_run": false
+},
+"cE": {
+"candidate_id": 999,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01275",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 738 --ref-id REF-01275 --reason ... --session ..."
+},
+"lE": {
+"exec_id": 738,
+"ref_id": "REF-01275",
+"changed": true,
+"edge_added": true,
+"candidates": [
+999
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"tE": {
+"translation_id": 7019,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"D": {
+"ref_id": "REF-01276",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "ES-610",
+"dry_run": false
+},
+"cD": {
+"candidate_id": 998,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01276",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 745 --ref-id REF-01276 --reason ... --session ..."
+},
+"lD": {
+"exec_id": 745,
+"ref_id": "REF-01276",
+"changed": true,
+"edge_added": true,
+"candidates": [
+998
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"tD": {
+"translation_id": 7020,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"sOvisual-impairment-built-environment": {
+"ref_id": "REF-01274",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "ES-611",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The whole handbook is by the Spanish organisation of the blind, for blind and low-vision people.",
+"dry_run": false
+},
+"sOaccessible-circulation-geometry": {
+"ref_id": "REF-01274",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "ES-612",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It gives widths, heights and slopes for footways, corridors, doors and crossings.",
+"dry_run": false
+},
+"sOstair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01274",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "ES-613",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It says how stairs, ramps, rails, step edges and escalators are to be made for people who see little or nothing.",
+"dry_run": false
+},
+"sOprotactile-tactile-wayfinding": {
+"ref_id": "REF-01274",
+"slug": "protactile-tactile-wayfinding",
+"local_ref_id": "ES-614",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "It says how tactile guide strips and warning strips are to be made and where they are to lie.",
+"dry_run": false
+},
+"sOluminance-contrast-lrv-evidence-base": {
+"ref_id": "REF-01274",
+"slug": "luminance-contrast-lrv-evidence-base",
+"local_ref_id": "ES-615",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It has a chapter on light, contrast and colour for people with low vision.",
+"dry_run": false
+},
+"sEaccessible-circulation-geometry": {
+"ref_id": "REF-01275",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "ES-616",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It gives widths, turning room and slopes for schools.",
+"dry_run": false
+},
+"sEaccessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01275",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "ES-617",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It gives sizes for toilets, washbasins, showers and grab bars in schools.",
+"dry_run": false
+},
+"sDaccessible-circulation-geometry": {
+"ref_id": "REF-01276",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "ES-618",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It says how narrow a passage and how small a turning room may be in an existing building.",
+"dry_run": false
+},
+"sDstair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01276",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "ES-619",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It says how steep and how long a ramp may be in an existing building.",
+"dry_run": false
+},
+"sDresidential-entry-and-threshold": {
+"ref_id": "REF-01276",
+"slug": "residential-entry-and-threshold",
+"local_ref_id": "ES-620",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Its annexes are on the entrance and the lift of existing blocks of flats.",
+"dry_run": false
+}
+}
