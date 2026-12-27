@@ -4430,7 +4430,7 @@ try:
                 r_live = refusal(db.retire_extraction, F78, "TASK-FIXTURE T078", S)
                 still = q("SELECT retired_at FROM source_value_extractions WHERE extraction_id=?", F78)
             finally:
-                w("DELETE FROM specification_extraction_links WHERE specification_id=?", sid78)
+                w("DELETE FROM specification_extraction_roles WHERE specification_id=?", sid78)
                 w("DELETE FROM specifications WHERE specification_id=?", sid78)
             record("T078-03", "retire-extraction refuses a figure a live determination links, naming the determination and "
                    "retire-specification",
@@ -4704,7 +4704,7 @@ try:
         finally:
             c.close()
         integ = sub("scripts/tests/test_db_integrity.py")
-        w("DELETE FROM specification_extraction_links WHERE specification_id=?", sk)
+        w("DELETE FROM specification_extraction_roles WHERE specification_id=?", sk)
         w("DELETE FROM specifications WHERE specification_id=?", sk)
         record("T078-21", "test_db_integrity K02 accounts for live figures only (a retired figure of the parameter is not "
                "owed a link; the check names no defect of the fixture determination)",

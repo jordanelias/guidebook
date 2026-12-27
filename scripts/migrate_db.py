@@ -47,6 +47,8 @@ DB_PATH = Path(os.environ.get("GUIDEBOOK_DB_PATH", "data/guidebook.db"))
 
 SCHEMA_PATTERN = re.compile(r"^(\d{3})_.*\.sql$")
 DATA_PATTERN = re.compile(r"^data_(\d{14})_.*\.sql$")
+# A schema migration that frees much of the file asks for this with a line of its own.
+VACUUM_PATTERN = re.compile(r"^--\s*VACUUM_AFTER\s*$", re.M)
 
 
 def get_user_version(conn) -> int:
@@ -205,6 +207,12 @@ def _apply_atomically(conn, statements, *, label, ledger=None, user_version=None
         except sqlite3.Error as e:
             print(f"    WARNING: could not restore PRAGMA foreign_keys after {label}: {e}",
                   file=sys.stderr)
+
+
+def _vacuum_if_asked(conn, path):
+    """Run after the migration has committed: VACUUM cannot run inside a transaction."""
+    if VACUUM_PATTERN.search(path.read_text(encoding="utf-8")):
+        conn.execute("VACUUM")
 
 
 def data_migrations_table_exists(conn) -> bool:
@@ -396,6 +404,7 @@ def run_migrations(dry_run: bool = False, applied_by_session: str = None):
                 # gate here is OD-7/D7, a separate owner decision, not this fix.
                 _apply_atomically(conn, stmts, label=path.name,
                                   user_version=stamp, fk_blocking=False)
+                _vacuum_if_asked(conn, path)
             final_schema = version
             continue
 
@@ -440,6 +449,7 @@ def rebuild_from_migrations(target_db_path: str):
             stamp = declared_uv if "baseline" in path.name else version
             _apply_atomically(conn, stmts, label=path.name,
                               user_version=stamp, fk_blocking=False)
+            _vacuum_if_asked(conn, path)
             continue
 
         _, ts, migration_id, path = step

@@ -1151,7 +1151,7 @@ try:
     fa3 = run_audit("extraction_follow_up_audit.py")
     record("U07", "the follow-up audit FAILS a live determination governed by a skimmed "
            "figure", fa3.returncode == 1 and "SKIMMED" in fa3.stdout, fa3.stdout[-300:])
-    x("DELETE FROM specification_extraction_links WHERE specification_id=?", LIVE)
+    x("DELETE FROM specification_extraction_roles WHERE specification_id=?", LIVE)
     x("UPDATE specifications SET retired_at='t', retired_by_session=?, "
       "retirement_reason='fixture done' WHERE specification_id IN (?, ?)", S, LIVE, SPEC)
     u8 = attempt(resolve_fu, u4.get("follow_up_id"), "fixture: re-checked, it holds", S)
@@ -1177,7 +1177,7 @@ try:
       "exclusion_reason, created_at, created_by_session) VALUES (?, ?, 'excluded', "
       "'fixture: a finding supplies no value', 't', ?)", LIVE2, E_ABS, S)
     fa4 = run_audit("extraction_follow_up_audit.py")
-    x("DELETE FROM specification_extraction_links WHERE specification_id=?", LIVE2)
+    x("DELETE FROM specification_extraction_roles WHERE specification_id=?", LIVE2)
     x("UPDATE specifications SET retired_at='t', retired_by_session=?, "
       "retirement_reason='fixture done' WHERE specification_id=?", S, LIVE2)
     t1_res = attempt(resolve_fu, t1.get("follow_up_id"), "fixture: tested value found", S)
@@ -2495,8 +2495,8 @@ try:
                                          "ON c.scan_id = s.scan_id"),
                             ("v_seed_c", "SELECT count(*) FROM source_clauses")])
     PAGE = (REPO / "scripts" / "generate" / "owner_browser.html").read_text(encoding="utf-8")
-    page_seeded = page_shows(PAGE.replace('"select " + sel(name) + " from " + q(name) + " where rowid',
-                                          '"select * from " + q(name) + " where rowid', 1))
+    page_seeded = page_shows(PAGE.replace('"select " + sel(name) + " from " + q(name) + " where "',
+                                          '"select * from " + q(name) + " where "', 1))
     page_unfiltered = page_shows(PAGE.replace("!(META.hidden[r.name] || []).includes(c.name)", "true", 1))
     sys.path.insert(0, str(REPO / "scripts" / "generate"))
     con = sqlite3.connect(DB)

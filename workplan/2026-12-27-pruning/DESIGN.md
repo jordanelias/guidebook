@@ -48,5 +48,5 @@ either way.
 ## Still to settle before building step 4
 
 Redoing an answer copies its list because any change to the figures marks the answer out of date, and the old
-record is reused only if nothing at all differs. Letting it be reused when links were only added needs step 1 to
-accept links dated after their answer. That must be changed before step 1 merges.
+record is reused only if nothing at all differs. Letting it be reused when links were only added needs links that
+can carry their own date; a later schema change can add that, so step 1 does not wait on it.

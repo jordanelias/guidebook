@@ -213,7 +213,13 @@ function isRetired(t, r) {
 const keyOf = (t, r) => { const p = t.cols.filter((c) => c.pk).sort((a, b) => a.pk - b.pk); return p.length ? p.map((c) => r[c.name]).join(" · ") : "row " + r._rid; };
 // Every row read names its columns (the page's own, less META.hidden): never `*`, so a hidden column is never read.
 const sel = (name) => SCHEMA.tables[name] ? SCHEMA.tables[name].cols.map((c) => q(c.name)).join(", ") : "*";
-const rowidOf = (table, col, val) => one("select rowid from " + q(table) + " where " + q(col) + " = ?", [val]);
+// A WITHOUT ROWID table has no rowid: its rows are ordered, and named in the address, by its key.
+const keyCols = (name) => {
+  const t = SCHEMA.tables[name];
+  return /without\s+rowid/i.test(t.sql) ? t.cols.filter((c) => c.pk).sort((a, b) => a.pk - b.pk).map((c) => q(c.name)) : ["rowid"];
+};
+const ridOf = (name) => keyCols(name).join(" || '.' || ");
+const rowidOf = (table, col, val) => one("select " + ridOf(table) + " from " + q(table) + " where " + q(col) + " = ?", [val]);
 const AUDIT = /(^|_)(created|updated|raised|resolved)_(at|by_session)$|_session$/;
 // The fields a card shows by default, chosen from the data: the most text-like column that is mostly filled (the
 // row's label), then the next three filled columns in table order. The owner can change them per table.
@@ -338,8 +344,8 @@ function tablePage(name) {
   function draw() {
     const w = where(), so = state.sort[name], lim = state.limit[name] || PAGE;
     const total = one("select count(*) from " + q(name) + w.sql, w.params);
-    const order = so && so.col ? " order by " + q(so.col) + (so.desc ? " desc" : "") + ", rowid" : " order by rowid" + (so && so.desc ? " desc" : "");
-    const rows = all("select rowid as _rid, " + sel(name) + " from " + q(name) + w.sql + order + " limit " + lim, w.params);
+    const order = so && so.col ? " order by " + q(so.col) + (so.desc ? " desc" : "") + ", " + keyCols(name).join(", ") : " order by " + keyCols(name).map((c) => c + (so && so.desc ? " desc" : "")).join(", ");
+    const rows = all("select " + ridOf(name) + " as _rid, " + sel(name) + " from " + q(name) + w.sql + order + " limit " + lim, w.params);
     fill(list, rows.map((r) => h("a", { class: "card" + (isRetired(t, r) ? " retired" : ""), href: "#r-" + slug(name) + "-" + r._rid },
       h("span", { class: "top" }, h("span", { class: "ttl" }, keyOf(t, r)), isRetired(t, r) ? h("span", { class: "chip" }, "retired") : null),
       fields.filter((f) => f in r).map((f) => h("span", { class: "kv" }, h("span", { class: "k" }, f), h("span", { class: "v" }, value(r[f])))))));
@@ -385,7 +391,7 @@ function fieldsOf(t, r) {
 function rowPage(name, rid) {
   const t = SCHEMA.tables[name];
   if (!t) return notFound(name);
-  const r = all("select " + sel(name) + " from " + q(name) + " where rowid = ?", [rid])[0];
+  const r = all("select " + sel(name) + " from " + q(name) + " where " + ridOf(name) + " = ?", [rid])[0];
   if (!r) return notFound(name + " row " + rid);
   r._rid = rid;
   const fields = fieldsOf(t, r);
@@ -505,7 +511,7 @@ function promptCard(p) {
 function rowContext(e, id) {
   const t = SCHEMA.tables[e.table], rid = rowidOf(e.table, e.key, id);
   if (!rid) return [h("p", { class: "gl" }, "The row is no longer in the table.")];
-  const r = all("select " + sel(e.table) + " from " + q(e.table) + " where rowid = ?", [rid])[0];
+  const r = all("select " + sel(e.table) + " from " + q(e.table) + " where " + ridOf(e.table) + " = ?", [rid])[0];
   const note = (e.notes || {})[String(id)];
   const out = [note ? h("p", { class: "note" }, note) : null, h("div", { class: "stack" }, fieldsOf(t, r)), h("a", { href: "#r-" + slug(e.table) + "-" + rid }, "Open the row page")];
   const sub = e.subject && SCHEMA.tables[r[e.subject.table_col]];
@@ -596,7 +602,7 @@ function route() {
     else if (hash === "waiting") { page = waitingPage(); title = "Waiting on you"; }
     else if (hash.startsWith("t-")) { title = unslug(hash.slice(2)); page = tablePage(title); }
     else if (hash.startsWith("v-")) { title = unslug(hash.slice(2)); page = viewPage(title); }
-    else if (hash.startsWith("r-")) { const i = hash.lastIndexOf("-"); title = unslug(hash.slice(2, i)); page = rowPage(title, Number(hash.slice(i + 1))); }
+    else if (hash.startsWith("r-")) { const i = hash.lastIndexOf("-"); title = unslug(hash.slice(2, i)); page = rowPage(title, /^\d+$/.test(hash.slice(i + 1)) ? Number(hash.slice(i + 1)) : hash.slice(i + 1)); }
     else page = notFound(hash);
   } catch (e) { page = [h("p", { class: "err" }, "This page failed to open: " + ((e && e.message) || e))]; }
   document.getElementById("main").replaceChildren(...page.flat().filter(Boolean));

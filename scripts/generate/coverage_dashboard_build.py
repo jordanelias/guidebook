@@ -58,6 +58,7 @@ NAMES = {
     "access_needs": "SELECT need_code, design_obligation FROM access_needs",
     "base_jurisdictions": "SELECT jurisdiction_code, name_en FROM base_jurisdictions",
     "observed_terms": "SELECT observation_id, surface_form FROM observed_terms",
+    "exclusion_reasons": "SELECT reason_id, reason FROM exclusion_reasons",
     "source_value_extractions":
         "SELECT x.extraction_id, COALESCE(a.first_author_last || ' ', '') || COALESCE(e.pub_year, '') || ': ' || "
         "COALESCE(t.canonical_en, '') || COALESCE(' ' || x.claimed_value, '') || COALESCE(' ' || x.claimed_unit, '') "
@@ -404,7 +405,7 @@ def topic_extent(T, searches, slug_of, param_of, slugs, states, retired_row):
         if r["convergence_id"] in conv:
             conv[r["convergence_id"]] |= src[r["ref_id"]]
     spec = {r["specification_id"]: set() for r in T["specifications"]}
-    for r in T["specification_extraction_links"]:
+    for r in T["specification_extraction_roles"]:
         spec[r["specification_id"]] |= all_ex.get(r["extraction_id"], set())
     full = {r["ref_id"] for r in T["source_scans"] if r["text_scope"] == "full" and r["method"] == "full-read"}
     part = {r["ref_id"] for r in T["source_scans"]} - full
