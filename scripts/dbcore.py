@@ -2106,7 +2106,15 @@ def writable_tables(conn) -> list:
     """
     live = {t for (t,) in conn.execute(
         "SELECT name FROM sqlite_master WHERE type='table'")}
-    wanted = (_writer_tables() & live) - set(NOT_CAPTURED)
+    named = _writer_tables()
+    # A writer may name a view (specification_extraction_links): the rows land where that view's INSTEAD OF
+    # trigger inserts them, so those are the tables to capture.
+    for view, sql in conn.execute(
+            "SELECT t.tbl_name, t.sql FROM sqlite_master t JOIN sqlite_master v "
+            "ON v.name = t.tbl_name AND v.type = 'view' WHERE t.type = 'trigger'"):
+        if view in named:
+            named |= set(_INSERT_RE.findall(sql))
+    wanted = (named & live) - set(NOT_CAPTURED)
 
     # Kahn's algorithm over the FK graph restricted to `wanted`. Self-references
     # (base_parameters.merged_into) are skipped: a row pointing at its own table is an

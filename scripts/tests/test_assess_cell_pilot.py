@@ -2805,8 +2805,9 @@ def main():
         expect("KEEP-02: replaying its SQL on the copy as it stood before the engine ran gives the same rows",
                _dump(_retd) == _now)
         _live, _, _rk, _ = _again(_a, "tier", "2026-01-01 00:03", (
-            "UPDATE specification_extraction_links SET exclusion_reason = 'another reason' WHERE rowid = (SELECT rowid FROM "
-            "specification_extraction_links WHERE role = 'excluded' AND specification_id = ? LIMIT 1)", _live))
+            "UPDATE specification_extraction_roles SET reason_id = (SELECT MIN(reason_id) FROM exclusion_reasons WHERE reason_id <> "
+            "specification_extraction_roles.reason_id) WHERE (specification_id, extraction_id) = (SELECT specification_id, extraction_id "
+            "FROM specification_extraction_roles WHERE role = 'excluded' AND specification_id = ? LIMIT 1)", _live))
         _rows = _full(_a)
         expect("KEEP-03: a difference in one stored link reason alone is a difference: a new row replaces the retired one",
                _rk.returncode == 0 and "KEPT:" not in _rk.stdout and max(_rows) > _live and _ptr(_rows, _live) == max(_rows)
