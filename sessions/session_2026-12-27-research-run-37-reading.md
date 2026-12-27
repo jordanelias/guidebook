@@ -59,7 +59,7 @@ The 25 rows it touched were read again by an instance that had written none of t
 
 ## By hand
 
-Five cells, all by the adjudicator, all logged: the mark "citing works looked for" of two sources and the reason beside each, and the words on why REF-01003 could not be read. No verb reaches them.
+Three cells, by the adjudicator, all logged: the mark "citing works looked for" of two sources, and the words on why REF-01003 could not be read. No verb reaches them. A reason the adjudicator wrote beside each mark made the check of sources red, because it marks the whole row as put off; it was taken off again by hand, also logged.
 
 ## What was not done, and why
 
@@ -79,7 +79,7 @@ In the register (`python3 scripts/db.py issues --open`), none patched:
 
 - No verb lowers the mark "citing works looked for" (GAP-1376).
 - No verb mends the words a run writes on why a source could not be read.
-- The size of the database (GAP-1285): 88,449,024 bytes at the start, 92,377,088 at the end. The next runs have room for one or two of this size. The limit set for these runs is 98,000,000.
+- The size of the database (GAP-1285): 88,449,024 bytes at the start, 92,381,184 at the end. The next runs have room for one or two of this size. The limit set for these runs is 98,000,000.
 - Refusals this run met were right and are closed as such.
 
 ## Questions for the owner
