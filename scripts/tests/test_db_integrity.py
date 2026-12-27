@@ -1613,6 +1613,7 @@ def run_checks(db_path):
 
 
 if __name__ == "__main__":
+    dbcore.unpack_db()
     parser = argparse.ArgumentParser()
     parser.add_argument("--db", default=DB_PATH)
     args = parser.parse_args()

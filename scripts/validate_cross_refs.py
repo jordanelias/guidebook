@@ -365,4 +365,6 @@ def main():
 
 
 if __name__ == "__main__":
+    import dbcore
+    dbcore.unpack_db()
     main()

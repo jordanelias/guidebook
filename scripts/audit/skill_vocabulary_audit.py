@@ -211,4 +211,5 @@ def main():
 
 
 if __name__ == "__main__":
+    dbcore.unpack_db()
     sys.exit(main())

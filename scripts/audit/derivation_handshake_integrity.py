@@ -290,4 +290,5 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    dbcore.unpack_db()
     raise SystemExit(main())

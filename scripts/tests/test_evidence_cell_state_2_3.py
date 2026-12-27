@@ -47,6 +47,9 @@ def reject(name, fn, expect=None):
 # ----------------------------------------------------------------------------
 from schemas.evidence_state import EvidenceStateRecord, ConvergenceAssessment  # noqa: E402
 from schemas.enums import EvidenceMarker  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import dbcore  # noqa: E402
+dbcore.unpack_db()
 
 # The glyphs come from the enum, never typed: the row's CHECK holds the same vocabulary.
 M, WEAK = EvidenceMarker.FULL.value, EvidenceMarker.WEAK.value

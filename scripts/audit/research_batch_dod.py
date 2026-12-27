@@ -1869,6 +1869,7 @@ if __name__ == "__main__":
                    help="fail if the committed baseline raises any count above REF "
                         "(default origin/main). Closes the hand-edit amnesty.")
     a = p.parse_args()
+    dbcore.unpack_db()      # the canonical database, held packed by git
     # THE TWO-FORM SESSION ID, AND WHY THIS IS NOT A CONVENIENCE. CLAUDE.md §7: the DB
     # stores the BARE STEM, while `sessions/LATEST-RESEARCH`, `emit_data_migration
     # --session` and `citation_mining_completeness --session` all take the id WITH '.md'.

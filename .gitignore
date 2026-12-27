@@ -6,8 +6,14 @@ data/.test-copy.db
 # working-copy pilot DBs (throwaway; canonical DB is data/guidebook.db)
 working/pilot/*.db
 
+# The database is committed only packed, as data/guidebook.db.gz (owner, 2026-12-27). The file every tool
+# reads is unpacked from it (scripts/dbcore.py, unpack_db).
+data/guidebook.db
+data/guidebook.db.replaced-*
+data/guidebook.db*.tmp
+
 # transient SQLite sidecars from read-only WAL-mode connections (never work product;
-# the canonical DB is committed as a single binary)
+# the canonical DB is committed as a single packed binary)
 data/guidebook.db-shm
 data/guidebook.db-wal
 

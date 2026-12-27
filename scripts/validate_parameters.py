@@ -136,4 +136,5 @@ def validate():
 
 
 if __name__ == "__main__":
+    dbcore.unpack_db()
     validate()

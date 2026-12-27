@@ -2508,6 +2508,7 @@ def main():
     p.add_argument("--ref-id", help="evidence_sources.ref_id this derivation is about")
     p.add_argument("--purpose", default="", help="why this derivation was made")
     a = p.parse_args()
+    dbcore_module().unpack_db()      # the canonical database, held packed by git
     if a.verify_authors and a.all_sessions:
         sys.exit(verify_corpus())
     if not a.session:
