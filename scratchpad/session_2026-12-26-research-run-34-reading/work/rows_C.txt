@@ -1,0 +1,255 @@
+@r1 75 Bathroom,_the_person_who_manages_alone
+Q Mindstekrav til areal: 235 x 235 cm, svarende til 5,5 m2.
+C {vb}; whole room with toilet, washbasin and shower for a person who manages alone, with room to get up from the floor; door opens outwards or slides; corners not used are left out of the reckoning; length and width alike
+R {t}
+S P91 n § 235 § cm § >=
+{B}
+{O}
+{U}
+E Minimum requirement for area: 235 x 235 cm, corresponding to 5.5 m2.
+
+@r2 76 Bathroom,_person_who_manages_with_a_small_aid
+Q Mindstekrav til areal, hvor der ikke er indregnet plads til at komme op fra gulvet, er 300 x 300 cm, svarende til 9 m2.
+C {vb}; whole room with toilet, washbasin and shower for a person who uses a small aid such as a rollator, a helper giving directions; no room to get up from the floor; door opens outwards or slides; length and width alike
+R {tr}
+S P91 n § 300 § cm § >=
+{B}
+{O}
+{U}
+{R}
+E Minimum requirement for area, where no room is reckoned for getting up from the floor, is 300 x 300 cm, corresponding to 9 m2.
+
+@r3 77 Bathroom,_person_who_manages_with_a_small_aid
+Q Mindstekrav til areal, indregnet plads til at komme op fra gulvet ved hjælp af en stol: 325 x 325 cm, svarende til 10,5 m2.
+C {vb}; the same room with space to get up from the floor by a chair; length and width alike
+R {tr}
+S P91 n § 325 § cm § >=
+{B}
+{O}
+{R}
+E Minimum requirement for area, with room reckoned for getting up from the floor by means of a chair: 325 x 325 cm, corresponding to 10.5 m2.
+
+@r4 77 Bathroom,_person_who_manages_with_a_small_aid
+Q Hvis personen får hjælp til at komme op fra gulvet ved hjælp af en oppustelig løftepude|kan areal herunder indgå.
+C {vb}; the same room with space to be raised from the floor by an inflatable cushion; the floor beneath a wall-hung washbasin and toilet counts
+R {tr}
+S P91 n § 400 § cm § >= § § by 350 cm
+S P91 n § 350 § cm § >= § § by 400 cm
+{B}
+{O}
+{R}
+E If the person is helped to get up from the floor by means of an inflatable lifting cushion, the minimum requirement for the size of the area is: 350 x 400 cm, corresponding to 14 m2. With a wall-hung washbasin and toilet the area beneath them can be included.
+
+@r5 82 Bathroom,_person_who_needs_physical_help
+Q Mindstekrav til areal: 450 x 325 cm, svarende til 14,5 m2.
+C {vb}; whole room with toilet, washbasin and shower for a person moved from wheelchair to toilet or commode chair with a standing hoist; no room to be lifted from the floor
+R {tm}
+S P91 n § 450 § cm § >= § § by 325 cm
+S P91 n § 325 § cm § >= § § by 450 cm
+{B}
+{T}
+{O}
+{W}
+E Minimum requirement for area: 450 x 325 cm, corresponding to 14.5 m2.
+
+@r6 83 Bathroom,_room_to_be_lifted_from_the_floor
+Q ved anvendelse af mobil personløfter 535 x 350 cm, svarende til 18,5 m2 • ved anvendelse af rumdækkende loftlift 400 x 350 cm, svarende til 14 m2.
+C {vb}; whole room with toilet, washbasin and shower for a person who needs physical help, with room to be lifted from the floor; only where toilet and washbasin hang on the wall, so that the floor beneath counts; page 85 says the same
+R {tm}
+S P91 n § 535 § cm § >= § § by 350 cm, hoist on wheels
+S P91 n § 400 § cm § >= § § by 350 cm, ceiling hoist that reaches the whole room
+{B}
+{T}
+{O}
+E when a mobile hoist is used 535 x 350 cm, corresponding to 18.5 m2 • when a ceiling hoist covering the whole room is used 400 x 350 cm, corresponding to 14 m2.
+
+@r7 84 Bathroom,_person_who_needs_physical_help
+Q Forflytning til badebækkenstol foregår uden for baderummet. Mindstekrav til areal: 325 x 325 cm, svarende til 10,5 m2.
+C {vb}; whole room with toilet, washbasin and shower for a person in a commode chair with two helpers, moved into the chair outside the bathroom; no room to be lifted from the floor; length and width alike
+R {tb}
+S P91 n § 325 § cm § >=
+{B}
+{O}
+{U}
+{W}
+E Transfer to the commode chair takes place outside the bathroom. Minimum requirement for area: 325 x 325 cm, corresponding to 10.5 m2.
+
+@r8 85 Bathroom,_person_who_needs_physical_help
+Q Mindstekrav til areal, hvis der anvendes elevérbar badebækkenstol: 375 x 375 cm, svarende til 14 m2.
+C {vb}; whole room with toilet, washbasin and shower for a person in a commode chair that can be raised, moved into it outside the bathroom; no room to be lifted from the floor; length and width alike
+R {tb}
+S P91 n § 375 § cm § >=
+{B}
+{O}
+{U}
+{W}
+E Minimum requirement for area, if a commode chair that can be raised is used: 375 x 375 cm, corresponding to 14 m2.
+
+@r9 86 Bathroom,_person_washed_on_a_shower_trolley
+Q Mindstekrav til areal: 325 x 400 cm, svarende til ca. 14 m2.
+C {vb}; room with shower and washbasin, no toilet, for a person washed on a shower trolley and moved onto it elsewhere; no room to be lifted from the floor
+R {tm}
+S P91 n § 400 § cm § >= § § by 325 cm
+S P91 n § 325 § cm § >= § § by 400 cm
+{B}
+{T}
+{U}
+E Minimum requirement for area: 325 x 400 cm, corresponding to about 14 m2.
+
+@r10 86 Bathroom,_person_washed_on_a_shower_trolley
+Q ved anvendelse af rumdækkende loftlift: 400 x 525 cm, svarende til 21 m2.
+C {vb}; room for a person washed on a shower trolley, with room to be lifted from floor to trolley by a ceiling hoist; a hoist on wheels takes 500 by 535 cm
+R {tm}
+S P91 n § 525 § cm § >= § § by 400 cm
+S P91 n § 400 § cm § >= § § by 525 cm
+{B}
+{T}
+{U}
+E when a ceiling hoist covering the whole room is used: 400 x 525 cm, corresponding to 21 m2.
+
+@r11 74 Bathroom,_introduction
+Q Det kan være nødvendigt med enten en mobil personløfter eller en loftlift for at hjælpe personen op fra gulvet. Kan pladsen ikke skaffes på badeværelset, bør der være plads i det tilstødende rum umiddelbart uden for døren.
+C {vb}; where the bathroom has no room to lift a person from the floor
+R {own}
+S T474 q § bør der være plads i det tilstødende rum umiddelbart uden for døren
+{B}
+{T}
+E Either a mobile hoist or a ceiling hoist may be needed to help the person up from the floor. If the space cannot be had in the bathroom, there should be space in the adjoining room immediately outside the door.
+
+@y1 78 At_the_toilet
+Q Toiletkummen bør placeres således, at der er en friplads på 80 cm på begge sider af toilettet.|170 x 200 cm ved toilettet.
+C {vb}; person who manages alone
+R {t}
+S P48 n § 80 § cm § >= § § free floor on each side of the toilet
+S P48 n § 100 § cm § >= § § free floor in front of the toilet, length and width alike
+S P48 n § 200 § cm § >= § § the whole area at the toilet, across it, by 170 cm
+{B}
+{O}
+{K}
+E The toilet bowl should be placed so that there is a free space of 80 cm on both sides of the toilet. In front of the toilet there should be at least 100 x 100 cm, so that the person can manoeuvre to the toilet. This gives a space requirement of at least 170 x 200 cm at the toilet.
+
+@y2 78 At_the_washbasin
+Q Ved håndvasken er der behov for mindst 50 cm friplads|160 x 160 cm omkring håndvasken.
+C {vb}; person who manages alone and stands at the washbasin, the feet under it
+R {t}
+S P61 n § 50 § cm § >= § § free on each side of the washbasin
+S P48 n § 80 § cm § approx § ca. 80 cm § free floor in front of the washbasin
+S P48 n § 160 § cm § >= § § the whole area at the washbasin, length and width alike
+{B}
+{V}
+{K}
+E At the washbasin there is a need for at least 50 cm of free space on both sides and about 80 cm in front of the washbasin, since the person's feet go in under the basin. This gives a space requirement of at least 160 x 160 cm around the washbasin.
+
+@y3 78 At_the_shower
+Q Bruseområdet bør være 120 x 120 cm.
+C {vb}; person who manages alone; inside of the shower area, length and width alike
+R {t}
+S P103 n § 120 § cm § >=
+{B}
+{U}
+{K}
+E The shower area should be 120 x 120 cm.
+
+@y4 78 At_the_shower
+Q Der bør ikke være kant ved brusenichen.
+C {vb}; person who manages alone
+R {own}
+S T189 q § Der bør ikke være kant ved brusenichen
+{B}
+{U}
+{K}
+E There should be no edge at the shower recess.
+
+@y5 79 At_the_toilet_with_a_rollator
+Q Toilettet bør placeres, så der er 80 cm friplads på begge sider.|200 x 220 cm.
+C {vb}; person who uses a rollator, a helper giving directions
+R {tr}
+S P48 n § 80 § cm § >= § § free floor on each side of the toilet
+S P48 n § 150 § cm § >= § § free floor in front of the toilet
+S P48 n § 220 § cm § >= § § the whole area at the toilet, by 200 cm across it
+{B}
+{O}
+{R}
+E The toilet should be placed so that there is 80 cm of free space on both sides. In front of the toilet there should be at least 150 cm for manoeuvring with the rollator. The helper's function is solely to give directions. Minimum requirement for area: 200 x 220 cm.
+
+@y6 79 At_the_washbasin_with_a_rollator
+Q Der skal være plads til, at personen sidder på badebænken|205 x 300 cm.
+C {vb}; person who sits on a bench at the washbasin and gets up with a rollator; a helper can stand on either side of the basin
+R {tr}
+S P48 n § 300 § cm § >= § § the whole area at the washbasin, across it, by 205 cm
+{B}
+{V}
+{R}
+E There must be room for the person to sit on the shower bench and for the helper to stand on both sides of the washbasin. There must also be room for the person to get up and sit down by means of a rollator. The area around the washbasin should be 205 x 300 cm.
+
+@y7 80 At_the_shower_with_a_rollator
+Q Personen har behov for at sidde på en badebænk under brusebadet|250 x 250 cm.
+C {vb}; person who sits on a bench to shower and comes with a rollator, a helper giving directions; length and width alike
+R {tr}
+S P48 n § 250 § cm § >=
+{B}
+{U}
+{R}
+E The person needs to sit on a shower bench during the shower, and there must be room to manoeuvre with a rollator. The person may need verbal directions from a helper and possibly to be handed a towel. Minimum requirement for area: 250 x 250 cm.
+
+@y8 89 At_the_toilet_in_a_commode_chair
+Q Brug af badebækkenstol over toilet|da badebækkenstolen også tager plads.
+C {vb}; person rolled over the toilet in a commode chair, a helper on each side
+R {tb}
+S P48 n § 125 § cm § >= § § free floor on each side of the toilet
+S P48 n § 320 § cm § >= § § the whole area at the toilet, by 300 cm
+{B}
+{O}
+{W}
+E Use of a commode chair over the toilet, with room for a helper on each side of the toilet and with room to manoeuvre in front of the toilet, requires 320 x 300 cm. There must be 125 cm of free space on each side of the toilet, since the commode chair also takes up room.
+
+@y9 89 At_the_toilet_with_a_standing_hoist
+Q Brug af stålift ved toilet, med plads til en hjælper på hver side|450 x 300 cm.
+C {vb}; person moved from a wheelchair to the toilet with a standing hoist, a helper on each side; by 300 cm; 125 cm free on each side of the toilet here too
+R {tm}
+S P48 n § 450 § cm § >=
+{B}
+{O}
+{T}
+E Use of a standing hoist at the toilet, with room for a helper on each side of the toilet and with room for passage in front, requires an area of 450 x 300 cm.
+
+@y10 90 At_the_washbasin_in_a_commode_chair_or_wheelchair
+Q Når personen sidder på en badebækkenstol|en lastet kørestol foran håndvasken.
+C {vb}; person at the washbasin in a commode chair, wheelchair or transfer chair, with two helpers
+R {tb}
+S P61 n § 100 § cm § approx § ca. 100 cm § free on each side of the washbasin
+S P48 n § 300 § cm § >= § § the whole area at the washbasin, by 260 cm
+{B}
+{V}
+{W}
+E When the person sits on a commode chair and there must at the same time be room for two helpers, the total area needed is 300 x 260 cm. There must be about 100 cm on each side of the washbasin and room to manoeuvre a loaded wheelchair in front of the washbasin.
+
+@y11 90 At_the_shower_in_a_commode_chair
+Q Pladsbehovet er mindst 340 x 300 cm, når der skal kunne arbejdes hele vejen rundt om personen.
+C {vb}; person showered in a commode chair by two helpers who reach all round; by 300 cm
+R {tb}
+S P48 n § 340 § cm § >=
+{B}
+{U}
+{W}
+E The space needed is at least 340 x 300 cm if it is to be possible to work all the way round the person.
+
+@y12 91 At_the_shower_on_a_shower_trolley
+Q Pladsbehovet er mindst 420 x 325 cm, når der skal kunne manøvreres og arbejdes hele vejen rundt om personen uden at flytte på bruselejet.
+C {vb}; person washed lying on a shower trolley by two helpers who reach all round; by 325 cm; page 30 gives 320 by 325 cm with one side against the wall
+R {tm}
+S P48 n § 420 § cm § >=
+{B}
+{U}
+{T}
+E The space needed is at least 420 x 325 cm if it is to be possible to manoeuvre and work all the way round the person without moving the shower trolley.
+
+@y13 31 Table_of_activities_at_the_washbasin
+Q Håndvask, elevérbar badebækkenstol 2 330 x 270 cm
+C {vb}; person at the washbasin in a commode chair that can be raised, two helpers; by 270 cm
+R f § mp § self § - § fo § bm
+S P48 n § 330 § cm § =
+{B}
+{V}
+{W}
+E Washbasin, commode chair that can be raised 2 330 x 270 cm

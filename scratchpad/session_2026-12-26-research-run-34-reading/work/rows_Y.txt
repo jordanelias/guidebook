@@ -1,0 +1,56 @@
+@f1 18 Entrances
+Q skal der anlægges en vandret flade svarende til krav i bygningsreglementet, så det er muligt at stå/holde med sine hjælpe- midler på en en jævn og fast flade, mens man betjener adgangssystemer, låger, postkasser, affaldssortering eller andre faciliteter.
+C {dh}; before entry panels and at all entrances and gates; its size is left to the building regulations
+R {own}
+S T204 q § skal der anlægges en vandret flade
+{Hw}
+E a level area corresponding to the requirements of the building regulations must be made, so that it is possible to stand/stop with one's aids on an even and firm surface while operating entry systems, gates, letter boxes, waste sorting or other facilities.
+
+@f2 16 Caption
+Q En gangbane med fast belægning styrer færdslen og gør det lettere for flere at opleve hav og strand.
+C beach and other soft ground, Denmark (2025); local branches of the disabled people's organisations
+R f § un § - § - § su § nd
+S T194 q § gør det lettere for flere at opleve hav og strand
+{Hw}
+E A footway with a firm surface steers the traffic and makes it easier for more people to experience sea and beach.
+
+@f3 13 Municipal_plans
+Q alle torve skal anlægges med orientende egenskaber i form af belægninger, kanter, naturlige eller anlagte ledelinjer m.m.
+C municipal plans in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; squares; given as an example of wording
+R {own}
+S T028 q § skal anlægges med orientende egenskaber i form af belægninger, kanter, naturlige eller anlagte ledelinjer
+{Hb}
+E all squares must be laid out with orienting features in the form of paving, edges, natural or constructed guide lines, etc.
+
+@f4 18 Wayfinding
+Q Orientering og wayfinding skal være let forståelig og intuitiv, så alle brugere orienteres om færdsel og orientering på området og frem til bygninger og funktioner på området.
+C {dh}; outdoor area and way to buildings
+R {own}
+S T028 q § skal være let forståelig og intuitiv
+L - d460 A-LOWLOAD § c § let forståelig og intuitiv § What is understood at once asks little of memory and attention
+E Orientation and wayfinding must be easy to understand and intuitive, so that all users are oriented about movement and orientation in the area and up to buildings and functions in the area.
+
+@f5 9 Users,_cognitive_disability
+Q Personer med kognitiv funktionsnedsættelse kan være personer, som har svært ved at orientere sig, finde vej, har brug for hvilepladser
+C people with a cognitive disability, as one of four groups to be thought of when a place is planned; Denmark (2025); local branches of the disabled people's organisations
+R f § un § - § - § su § nd
+S T052 q § har brug for hvilepladser
+S T028 q § har svært ved at orientere sig, finde vej
+L - d460 A-LOWLOAD § c § kognitiv funktionsnedsættelse § It is said of people with a cognitive disability, whichever its cause
+E People with a cognitive disability can be people who find it hard to orient themselves, to find their way, need places to rest
+
+@f6 3 Caption
+Q Information med ledelinjer og opmærksomhedsfelt som orientering, der gør det let at finde frem til den.
+C information point, a photograph; Denmark (2025); local branches of the disabled people's organisations
+R f § un § - § - § su § nd
+S T010 q § gør det let at finde frem til den
+{Hb}
+E Information with guide lines and an attention field as orientation, which makes it easy to find the way to it.
+
+@f7 17 Parking,_small_car_parks
+Q Der skal anlægges minimum én parkeringsplads til biler med handicapparkeringstilladelse.
+C {dh}; small car park; in others at least one bay of each of two sizes, the number set by the municipal council
+R {own}
+S T027 q § Der skal anlægges minimum én parkeringsplads til biler med handicapparkeringstilladelse
+{Hp}
+E At least one parking bay for cars with a disabled parking permit must be made.

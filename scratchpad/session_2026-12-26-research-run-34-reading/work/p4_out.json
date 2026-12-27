@@ -1,0 +1,314 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-34-reading/work/p4.json",
+ "rows": [
+  {
+   "id": 10821,
+   "ok": true
+  },
+  {
+   "id": 10822,
+   "ok": true
+  },
+  {
+   "id": 10823,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"the same room\" points at another row, so the setting never says which room or for whom (p. 76). Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who uses a small aid such as a rollator, a helper giving directions, with space to get up from the floor by a chair; door opens outwards or slides; length and width alike"
+    },
+    {
+     "field": "groups",
+     "problem": "The room holds shower and washbasin and is sized for bathing and washing (pp. 76, 82), as the setting says; d510 (washing oneself) is missing, though rows 10821, 10822, 10830 and 10831 have it.",
+     "correct": "add d510 (context): 'brusebad'"
+    }
+   ]
+  },
+  {
+   "id": 10824,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"the same room\" points at another row, so the setting never says which room or for whom (p. 76). Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who uses a small aid such as a rollator, a helper giving directions, with space to be raised from the floor by an inflatable cushion; the floor beneath a wall-hung washbasin and toilet counts; door opens outwards or slides; by 350 cm"
+    },
+    {
+     "field": "groups",
+     "problem": "The room holds shower and washbasin and is sized for bathing and washing (pp. 76, 82), as the setting says; d510 (washing oneself) is missing, though rows 10821, 10822, 10830 and 10831 have it.",
+     "correct": "add d510 (context): 'brusebad'"
+    }
+   ]
+  },
+  {
+   "id": 10825,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"the same room\" points at another row, so the setting never says which room or for whom (p. 76). Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who uses a small aid such as a rollator, a helper giving directions, with space to be raised from the floor by an inflatable cushion; the floor beneath a wall-hung washbasin and toilet counts; door opens outwards or slides; by 400 cm"
+    },
+    {
+     "field": "groups",
+     "problem": "The room holds shower and washbasin and is sized for bathing and washing (pp. 76, 82), as the setting says; d510 (washing oneself) is missing, though rows 10821, 10822, 10830 and 10831 have it.",
+     "correct": "add d510 (context): 'brusebad'"
+    }
+   ]
+  },
+  {
+   "id": 10826,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person moved from wheelchair to toilet or commode chair with a standing hoist; no room to be lifted from the floor; door opens outwards or slides; by 325 cm"
+    },
+    {
+     "field": "groups",
+     "problem": "The room holds shower and washbasin and is sized for bathing and washing (pp. 76, 82), as the setting says; d510 (washing oneself) is missing, though rows 10821, 10822, 10830 and 10831 have it.",
+     "correct": "add d510 (context): 'brusebad'"
+    }
+   ]
+  },
+  {
+   "id": 10827,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person moved from wheelchair to toilet or commode chair with a standing hoist; no room to be lifted from the floor; door opens outwards or slides; by 450 cm"
+    },
+    {
+     "field": "groups",
+     "problem": "The room holds shower and washbasin and is sized for bathing and washing (pp. 76, 82), as the setting says; d510 (washing oneself) is missing, though rows 10821, 10822, 10830 and 10831 have it.",
+     "correct": "add d510 (context): 'brusebad'"
+    }
+   ]
+  },
+  {
+   "id": 10828,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who needs physical help, with room to be lifted from the floor; only where toilet and washbasin hang on the wall, so that the floor beneath counts; page 85 says the same; door opens outwards or slides; by 350 cm, hoist on wheels"
+    },
+    {
+     "field": "groups",
+     "problem": "The room holds shower and washbasin and is sized for bathing and washing (pp. 76, 82), as the setting says; d510 (washing oneself) is missing, though rows 10821, 10822, 10830 and 10831 have it.",
+     "correct": "add d510 (context): 'brusebad'"
+    }
+   ]
+  },
+  {
+   "id": 10829,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who needs physical help, with room to be lifted from the floor; only where toilet and washbasin hang on the wall, so that the floor beneath counts; page 85 says the same; door opens outwards or slides; by 350 cm, ceiling hoist that reaches the whole room"
+    },
+    {
+     "field": "groups",
+     "problem": "The room holds shower and washbasin and is sized for bathing and washing (pp. 76, 82), as the setting says; d510 (washing oneself) is missing, though rows 10821, 10822, 10830 and 10831 have it.",
+     "correct": "add d510 (context): 'brusebad'"
+    }
+   ]
+  },
+  {
+   "id": 10830,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person in a commode chair with two helpers, moved into the chair outside the bathroom; no room to be lifted from the floor; door opens outwards or slides; length and width alike"
+    }
+   ]
+  },
+  {
+   "id": 10831,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person in a commode chair that can be raised, moved into it outside the bathroom; no room to be lifted from the floor; door opens outwards or slides; length and width alike"
+    }
+   ]
+  },
+  {
+   "id": 10832,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room with shower and washbasin, no toilet, for a person washed on a shower trolley and moved onto it elsewhere; no room to be lifted from the floor; door opens outwards or slides; by 325 cm"
+    }
+   ]
+  },
+  {
+   "id": 10833,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room with shower and washbasin, no toilet, for a person washed on a shower trolley and moved onto it elsewhere; no room to be lifted from the floor; door opens outwards or slides; by 400 cm"
+    }
+   ]
+  },
+  {
+   "id": 10834,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room for a person washed on a shower trolley, with room to be lifted from floor to trolley by a ceiling hoist; a hoist on wheels takes 500 by 535 cm; door opens outwards or slides; by 400 cm"
+    }
+   ]
+  },
+  {
+   "id": 10835,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of p. 38 for every measure in the bathroom chapter: reckoned with a door that opens outwards or slides (\"beregnet ud fra, at døren åbner udad eller er en skydedør\"); rows 10821 and 10822 carry it.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room for a person washed on a shower trolley, with room to be lifted from floor to trolley by a ceiling hoist; a hoist on wheels takes 500 by 535 cm; door opens outwards or slides; by 525 cm"
+    }
+   ]
+  },
+  {
+   "id": 10836,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Says the advice was \"tried in a full-size model\"; the source does not say this advice was tried, and the row itself is stated_unmeasured / committee_assertion.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; plain advice, not said to have been tried; where the bathroom has no room to lift a person from the floor"
+    }
+   ]
+  },
+  {
+   "id": 10837,
+   "ok": true
+  },
+  {
+   "id": 10838,
+   "ok": true
+  },
+  {
+   "id": 10839,
+   "ok": true
+  },
+  {
+   "id": 10840,
+   "ok": true
+  },
+  {
+   "id": 10841,
+   "ok": true
+  },
+  {
+   "id": 10842,
+   "ok": true
+  },
+  {
+   "id": 10843,
+   "ok": true
+  },
+  {
+   "id": 10844,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Says the advice was \"tried in a full-size model\"; the source does not say this advice was tried, and the row itself is stated_unmeasured / committee_assertion.",
+     "correct": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; plain advice, not said to have been tried; person who manages alone"
+    }
+   ]
+  },
+  {
+   "id": 10845,
+   "ok": true
+  },
+  {
+   "id": 10846,
+   "ok": true
+  },
+  {
+   "id": 10847,
+   "ok": true
+  },
+  {
+   "id": 10848,
+   "ok": true
+  },
+  {
+   "id": 10849,
+   "ok": true
+  },
+  {
+   "id": 10850,
+   "ok": true
+  },
+  {
+   "id": 10851,
+   "ok": true
+  },
+  {
+   "id": 10852,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage asks for room to bring the wheelchair to the toilet (\"plads til at køre kørestolen til toilettet\"); d465 and A-REACH are missing, though the room for the same transfer (10826) has them.",
+     "correct": "add d465 (context): 'kørestol'; add A-REACH (context): 'kørestol'"
+    }
+   ]
+  },
+  {
+   "id": 10853,
+   "ok": true
+  },
+  {
+   "id": 10854,
+   "ok": true
+  },
+  {
+   "id": 10855,
+   "ok": true
+  },
+  {
+   "id": 10856,
+   "ok": true
+  },
+  {
+   "id": 10857,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Bathroom, person washed on a shower trolley",
+   "page": 86,
+   "quote": "ved anvendelse af mobil personløfter: 500 x 535 m2, svarende til 26,5 m2",
+   "what": "Room 535 by 500 cm (source misprints m2 for cm) with a hoist on wheels to lift from the floor to trolley or stretcher; stands only inside the setting of rows 10834 and 10835, though the ceiling-hoist size beside it has two rows."
+  },
+  {
+   "clause": "Bathroom, introduction",
+   "page": 74,
+   "quote": "Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr som fx skabe, låger, vinduer m.v.",
+   "what": "All bathroom sizes are without other furniture and equipment (cupboards, cupboard doors, windows); extra room must be added. No row or setting of this packet says so."
+  }
+ ]
+}

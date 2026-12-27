@@ -1,0 +1,67 @@
+{
+"gPB": {
+"match_id": "session_2026-12-26-resea-REF-01269-BAR",
+"dry_run": false
+},
+"gPM": {
+"match_id": "session_2026-12-26-resea-REF-01269-MOB",
+"dry_run": false
+},
+"gHMOB": {
+"match_id": "session_2026-12-26-resea-REF-01268-MOB",
+"dry_run": false
+},
+"gHBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01268-BLIND",
+"dry_run": false
+},
+"gHDEAF": {
+"match_id": "session_2026-12-26-resea-REF-01268-DEAF",
+"dry_run": false
+},
+"mPb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mPf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mHb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mHf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1341",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1342",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1343",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1344",
+"dry_run": false
+},
+"cg": {
+"closed": "GAP-1124",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-26 22:24",
+"resolved_by_session": "session_2026-12-26-research-run-34-reading",
+"resolution_kind": "reason",
+"resolution_ref": "Clear door widths for people in larger bodies are held since research run 34, from REF-01269: 100 cm without an aid, 110 cm with a rollator or one helper, 150 cm in a wheelchair, bed or shower trolley with two or more helpers. What is still owed, other measurements and what fat people themselves say, stands in GAP-1344.",
+"dry_run": false
+}
+}

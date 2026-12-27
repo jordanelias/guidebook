@@ -1,0 +1,675 @@
+{
+"A d1 fri passagebredde.obs": {
+"observation_id": 1936,
+"created": true,
+"verbatim": "scoped"
+},
+"A d1 fri passagebredde.adj": {
+"adjudication_id": 1966,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A d1 fri passagebredde.al": {
+"term_id": "TERM-021",
+"alias": "fri passagebredde",
+"language": "da",
+"route": "observation",
+"form_id": 4016,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A d5 frie passagebredde i døråbning.obs": {
+"observation_id": 1937,
+"created": true,
+"verbatim": "scoped"
+},
+"A d5 frie passagebredde i døråbning.adj": {
+"adjudication_id": 1967,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A d5 frie passagebredde i døråbning.al": {
+"term_id": "TERM-021",
+"alias": "frie passagebredde i døråbning",
+"language": "da",
+"route": "observation",
+"form_id": 4017,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A d7 gangbredde.obs": {
+"observation_id": 1938,
+"created": true,
+"verbatim": "scoped"
+},
+"A d7 gangbredde.adj": {
+"adjudication_id": 1968,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A d8 friareal.obs": {
+"observation_id": 1939,
+"created": true,
+"verbatim": "scoped"
+},
+"A d8 friareal.adj": {
+"adjudication_id": 1969,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A d8 friareal.al": {
+"term_id": "TERM-168",
+"alias": "friareal",
+"language": "da",
+"route": "observation",
+"form_id": 4018,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A d4 skydedør.obs": {
+"observation_id": 1940,
+"created": true,
+"verbatim": "scoped"
+},
+"A d4 skydedør.adj": {
+"adjudication_id": 1970,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A d4 skydedør.al": {
+"term_id": "TERM-250",
+"alias": "skydedør",
+"language": "da",
+"route": "observation",
+"form_id": 4019,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A d6 asymmetrisk dobbeltdør.obs": {
+"observation_id": 1941,
+"created": true,
+"verbatim": "scoped"
+},
+"A d6 asymmetrisk dobbeltdør.adj": {
+"adjudication_id": 1971,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A d6 asymmetrisk dobbeltdør.al": {
+"term_id": "TERM-387",
+"alias": "asymmetrisk dobbeltdør",
+"language": "da",
+"route": "observation",
+"form_id": 4020,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A g1 gennemgående uden dørtrin.obs": {
+"observation_id": 1942,
+"created": true,
+"verbatim": "scoped"
+},
+"A g1 gennemgående uden dørtrin.adj": {
+"adjudication_id": 1972,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A g1 gennemgående uden dørtrin.al": {
+"term_id": "TERM-022",
+"alias": "gennemgående uden dørtrin",
+"language": "da",
+"route": "observation",
+"form_id": 4021,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A g3 Fuger mellem fliser.obs": {
+"observation_id": 1943,
+"created": true,
+"verbatim": "scoped"
+},
+"A g3 Fuger mellem fliser.adj": {
+"adjudication_id": 1973,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A w2 loftlift.obs": {
+"observation_id": 1944,
+"created": true,
+"verbatim": "scoped"
+},
+"A w2 loftlift.adj": {
+"adjudication_id": 1974,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A w2 loftlift.al": {
+"term_id": "TERM-474",
+"alias": "loftlift",
+"language": "da",
+"route": "observation",
+"form_id": 4022,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A l1 skjult cisterne.obs": {
+"observation_id": 1945,
+"created": true,
+"verbatim": "scoped"
+},
+"A l1 skjult cisterne.adj": {
+"adjudication_id": 1975,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A l2 sædet på toilettet.obs": {
+"observation_id": 1946,
+"created": true,
+"verbatim": "scoped"
+},
+"A l2 sædet på toilettet.adj": {
+"adjudication_id": 1976,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A l2 sædet på toilettet.al": {
+"term_id": "TERM-432",
+"alias": "sædet på toilettet",
+"language": "da",
+"route": "observation",
+"form_id": 4023,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A l4 gulvstående toilet.obs": {
+"observation_id": 1947,
+"created": true,
+"verbatim": "scoped"
+},
+"A l4 gulvstående toilet.adj": {
+"adjudication_id": 1977,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A l4 gulvstående toilet.al": {
+"term_id": "TERM-292",
+"alias": "gulvstående toilet",
+"language": "da",
+"route": "observation",
+"form_id": 4024,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A l5 væghængt toilet.obs": {
+"observation_id": 1948,
+"created": true,
+"verbatim": "scoped"
+},
+"A l5 væghængt toilet.adj": {
+"adjudication_id": 1978,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A l5 væghængt toilet.al": {
+"term_id": "TERM-307",
+"alias": "væghængt toilet",
+"language": "da",
+"route": "observation",
+"form_id": 4025,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B v1 fri passagebredde.obs": {
+"observation_id": 1949,
+"created": true,
+"verbatim": "scoped"
+},
+"B v1 fri passagebredde.adj": {
+"adjudication_id": 1979,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B v1 fri passagebredde.al": {
+"term_id": "TERM-002",
+"alias": "fri passagebredde",
+"language": "da",
+"route": "observation",
+"form_id": 4026,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-021"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"B v2 vending med kørestol.obs": {
+"observation_id": 1950,
+"created": true,
+"verbatim": "scoped"
+},
+"B v2 vending med kørestol.adj": {
+"adjudication_id": 1980,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B v2 vending med kørestol.al": {
+"term_id": "TERM-003",
+"alias": "vending med kørestol",
+"language": "da",
+"route": "observation",
+"form_id": 4027,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B x2 manøvreareal.obs": {
+"observation_id": 1951,
+"created": true,
+"verbatim": "scoped"
+},
+"B x2 manøvreareal.adj": {
+"adjudication_id": 1981,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B x2 manøvreareal.al": {
+"term_id": "TERM-168",
+"alias": "manøvreareal",
+"language": "da",
+"route": "observation",
+"form_id": 4028,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B x1 manøvre- og passageareal.obs": {
+"observation_id": 1952,
+"created": true,
+"verbatim": "scoped"
+},
+"B x1 manøvre- og passageareal.adj": {
+"adjudication_id": 1982,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B x1 manøvre- og passageareal.al": {
+"term_id": "TERM-168",
+"alias": "manøvre- og passageareal",
+"language": "da",
+"route": "observation",
+"form_id": 4029,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C y1 friplads.obs": {
+"observation_id": 1953,
+"created": true,
+"verbatim": "scoped"
+},
+"C y1 friplads.adj": {
+"adjudication_id": 1983,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C y1 friplads.al": {
+"term_id": "TERM-168",
+"alias": "friplads",
+"language": "da",
+"route": "observation",
+"form_id": 4030,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C y3 Bruseområdet.obs": {
+"observation_id": 1954,
+"created": true,
+"verbatim": "scoped"
+},
+"C y3 Bruseområdet.adj": {
+"adjudication_id": 1984,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C y3 Bruseområdet.al": {
+"term_id": "TERM-370",
+"alias": "Bruseområdet",
+"language": "da",
+"route": "observation",
+"form_id": 4031,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C y4 kant ved brusenichen.obs": {
+"observation_id": 1955,
+"created": true,
+"verbatim": "scoped"
+},
+"C y4 kant ved brusenichen.adj": {
+"adjudication_id": 1985,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"C r1 Mindstekrav til areal.obs": {
+"observation_id": 1956,
+"created": true,
+"verbatim": "scoped"
+},
+"C r1 Mindstekrav til areal.adj": {
+"adjudication_id": 1986,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"D h1 handicapparkeringspladser.obs": {
+"observation_id": 1957,
+"created": true,
+"verbatim": "scoped"
+},
+"D h1 handicapparkeringspladser.adj": {
+"adjudication_id": 1987,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h1 handicapparkeringspladser.al": {
+"term_id": "TERM-027",
+"alias": "handicapparkeringspladser",
+"language": "da",
+"route": "observation",
+"form_id": 4032,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D h2 nedsænket kantsten.obs": {
+"observation_id": 1958,
+"created": true,
+"verbatim": "scoped"
+},
+"D h2 nedsænket kantsten.adj": {
+"adjudication_id": 1988,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h2 nedsænket kantsten.al": {
+"term_id": "TERM-335",
+"alias": "nedsænket kantsten",
+"language": "da",
+"route": "observation",
+"form_id": 4033,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D h8 Adgangsveje.obs": {
+"observation_id": 1959,
+"created": true,
+"verbatim": "scoped"
+},
+"D h8 Adgangsveje.adj": {
+"adjudication_id": 1989,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h8 Adgangsveje.al": {
+"term_id": "TERM-002",
+"alias": "Adgangsveje",
+"language": "da",
+"route": "observation",
+"form_id": 4034,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D h10 opmærksomhedsfelter.obs": {
+"observation_id": 1960,
+"created": true,
+"verbatim": "scoped"
+},
+"D h10 opmærksomhedsfelter.adj": {
+"adjudication_id": 1990,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h10 opmærksomhedsfelter.al": {
+"term_id": "TERM-010",
+"alias": "opmærksomhedsfelter",
+"language": "da",
+"route": "observation",
+"form_id": 4035,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D h11 belægning med ujævn overflade.obs": {
+"observation_id": 1961,
+"created": true,
+"verbatim": "scoped"
+},
+"D h11 belægning med ujævn overflade.adj": {
+"adjudication_id": 1991,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"D h16 skraberist.obs": {
+"observation_id": 1962,
+"created": true,
+"verbatim": "scoped"
+},
+"D h16 skraberist.adj": {
+"adjudication_id": 1992,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h16 skraberist.al": {
+"term_id": "TERM-138",
+"alias": "skraberist",
+"language": "da",
+"route": "observation",
+"form_id": 4036,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D h16 hulstørrelsen.obs": {
+"observation_id": 1963,
+"created": true,
+"verbatim": "scoped"
+},
+"D h16 hulstørrelsen.adj": {
+"adjudication_id": 1993,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h16 hulstørrelsen.al": {
+"term_id": "TERM-122",
+"alias": "hulstørrelsen",
+"language": "da",
+"route": "observation",
+"form_id": 4037,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D h17 vandret flade.obs": {
+"observation_id": 1964,
+"created": true,
+"verbatim": "scoped"
+},
+"D h17 vandret flade.adj": {
+"adjudication_id": 1994,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h17 vandret flade.al": {
+"term_id": "TERM-204",
+"alias": "vandret flade",
+"language": "da",
+"route": "observation",
+"form_id": 4038,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D h20 wayfinding.obs": {
+"observation_id": 1965,
+"created": true,
+"verbatim": "scoped"
+},
+"D h20 wayfinding.adj": {
+"adjudication_id": 1995,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h20 wayfinding.al": {
+"term_id": "TERM-028",
+"alias": "wayfinding",
+"language": "da",
+"route": "observation",
+"form_id": 4039,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D h23 skranke i to højder.obs": {
+"observation_id": 1966,
+"created": true,
+"verbatim": "scoped"
+},
+"D h23 skranke i to højder.adj": {
+"adjudication_id": 1996,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h23 skranke i to højder.al": {
+"term_id": "TERM-226",
+"alias": "skranke i to højder",
+"language": "da",
+"route": "observation",
+"form_id": 4040,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D h24 Brugerinvolveringen.obs": {
+"observation_id": 1967,
+"created": true,
+"verbatim": "scoped"
+},
+"D h24 Brugerinvolveringen.adj": {
+"adjudication_id": 1997,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D h24 Brugerinvolveringen.al": {
+"term_id": "TERM-322",
+"alias": "Brugerinvolveringen",
+"language": "da",
+"route": "observation",
+"form_id": 4041,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A d7 gangbredde.al": {
+"term_id": "TERM-002",
+"alias": "gangbredde",
+"language": "da",
+"route": "observation",
+"form_id": 519,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}
