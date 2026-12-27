@@ -39,7 +39,7 @@ Figures and statements without a group: 118, by the command in `research-run.md`
 
 **Next:** `next-run` names REF-01012 to clear, then Finland in Finnish.
 
-**Test suites.** @@GATE@@
+**Test suites.** The diff-scoped gate ran whole in a clean copy that held only what is committed: 71 checks green, every blocking one among them. Red, and none of them blocking: `scan_debt`, `verified_scan_integrity`, `citation_mining_backlog_t2`, `author_fidelity`, `skill_vocabulary_audit`, `retired_vocabulary`, `code_value_identity_audit`, `translation_pointer_audit`, `test_translations`; run 36 reported the same nine. A first run of the gate had one blocking red, the misplaced deferral named above. The one commit after the gate adds this text and logs only.
 
 The record is `sessions/session_2026-12-27-research-run-37-reading.md`.
 
