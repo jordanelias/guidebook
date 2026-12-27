@@ -8,6 +8,8 @@
 
 The project moves to **Option B (migration-based schema)** from `governance/concurrent-write-architecture-proposal-2026-05-11.md`. Data writes to `data/guidebook.db` now flow through versioned, immutable migration files that git merges cleanly when concurrent sessions emit them.
 
+**Since 2026-12-27** (owner: "compress the database and keep it on github") git holds only `data/guidebook.db.gz`. `data/guidebook.db` is unpacked from it automatically and ignored by git; `migrate_db.py` packs it again. A branch that committed the raw file merges with a modify/delete conflict: `git rm -f data/guidebook.db`, then `python3 scripts/migrate_db.py` (it applies that branch's data migrations and packs). A direct write never packed is lost if a commit from before 2026-12-27 is checked out or merged over it, because git overwrites an ignored file.
+
 ## Why this option
 
 - **Option A (lock file)** doesn't allow concurrent sessions, it serializes them. User asked for clean concurrency.
@@ -57,8 +59,8 @@ python3 scripts/emit_data_migration.py \
 # Apply it to your local DB
 python3 scripts/migrate_db.py --session "session_2026-05-11h-my-work.md"
 
-# Commit BOTH the migration file AND the updated data/guidebook.db
-git add scripts/migrations/data_20260511053900_*.sql data/guidebook.db
+# Commit BOTH the migration file AND the packed database migrate_db.py rewrote
+git add scripts/migrations/data_20260511053900_*.sql data/guidebook.db.gz
 git commit -m "session-name: action [timestamp]"
 ```
 

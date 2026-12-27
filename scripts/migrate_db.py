@@ -366,6 +366,9 @@ def _apply_one_data_migration(conn, migration_id, path, applied_by_session, note
 
 
 def run_migrations(dry_run: bool = False, applied_by_session: str = None):
+    canonical = dbcore.is_canonical(DB_PATH)
+    if canonical:
+        dbcore.unpack_db()
     if not DB_PATH.exists():
         print(f"ERROR: Database not found at {DB_PATH}", file=sys.stderr)
         sys.exit(1)
@@ -423,6 +426,8 @@ def run_migrations(dry_run: bool = False, applied_by_session: str = None):
         applied_count += 1
 
     conn.close()
+    if canonical and not dry_run:
+        dbcore.pack_db()        # git holds only the packed file
     suffix = " [DRY-RUN]" if dry_run else ""
     print(f"\nDone.{suffix} Schema at version {final_schema}; {applied_count} data migration(s) applied.")
 
@@ -461,6 +466,8 @@ def rebuild_from_migrations(target_db_path: str):
             sys.exit(1)
 
     conn.close()
+    if dbcore.is_canonical(target):
+        dbcore.pack_db()
     print(f"Rebuilt {target} successfully.")
 
 

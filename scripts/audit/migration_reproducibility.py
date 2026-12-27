@@ -47,6 +47,8 @@ import sys
 import tempfile
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(REPO_ROOT, "scripts"))
+import dbcore                                                      # noqa: E402
 
 # The invariants are DERIVED, not listed. This was six hardcoded table names --
 # evidence_sources, citation_mining, source_slug_links, gaps, connections, items --
@@ -358,8 +360,38 @@ def deep_compare(committed_path, rebuilt_path):
     return rows, substantive, volatile_only
 
 
+def storage_problems(raw_tracked, raw, packed):
+    """What is wrong with how the canonical database is held. `raw` is None when it is not unpacked."""
+    problems = []
+    if raw_tracked:
+        problems.append("data/guidebook.db is in git's index; only data/guidebook.db.gz may be "
+                        "(git rm --cached data/guidebook.db)")
+    if raw is not None and raw != packed:
+        problems.append("data/guidebook.db differs from what data/guidebook.db.gz holds; "
+                        "python3 scripts/migrate_db.py packs it")
+    return problems
+
+
 def audit(rebuilt_to=None, deep=False):
     committed_path = db_path()
+    held = None
+    if dbcore.is_canonical(committed_path):
+        # What git holds is the packed file, so that is what is compared with the rebuild.
+        if not dbcore.packed_path().exists():
+            print("ERROR: data/guidebook.db.gz not found")
+            return 2
+        packed = dbcore.packed_bytes()
+        raw = dbcore.CANONICAL_DB.read_bytes() if dbcore.CANONICAL_DB.exists() else None
+        problems = storage_problems(dbcore.is_tracked("data/guidebook.db"), raw, packed)
+        if problems:
+            for problem in problems:
+                print(f"ERROR: {problem}")
+            print("VERDICT: FAIL")
+            return 1
+        held = tempfile.NamedTemporaryFile(suffix=".db", prefix="packed_")
+        held.write(packed)
+        held.flush()
+        committed_path = held.name
     if not os.path.exists(committed_path):
         print(f"ERROR: committed DB not found at {committed_path}")
         return 2
@@ -426,8 +458,8 @@ def audit(rebuilt_to=None, deep=False):
     print("=" * 70)
     if mismatches:
         print(f"  ERROR: {len(mismatches)} invariant(s) diverge between the committed DB")
-        print("  and what the migration history produces. Someone wrote to")
-        print("  data/guidebook.db without emitting a data migration.")
+        print("  and what the migration history produces. Someone wrote to the database")
+        print("  without emitting a data migration, or a migration is not packed yet.")
         print("  Per GAP-290, all DB writes go through scripts/emit_data_migration.py.")
         print("VERDICT: FAIL")
         return 1
@@ -486,6 +518,12 @@ def selftest():
 
         _, same = compare(a, a)
         check("identical DBs report no mismatch", not same, str(same))
+
+        check("a packed database with no tracked or differing raw file is accepted",
+              not storage_problems(False, b"x", b"x") and not storage_problems(False, None, b"x"))
+        check("a raw database in git's index IS reported", bool(storage_problems(True, None, b"x")))
+        check("a raw database that differs from the packed file IS reported",
+              bool(storage_problems(False, b"y", b"x")))
 
         _, differ = compare(a, b)
         check("a one-row divergence in `slugs` IS reported",
@@ -688,4 +726,5 @@ def main():
 
 
 if __name__ == "__main__":
+    dbcore.unpack_db()
     sys.exit(main())

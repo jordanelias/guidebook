@@ -326,6 +326,18 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
     def ok(code, msg):
         notes.append(f"{code}: PASS — {msg}")
 
+    # HELD-SOURCE SESSION (owner, 2026-12-27: "fix the check for the runs that never searched"): no search logged and
+    # no source admitted, but rows written from sources already held. R1 and R9 have no subject there. A session with
+    # no rows at all still fails (untouched or misnamed), and one that admitted without searching still fails.
+    held_only = (not allmode
+                 and not _rows(cx, "SELECT 1 FROM search_executions WHERE created_by_session = ? UNION ALL "
+                                   "SELECT 1 FROM evidence_sources WHERE created_by_session = ?", (session, session))
+                 and any(_rows(cx, f'SELECT 1 FROM "{t}" WHERE created_by_session = ? LIMIT 1', (session,))
+                         for t in dbcore.writable_tables(cx)
+                         if "created_by_session" in [c[1] for c in _rows(cx, f'PRAGMA table_info("{t}")')]))
+    held_note = ("NOT APPLICABLE: no search logged and no source admitted; the session wrote rows from sources "
+                 "already held")
+
     # --- R1 Co-1 / Co-2 lived-experience pass -------------------------------------------
     # HARDENED (adversarial pass 2026-07-24): the original accepted a SUBSTRING match in
     # query_text as proof of a Co-1 pass. It therefore PASSED a run with 0 co1/co2-targeted
@@ -358,7 +370,9 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
             (*strata, session, len(strata)))}
         admitted = {r[0] for r in _rows(cx, "SELECT ref_id FROM evidence_sources WHERE created_by_session = ?",
                                         (session,))}
-    if co1 == 0 and co1_src == 0 and co1_waiver == 0 and not (admitted and admitted <= covered):
+    if held_only:
+        ok("R1", held_note)
+    elif co1 == 0 and co1_src == 0 and co1_waiver == 0 and not (admitted and admitted <= covered):
         fail("R1", f"NO Co-1/Co-2 pass: 0 searches targeted co1/co2 and 0 co1/co2 sources "
                    f"admitted ({co1_txt} query text merely MENTIONS lived experience — that is "
                    f"not a Co-1 pass). Co-1 is CO-PRIMARY with T1 (CRPD Art 4.3); "
@@ -811,6 +825,8 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
                       f"search(es) logged, 0 admissions. A zero-yield batch has no identifier "
                       f"to collide with the stash (R14: a zero-yield search is a completed "
                       f"unit of work)")
+        elif held_only:
+            ok("R9a", held_note)
         else:
             fail("R9a", "NOTHING IN SCOPE — this batch admitted no sources AND logged no "
                         "searches, so nothing was examined and nothing was attempted. That is "
@@ -845,6 +861,8 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
         ok("R9b", f"NOTHING TO COLLIDE, and that is an honest result: {n_search} search(es) "
                   f"logged, 0 admissions. A zero-yield batch mints no ref_id, so none can "
                   f"collide with a held identifier (R14)")
+    elif n_adm == 0 and held_only:
+        ok("R9b", held_note)
     elif n_adm == 0:
         fail("R9b", "NOTHING IN SCOPE — this batch admitted no sources AND logged no searches, "
                     "so the identifier collision check examined nothing and nothing was "
@@ -1686,6 +1704,13 @@ def selftest():
         for stratum, when in searches:
             cx.execute(search_sql.replace("VALUES ('s',", f"VALUES ('{name}',"),
                        (stratum, None, "SELFTEST-EARLIER", when))
+    # HELD-SOURCE fixture: one figure written by a session that searched and admitted nothing.
+    cols = [c[1] for c in cx.execute("PRAGMA table_info(source_value_extractions)") if c[1] != "extraction_id"]
+    cx.execute(f"INSERT INTO source_value_extractions ({','.join(cols)}) SELECT "
+               + ",".join("'SELFTEST-HELD'" if c == "created_by_session" else c for c in cols)
+               + " FROM source_value_extractions LIMIT 1")
+    assert cx.execute("SELECT changes()").fetchone()[0] == 1, "HELD fixture wrote no row"
+
     cx.commit(); cx.close()
     # NOTE: inserts above are deliberately NOT wrapped in try/except. If the live schema changes
     # such that this corpus can no longer be built, the selftest must CRASH LOUDLY rather than
@@ -1712,9 +1737,11 @@ def selftest():
         with contextlib.redirect_stdout(zero):
             audit(session="SELFTEST-NO-ADMISSIONS", capture={})
         zero_report = zero.getvalue()
-        r1_late, r1_first = {}, {}
+        r1_late, r1_first, held, empty = {}, {}, {}, {}
         r1_linked = {name: {} for name, *_ in (*linked_cases, *covered_cases)}
         with contextlib.redirect_stdout(io.StringIO()):
+            audit(session="SELFTEST-HELD", capture=held)
+            audit(session="SELFTEST-EMPTY", capture=empty)
             audit(session="SELFTEST-R1-LATE", capture=r1_late)
             audit(session="SELFTEST-R1-FIRST", capture=r1_first)
             for name, got in r1_linked.items():
@@ -1798,6 +1825,10 @@ def selftest():
             count_bad = True
             print(f"  **R1 LINKED ADMISSION WRONG** -- {name}: R1 count {got.get('R1')}, expected {want}; see the "
                   f"LINKED ADMISSIONS and COVERED fixtures in selftest().")
+    if {"R1", "R9a", "R9b"} & set(held) or not {"R1", "R9a", "R9b"} <= set(empty):
+        count_bad = True
+        print(f"  **HELD-SOURCE RULE WRONG** -- a session that wrote from held sources must not fail R1/R9a/R9b "
+              f"(failed: {sorted(held)}) and a session with no rows must fail all three (failed: {sorted(empty)}).")
     # R2's zero-anchor pass must say it asserts nothing (R2-13): a session with no admissions.
     if "EXAMINED: 0 tier-1..3 anchors admitted, so this asserts nothing" not in zero_report:
         count_bad = True
@@ -1869,6 +1900,7 @@ if __name__ == "__main__":
                    help="fail if the committed baseline raises any count above REF "
                         "(default origin/main). Closes the hand-edit amnesty.")
     a = p.parse_args()
+    dbcore.unpack_db()      # the canonical database, held packed by git
     # THE TWO-FORM SESSION ID, AND WHY THIS IS NOT A CONVENIENCE. CLAUDE.md §7: the DB
     # stores the BARE STEM, while `sessions/LATEST-RESEARCH`, `emit_data_migration
     # --session` and `citation_mining_completeness --session` all take the id WITH '.md'.

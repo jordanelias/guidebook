@@ -32,6 +32,20 @@ see workplan/2026-08-20-adversarial-adjudication-a18-aut.md §4.
 import sys,json,os,re,hashlib,datetime,pathlib
 
 
+def unpack_database(d):
+    """A call may have moved data/guidebook.db.gz (pull, checkout, reset, stash): bring the unpacked database up
+    to date before the next read. The code is this checkout's; the call's own tree supplies only data."""
+    try:
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]/"scripts"))
+        import dbcore
+        dbcore.unpack_db()
+        cwd=pathlib.Path(d.get("cwd") or ".").resolve()
+        top=next((p for p in (cwd,*cwd.parents) if (p/"data"/"guidebook.db.gz").exists()),None)
+        if top: dbcore.unpack_db(top/"data"/"guidebook.db")
+    except Exception:
+        pass
+
+
 def open_session(root, sid=None):
     """Stem of the session running NOW, derived. '' when it cannot be told.
 
@@ -254,6 +268,7 @@ def save_result_list(root, stem, d, ts):
 
 try:
     d=json.load(sys.stdin)
+    unpack_database(d)          # before every early exit below, git commands included
     # WebSearch / WebFetch first: neither carries tool_input.command, so the
     # Bash path's `if not c` below would drop them. Nothing past this branch runs
     # for them -- the git and commit-log skips are about Bash commands.

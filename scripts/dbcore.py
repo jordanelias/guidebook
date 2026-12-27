@@ -36,6 +36,8 @@ That relative hop is the one piece of boilerplate consolidation cannot remove. I
 
 import argparse
 import functools
+import gzip
+import hashlib
 import io
 import json
 import math
@@ -45,6 +47,7 @@ import sqlite3
 import subprocess
 import sys
 import uuid
+import zlib
 from collections import namedtuple
 from contextlib import contextmanager
 from datetime import datetime, timezone
@@ -111,6 +114,7 @@ def db_path() -> Path:
     harness resets env between shells; a module-level constant captured at import
     would silently ignore that and write the canonical file.
     """
+    unpack_db()     # whichever file is chosen, the canonical one beside it must not be stale
     return Path(os.environ.get("GUIDEBOOK_DB_PATH", str(REPO_ROOT / "data" / "guidebook.db")))
 
 
@@ -128,6 +132,129 @@ def is_canonical(path=None) -> bool:
         return p.resolve() == CANONICAL_DB.resolve()
     except OSError:
         return False
+
+
+# ---------------------------------------------------------------------------
+# The packed database
+# ---------------------------------------------------------------------------
+# git holds data/guidebook.db.gz and never data/guidebook.db (owner, 2026-12-27: "compress the database and
+# keep it on github"). Every tool still reads data/guidebook.db, which is unpacked here and only here: by
+# db_path() and connect(), by each script that opens the file itself, and by the SessionStart and PostToolUse
+# hooks. migrate_db.py packs it again. No git hook: one would run whatever a checked-out branch ships.
+# A branch that holds the raw file merges as modify/delete: `git rm -f data/guidebook.db`, then
+# `python3 scripts/migrate_db.py` applies that branch's migrations to the merged side's database and packs it.
+# A direct write never packed is lost if a commit from before 2026-12-27 is checked out or merged over it,
+# because git overwrites an ignored file.
+
+# The packed stream restarts at every chunk, so an unchanged stretch of the database packs to unchanged
+# bytes and git can delta one commit's file against the last; a plain gzip stream adds itself whole each time.
+PACK_CHUNK = 32768
+
+
+def packed_path(db=None) -> Path:
+    return Path(f"{db or CANONICAL_DB}.gz")
+
+
+def pack_bytes(raw: bytes) -> bytes:
+    """Deterministic gzip: no file name, mtime 0."""
+    out = io.BytesIO()
+    with gzip.GzipFile(filename="", mode="wb", fileobj=out, compresslevel=6, mtime=0) as gz:
+        for i in range(0, len(raw), PACK_CHUNK):
+            gz.write(raw[i:i + PACK_CHUNK])
+            gz.flush(zlib.Z_FULL_FLUSH)
+    return out.getvalue()
+
+
+def packed_bytes(db=None) -> bytes:
+    """The database the packed file holds."""
+    return gzip.decompress(packed_path(db).read_bytes())
+
+
+def _file_state(path) -> str:
+    st = os.stat(path)
+    return f"{st.st_size}:{st.st_mtime_ns}"
+
+
+def _sha(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def _replace_bytes(path, data: bytes) -> None:
+    tmp = Path(f"{path}.{os.getpid()}.tmp")
+    tmp.write_bytes(data)
+    os.replace(tmp, path)
+
+
+def _stamp_path(db: Path) -> Path:
+    """In the git directory of the database's own worktree, so no checkout ever lists it; beside the
+    database where there is none."""
+    top = db.resolve().parent.parent
+    dot = top / ".git"
+    if dot.is_file():                       # a linked worktree holds "gitdir: <path>"
+        dot = top / dot.read_text().partition(":")[2].strip()
+    return dot / f"{db.name}.stamp" if dot.is_dir() else Path(f"{db}.stamp")
+
+
+def _stamp(db: Path, packed_sha: str, raw_sha: str) -> None:
+    """Record the packed file and the unpacked bytes last seen holding the same database."""
+    _replace_bytes(_stamp_path(db), f"{_file_state(packed_path(db))} {packed_sha} {raw_sha}".encode())
+
+
+def unpack_db(db=None) -> None:
+    """Bring the database up to date with its packed file: unpack when it is missing or the packed file moved.
+
+    Unpacked changes are never lost here. While the packed file holds what it held, a changed database is
+    left alone (migrate_db.py has yet to pack it, and migration_reproducibility goes red until it does).
+    When a new packed file overtakes it, it is kept as `.replaced-<hash of its bytes>`. No packed file (an
+    older commit): nothing to do. When nothing moved, this is two stats and one small read.
+    """
+    db = Path(db or CANONICAL_DB)
+    packed = packed_path(db)
+    if not packed.exists():
+        return
+    stamp = _stamp_path(db)
+    seen = stamp.read_text().split() if stamp.exists() else []
+    state, packed_sha, raw_sha = seen if len(seen) == 3 else ("", "", "")
+    if db.exists() and state == _file_state(packed):
+        return
+    blob = packed.read_bytes()
+    if db.exists() and packed_sha == _sha(blob):        # rewritten with the same content
+        _stamp(db, packed_sha, raw_sha)
+        return
+    raw = gzip.decompress(blob)
+    held = db.read_bytes() if db.exists() else None
+    if held != raw:
+        keep = held is not None and _sha(held) != raw_sha
+        kept = f"{db}.replaced-{_sha(held)[:16]}" if keep else None
+        for sidecar in ("-journal", "-wal", "-shm"):    # they belong to the file being replaced
+            side = Path(f"{db}{sidecar}")
+            if side.exists():
+                os.replace(side, kept + sidecar) if keep else side.unlink()
+        if keep:
+            os.replace(db, kept)
+            print(f"dbcore: {db} held changes that were never packed; kept as {kept}", file=sys.stderr)
+        _replace_bytes(db, raw)
+    _stamp(db, _sha(blob), _sha(raw))
+
+
+def pack_db(db=None) -> None:
+    """Write the database into its packed file, leaving the file alone when it already holds it."""
+    db = Path(db or CANONICAL_DB)
+    raw = db.read_bytes()
+    if not (packed_path(db).exists() and packed_bytes(db) == raw):
+        _replace_bytes(packed_path(db), pack_bytes(raw))
+    _stamp(db, _sha(packed_path(db).read_bytes()), _sha(raw))
+
+
+def db_at(ref: str, dest) -> None:
+    """The database a commit holds, written to `dest`: packed since 2026-12-27, raw before."""
+    for name, unpack in (("data/guidebook.db.gz", gzip.decompress), ("data/guidebook.db", bytes)):
+        got = subprocess.run(["git", "-C", str(REPO_ROOT), "show", f"{ref}:{name}"], capture_output=True)
+        if got.returncode == 0:
+            Path(dest).parent.mkdir(parents=True, exist_ok=True)
+            Path(dest).write_bytes(unpack(got.stdout))
+            return
+    raise Refusal(f"db_at: {ref} holds no database")
 
 
 # ---------------------------------------------------------------------------
@@ -149,6 +276,8 @@ def connect(dry_run: bool = False, readonly: bool = False, path=None):
     The default (delete) is what the committed file already carries.
     """
     target = Path(path) if path is not None else db_path()
+    if is_canonical(target):
+        unpack_db()
     if not readonly and is_canonical(target):
         # CLAUDE.md rule 3: the canonical database is written by migrations only.
         # is_canonical() existed solely to enforce this and had no caller but its own
@@ -2294,6 +2423,50 @@ def _selftest() -> int:
     finally:
         _st_con.close()
 
+    # The packed database: the one unpacking path, on throwaway pairs.
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        (Path(tmp) / "data").mkdir()
+        (Path(tmp) / ".git").mkdir()
+        db = Path(tmp) / "data" / "t.db"
+        one, two, three = b"one " * 20000, b"two " * 20000, b"three " * 20000
+
+        def kept():
+            return {p.read_bytes() for p in db.parent.glob("t.db.replaced-*")}
+
+        def move_packed(raw):
+            packed_path(db).write_bytes(pack_bytes(raw))
+
+        db.write_bytes(one)
+        pack_db(db)
+        first = packed_path(db).read_bytes()
+        check("pack_bytes is deterministic: mtime 0 and the same bytes for the same input",
+              first == pack_bytes(one) and first[4:8] == b"\0\0\0\0")
+        pack_db(db)
+        check("packing unchanged content leaves the packed file alone",
+              packed_path(db).read_bytes() == first)
+        check("the stamp is in the git directory, not beside the database",
+              (Path(tmp) / ".git" / "t.db.stamp").exists() and not Path(f"{db}.stamp").exists())
+        db.unlink()
+        unpack_db(db)
+        check("a missing database is unpacked", db.read_bytes() == one)
+        move_packed(two)
+        unpack_db(db)
+        check("a moved packed file replaces an unchanged database, keeping no copy",
+              db.read_bytes() == two and not kept())
+        db.write_bytes(b"written here")
+        os.utime(packed_path(db), ns=(1, 1))
+        unpack_db(db)
+        check("a changed database is left alone while the packed file holds what it held, rewritten or not",
+              db.read_bytes() == b"written here" and not kept())
+        move_packed(three)
+        unpack_db(db)
+        db.write_bytes(b"written again")
+        move_packed(one)
+        unpack_db(db)
+        check("each changed database a new packed file overtakes is kept under its own name",
+              db.read_bytes() == one and kept() == {b"written here", b"written again"})
+
     # DERIVED, never written by hand. The first draft of this line hardcoded "12"
     # over 11 assertions -- CLAUDE.md §2(b)'s exact defect, in the selftest of the
     # module written to end duplicated facts. Count the list.
@@ -2306,4 +2479,9 @@ if __name__ == "__main__":
     import sys as _sys
     if "--selftest" in _sys.argv:
         raise SystemExit(_selftest())
-    print(__doc__)
+    if "--db-at" in _sys.argv:
+        db_at(*_sys.argv[_sys.argv.index("--db-at") + 1:][:2])
+    elif "--unpack" in _sys.argv:
+        unpack_db()
+    else:
+        print(__doc__)

@@ -228,7 +228,7 @@ either left unwritten or written through verbs the CLI already has; it is never 
 SQL disguised inside the batch's data migration. Batch 20 shipped `link-admission` (a tautology),
 `unlink-admission` (unshippable — its own capture path refused the DELETE) and vacuous pre-write
 checks alongside its rows in one PR, and "every correctness defect was found by running the code,
-not by any gate." `data/guidebook.db` shipping with a SCHEMA-only migration (no `data_*.sql` file
+not by any gate." `data/guidebook.db.gz` shipping with a SCHEMA-only migration (no `data_*.sql` file
 alongside) is not a violation — that is the ordinary shape of a schema bump, not research content.
 → **PARTLY ENFORCED** by `research_tooling_separation` (advisory; DR-2026-09-26-recurring-
 defect-shapes-remediation.md section 6, RC6). `governance/check-registry.yaml` itself classifies
@@ -286,7 +286,12 @@ order*; the table above answers *what a table may hold*. Both are true.
 
 ## 4. Writing the database
 
-`data/guidebook.db`, SQLite, committed as a binary blob. `PRAGMA user_version` is the schema version.
+`data/guidebook.db`, SQLite. `PRAGMA user_version` is the schema version. **git holds it only packed, as
+`data/guidebook.db.gz`** (owner, 2026-12-27: *"compress the database and keep it on github"*). The file every tool
+reads is git-ignored and unpacked automatically (`dbcore.unpack_db`); `migrate_db.py` packs it again, after a spot
+repair too. A branch that committed the raw file merges as modify/delete: `git rm -f data/guidebook.db`, then
+`python3 scripts/migrate_db.py`. A direct write never packed is lost if a commit from before 2026-12-27 is checked
+out or merged over it.
 **There is no `sqlite3` CLI** — use Python, read-only:
 
 ```python

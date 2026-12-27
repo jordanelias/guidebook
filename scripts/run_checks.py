@@ -67,6 +67,8 @@ except ImportError:
     sys.exit(2)
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO_ROOT, "scripts"))
+import dbcore                                                      # noqa: E402
 REGISTRY = os.path.join(REPO_ROOT, "governance", "check-registry.yaml")
 # Two pointers, because one name was being asked to mean two different objects.
 #
@@ -576,6 +578,7 @@ def main():
     batteries = {b.strip() for b in args.battery.split(",")} if args.battery else None
     levels = {l.strip() for l in args.level.split(",")} if args.level else None
 
+    dbcore.unpack_db()      # checks read data/guidebook.db; git holds it packed
     session = read_pointer()
     env = dict(os.environ)
     env.setdefault("GUIDEBOOK_DB_PATH", "data/guidebook.db")

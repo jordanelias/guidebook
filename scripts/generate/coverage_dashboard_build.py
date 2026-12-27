@@ -713,9 +713,12 @@ def main(argv=None):
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         tar = root / "ref.tar"
-        git("archive", "-o", str(tar), sha, "data/guidebook.db", "governance", "scripts", "schemas", "references/project-standards.md")
+        git("archive", "-o", str(tar), sha, "governance", "scripts", "schemas", "references/project-standards.md")
         with tarfile.open(tar) as t:
             t.extractall(root, filter="data")
+        # A subprocess, because `dbcore` below is the ref's own and this checkout's must not shadow it.
+        subprocess.run([sys.executable, str(REPO / "scripts" / "dbcore.py"), "--db-at", sha,
+                        str(root / "data" / "guidebook.db")], check=True)
         data = (a.db or root / "data" / "guidebook.db").resolve()
         os.environ["GUIDEBOOK_DB_PATH"] = str(data)      # db.next_run and db.worklist open the database themselves
         sys.path.insert(0, str(root / "scripts"))

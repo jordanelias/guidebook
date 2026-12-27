@@ -65,6 +65,10 @@ def build(audit_db=None, guidebook_db=None) -> GraphStore:
 
 
 if __name__ == "__main__":
+    import pathlib, sys
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
+    import dbcore
+    dbcore.unpack_db()
     s = build()
     print(s.counts())
     s.close()

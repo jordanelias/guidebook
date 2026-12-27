@@ -56,7 +56,7 @@ _GET "workplan/bpc-rewrite-workplan-2026-05-11.md" /tmp/workplan.md || { echo "H
 P1="?"; ATT_ONLY="?"; UNVERIFIED="?"; VERS_BACKFILL="?"
 RDC_TOTAL="?"; RDC_PAYWALL="?"; ES_TOTAL="?"; REASONING_CON_TARGET="?"
 
-if _GET_BIN "data/guidebook.db" /tmp/guidebook.db; then
+if _GET_BIN "data/guidebook.db.gz" /tmp/guidebook.db.gz && gunzip -f /tmp/guidebook.db.gz; then
   Q() { python3 -c "import sqlite3;print(sqlite3.connect('/tmp/guidebook.db').execute(\"$1\").fetchone()[0])" 2>/dev/null || echo "?"; }
   ES_TOTAL=$(Q "SELECT COUNT(*) FROM evidence_sources")
   P1=$(Q "SELECT COUNT(*) FROM gaps WHERE priority='P1' AND status NOT LIKE 'CLOSED%'")
@@ -72,7 +72,7 @@ if _GET_BIN "data/guidebook.db" /tmp/guidebook.db; then
     RDC_TOTAL=0; RDC_PAYWALL=0
   fi
 else
-  echo "[GAP: data/guidebook.db — not fetched]"
+  echo "[GAP: data/guidebook.db.gz — not fetched]"
 fi
 
 REASONING_CON=$(_GH_LEN "references/connection-reasoning")

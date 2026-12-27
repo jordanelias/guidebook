@@ -27,15 +27,15 @@ home of the distinction the kind glob cannot make:
 FAILS when one changeset contains both. A scratchpad driver script belongs to no
 registered kind and stays allowed either way.
 
-`data/guidebook.db` ITSELF IS A NAMED EXCEPTION, not a bare `data:`-kind path. Every
+`data/guidebook.db.gz` (the raw file before 2026-12-27) IS A NAMED EXCEPTION, not a bare `data:`-kind path. Every
 schema migration ships committed together with the blob it produced -- migrations
 094-097 all did, and that convention long predates RC6, which never proposes splitting a
 schema bump (a `user_version` stamp plus empty tables, zero new or changed rows) into its
-own PR. So `data/guidebook.db` counts as research data only when the SAME changeset also
+own PR. So the database file counts as research data only when the SAME changeset also
 carries a `data_*.sql` migration (unambiguous: a data migration by definition captures
 rows), or carries NO migration file at all (a blob change with no migration behind it is
 already CLAUDE.md rule 3's violation, and this check errs toward flagging it, not hiding
-it). A changeset with `data/guidebook.db` plus ONLY numbered schema migrations is not
+it). A changeset with the database file plus ONLY numbered schema migrations is not
 research data for this check's purposes -- it is a schema-only PR, tooling through and
 through, and phase 1a of this DR's own build is the first specimen of exactly that shape.
 
@@ -62,13 +62,13 @@ def classify_path(path: str, reg: dict, has_data_migration: bool):
     """(is_research_data, is_tooling) for one changed path.
 
     `has_data_migration` is a fact about the WHOLE changeset (whether ANY path in it is a
-    `data_*.sql` migration), needed only to resolve `data/guidebook.db`'s named exception.
+    `data_*.sql` migration), needed only to resolve the database file's named exception.
     """
     kinds, _ = run_checks.classify([path], reg)
     name = Path(path).name
     is_data_migration = bool(migrate_db.DATA_PATTERN.match(name))
     is_schema_kind = "schema" in kinds
-    if path == "data/guidebook.db":
+    if path in ("data/guidebook.db.gz", "data/guidebook.db"):    # packed since 2026-12-27
         # A schema-only changeset (no data migration alongside) is the DB's normal,
         # expected companion change, not research data — see module docstring.
         return has_data_migration, not has_data_migration

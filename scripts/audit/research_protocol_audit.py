@@ -300,4 +300,5 @@ def audit():
 
 
 if __name__ == "__main__":
+    dbcore.unpack_db()
     sys.exit(audit())

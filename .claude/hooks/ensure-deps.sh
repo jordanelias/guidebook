@@ -25,6 +25,9 @@
 
 cd "${CLAUDE_PROJECT_DIR:-.}" 2>/dev/null || true
 
+# git holds the database packed: unpack it.
+python3 scripts/dbcore.py --unpack >&2 || true
+
 DEPS=$(python3 - <<'PY' 2>/dev/null
 try:
     import yaml
