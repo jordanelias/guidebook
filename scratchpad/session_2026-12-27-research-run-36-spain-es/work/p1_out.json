@@ -1,0 +1,234 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-36-spain-es/work/p1.json",
+ "rows": [
+  {
+   "id": 11381,
+   "ok": true
+  },
+  {
+   "id": 11382,
+   "ok": true
+  },
+  {
+   "id": 11383,
+   "ok": true
+  },
+  {
+   "id": 11384,
+   "ok": true
+  },
+  {
+   "id": 11385,
+   "ok": true
+  },
+  {
+   "id": 11386,
+   "ok": true
+  },
+  {
+   "id": 11387,
+   "ok": true
+  },
+  {
+   "id": 11388,
+   "ok": true
+  },
+  {
+   "id": 11389,
+   "ok": true
+  },
+  {
+   "id": 11390,
+   "ok": true
+  },
+  {
+   "id": 11391,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "the cell drops the degree sign the source prints; beside a slope in percent rows, a bare 3 reads as 3 percent (3 degrees is about 5.2 percent)",
+     "correct": "rarely propel longer distances over inclinations of more than 3◦"
+    }
+   ]
+  },
+  {
+   "id": 11392,
+   "ok": true
+  },
+  {
+   "id": 11393,
+   "ok": true
+  },
+  {
+   "id": 11394,
+   "ok": true
+  },
+  {
+   "id": 11395,
+   "ok": true
+  },
+  {
+   "id": 11396,
+   "ok": true
+  },
+  {
+   "id": 11397,
+   "ok": true
+  },
+  {
+   "id": 11398,
+   "ok": true
+  },
+  {
+   "id": 11399,
+   "ok": true
+  },
+  {
+   "id": 11400,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'until then no pictogram is preferred' is not in the source; the provision only says the catalogue is to make one the preferred one, and art. 7.2 g) already puts internationally recognised symbols first",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; a duty of the state's own disability body, three years from publication; the ministry is then to press for its use; the aim is to set one of the existing pictograms as the preferred one"
+    }
+   ]
+  },
+  {
+   "id": 11401,
+   "ok": true
+  },
+  {
+   "id": 11402,
+   "ok": true
+  },
+  {
+   "id": 11403,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "the principle is tolerance of error in the use of anything (spaces, goods, services); the words name no handle, switch or other control. Its sister principles 6 and 8 are filed under universal design",
+     "correct": "universal design"
+    }
+   ]
+  },
+  {
+   "id": 11404,
+   "ok": true
+  },
+  {
+   "id": 11405,
+   "ok": true
+  },
+  {
+   "id": 11406,
+   "ok": true
+  },
+  {
+   "id": 11407,
+   "ok": true
+  },
+  {
+   "id": 11408,
+   "ok": true
+  },
+  {
+   "id": 11409,
+   "ok": true
+  },
+  {
+   "id": 11410,
+   "ok": true
+  },
+  {
+   "id": 11411,
+   "ok": true
+  },
+  {
+   "id": 11412,
+   "ok": true
+  },
+  {
+   "id": 11413,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out art. 7.3 (new public spaces; existing ones only on renovation), and says what art. 41 of the order is about, which the source does not say",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets and squares: developed public spaces newly built, and existing ones when they are renovated (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11414,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out art. 7.3 (new buildings, large works, otherwise only the parts touched); 'adds no measure of its own for them' is not in the source and is contradicted by art. 7.2 (criteria for facilities, in the article on buildings) and arts. 8.2 and 13.3 (stations, museums)",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11415,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out art. 7.3, which limits the conditions of this article to new public spaces and renovated ones, and to new buildings, large works and the parts touched by other works",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11416,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out art. 7.3, which limits the conditions of this article to new public spaces and renovated ones, and to new buildings, large works and the parts touched by other works",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11417,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out art. 7.3, which limits the conditions of this article to new public spaces and renovated ones, and to new buildings, large works and the parts touched by other works",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11418,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out art. 7.3, which limits the conditions of this article to new public spaces and renovated ones, and to new buildings, large works and the parts touched by other works",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; developed public spaces newly built, and existing ones when they are renovated (art. 7.3); new buildings, large works on existing ones, and in other works only the parts the work touches (art. 7.3)"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-00986, 5",
+   "page": 7,
+   "quote": "Especially a transfer to a non-level surface or to a more distant place, as transferring to a car seat, will be very demanding to the shoulder joint.",
+   "what": "transfer to a surface at another height or further away; the authors' statement, not measured"
+  },
+  {
+   "clause": "REF-00986, 1",
+   "page": 2,
+   "quote": "which results in a high prevalence of shoulder pain (39–44 % of wheelchair users (Bossuyt et al., 2024, Liampas et al., 2021))",
+   "what": "shoulder pain among wheelchair users, from earlier studies; harm"
+  }
+ ]
+}

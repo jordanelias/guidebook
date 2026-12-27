@@ -1,0 +1,103 @@
+@a1 6 4
+Q propelling up an incline of 6 % at slow speed is much more demanding to the shoulder joint|approximately three times higher while propelling up the incline
+C {lab}; treadmill, 0.56 m/s for 30 seconds; 6 percent against level; table 3 (a picture) gives a mean force in the shoulder joint of 802 N on the slope and 302 N on the level
+R {ms}
+S P3 q § much more demanding to the shoulder joint than level propulsion
+{W}
+K a2 § named
+
+@a2 4 2.2
+Q Continuous wheelchair propulsion (30 s) on the treadmill at 0.56 m/s at 6 % (3.4|inclination.
+C {lab}; a slope that was tested, not one the study asks for
+R {cn}
+S P3 n § 6 § %
+{W}
+
+@a3 4 2.2
+Q Driving with the wheelchair up a short ramp (12 %|starting from standstill right in front of the ramp.
+C {lab}; a slope that was tested, up and down, over 0.4 m, not one the study asks for
+R {cn}
+S P3 n § 12 § %
+{W}
+
+@a4 2 Abstract
+Q Highest mean glenohumeral contact forces were found during weight relief lift|descending a ramp (997 ± 1043 N)
+C {lab}; ramp of 12 percent, 0.4 m long, from a standstill; the mean over the task, with its standard deviation; table 3 gives 791 N for going up the same ramp; the abstract goes on to give 802 N to fast pushing, which table 3 gives to the slope of 6 percent
+R {ms}
+S P3 q § descending a ramp (997 ± 1043 N)
+{W}
+K a3 § inferred
+
+@a5 5 4
+Q Overcoming short but steep ramps, as it can happen mainly in out|either for pushing up the inclination or for breaking.
+C {lab}; ramp of 12 percent, 0.4 m long, from a standstill; the authors do not say that the force does harm
+R {ms}
+S P3 q § demanding to the shoulder joint
+{W}
+K a3 § inferred
+
+@a6 7 6
+Q Performing WRL and overcome level differences, either by|place the highest load on the shoulder.
+C {lab}; slope of 6 percent on a treadmill and ramp of 12 percent, 0.4 m long, among ten activities of a day; WRL is lifting the body off the seat to relieve pressure
+R {ms}
+S P3 q § place the highest load on the shoulder
+{W}
+K a2 § inferred
+K a3 § inferred
+
+@a7 6 4
+Q three times higher peak GHCF when propelling on an incline of 6.5 % (Holloway et al., 2015)
+C pushing a wheelchair up a slope of 6.5 percent; the greatest force in the shoulder joint, against level; an earlier study as this one reports it
+R f § mp § - § Holloway et al., 2015 § ip § manual_self_propelled
+S P3 q § three times higher peak GHCF
+{W}
+
+@a8 6 4
+Q 3.5 times higher mean and peak GHCF on an incline of 8.3 % incline (Morrow et al., 2010b)
+C pushing a wheelchair up a slope of 8.3 percent; the mean and the greatest force in the shoulder joint, against level; an earlier study as this one reports it
+R f § mp § - § Morrow et al., 2010b § ip § manual_self_propelled
+S P3 q § 3.5 times higher mean and peak GHCF
+{W}
+
+@a9 6 4
+Q 2.2 higher peak GHCF on an incline of 8 % (Kulig et al., 1998)
+C pushing a wheelchair up a slope of 8 percent; the greatest force in the shoulder joint, against level; an earlier study as this one reports it
+R f § mp § - § Kulig et al., 1998 § ip § manual_self_propelled
+S P3 q § 2.2 higher peak GHCF
+{W}
+
+@a10 6 4
+Q If one rotator cuff muscle is producing high forces over a longer time|possibly resulting in a less stable shoulder joint.
+C {lab}; said of pushing up a slope of 6 percent, where all muscles give more force; what the authors think may follow, not measured
+R {ms}
+S P3 q § could lead to local fatigue, possibly resulting in a less stable shoulder joint
+{W}
+H a slope pushed up over a longer time § possibly resulting in a less stable shoulder joint § unnamed § unnamed
+
+@a11 6 4
+Q manual wheelchair users rarely propel longer distances over inclinations of more than 3|are seldom observed (de Vries et al., 2024)
+C daily life of people who push their own wheelchair; an earlier study as this one reports it; it does not say whether they avoid such slopes or meet few
+R f § mp § - § de Vries et al., 2024 § ip § manual_self_propelled
+S P3 q § rarely propel longer distances over inclinations of more than 3◦
+{W}
+
+@a12 6 4
+Q Adding starts, stops and turns to slow propulsion|increases shoulder load (Table 3).
+C {lab}; pushing in a small space, at most three metres and three pushes at a time, with turns and backwards; table 3 gives a mean force in the shoulder joint of 464 N against 302 N
+R {ms}
+S T048 q § increases shoulder load
+{W}
+
+@a13 6 4
+Q On average, 635 turns were detected over a day, with a minimum of 269 and a maximum of 1396 turns (de Vries et al., 2024).
+C daily life of people who push their own wheelchair; turns of more than 30 degrees; an earlier study as this one reports it
+R f § mp § - § de Vries et al., 2024 § ip § manual_self_propelled
+S T048 q § 635 turns
+{W}
+
+@a14 6 4
+Q Manual material handling in front (collect and place a weight of 2 kg to cupboard shelves)|is not so demanding for the shoulder joint (Table 3).
+C {lab}; shelves at 0.35, 0.8, 1.1 and 1.4 m above the ground, and the pocket at the back of the wheelchair; people whose arms and trunk are not weakened
+R {ms}
+S T349 q § not so demanding for the shoulder joint
+L MOB d445 A-REACH § c § manual wheelchair users § The study asks what loads the shoulders of people who push their own wheelchair; those measured were able-bodied § REF-00986

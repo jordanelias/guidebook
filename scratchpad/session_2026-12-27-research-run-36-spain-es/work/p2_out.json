@@ -1,0 +1,326 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-36-spain-es/work/p2.json",
+ "rows": [
+  {
+   "id": 11419,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out art. 7.3: the conditions of article 7 apply to new streets and buildings, and to existing ones only when renovated or worked on.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11420,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out art. 7.3: the conditions of article 7 apply to new streets and buildings, and to existing ones only when renovated or worked on.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; which places these are is not said; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11421,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out art. 7.3: the conditions of article 7 apply to new streets and buildings, and to existing ones only when renovated or worked on.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11422,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out art. 7.3: the conditions of article 7 apply to new streets and buildings, and to existing ones only when renovated or worked on.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11423,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out art. 7.3: the conditions of article 7 apply to new streets and buildings, and to existing ones only when renovated or worked on.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; stimuli such as light, sound or movement, as far as possible; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11424,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out art. 7.3: the conditions of article 7 apply to new streets and buildings, and to existing ones only when renovated or worked on.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; for disabled people who need such a person to use the services there; in new streets and buildings, and in existing ones only on renovation or works (art. 7.3)"
+    }
+   ]
+  },
+  {
+   "id": 11425,
+   "ok": true
+  },
+  {
+   "id": 11426,
+   "ok": true
+  },
+  {
+   "id": 11427,
+   "ok": true
+  },
+  {
+   "id": 11428,
+   "ok": true
+  },
+  {
+   "id": 11429,
+   "ok": true
+  },
+  {
+   "id": 11430,
+   "ok": true
+  },
+  {
+   "id": 11431,
+   "ok": true
+  },
+  {
+   "id": 11432,
+   "ok": true
+  },
+  {
+   "id": 11433,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source asks for staff only \"en su caso\" (where the case calls for it); the condition is left out.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; shops and other goods and services open to the public; beside mechanical and electronic means and assistive products; staff only where the case calls for them (\"en su caso\")"
+    }
+   ]
+  },
+  {
+   "id": 11434,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says \"servicios de urgencias sanitarias\": all health emergency services, not those of hospitals only.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; health emergency services and veterinary emergency services"
+    }
+   ]
+  },
+  {
+   "id": 11435,
+   "ok": true
+  },
+  {
+   "id": 11436,
+   "ok": true
+  },
+  {
+   "id": 11437,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out what the help is for: \"ya sea para formular solicitudes de asistencia jurídica gratuita, interposición de denuncias o presentación de escritos ... en los que no es necesaria asistencia letrada\".",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; court offices and the professional bodies of lawyers and court agents; for people who ask; whether to apply for free legal aid, report an offence or file papers for which no lawyer is needed"
+    }
+   ]
+  },
+  {
+   "id": 11438,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out \"así como a sus organismos públicos vinculados o adscritos\": centres of public bodies attached to the state or a region are bound too, so \"other owners are not bound\" is wrong for them.",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; leaflets and information panels of museums, libraries, archives, concert halls, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them; other owners are not bound; also in another format than writing"
+    }
+   ]
+  },
+  {
+   "id": 11439,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out \"así como a sus organismos públicos vinculados o adscritos\": centres of public bodies attached to the state or a region are bound too (art. 13.2, taken up by \"En estos espacios\" in 13.3).",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them"
+    }
+   ]
+  },
+  {
+   "id": 11440,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out \"así como a sus organismos públicos vinculados o adscritos\": centres of public bodies attached to the state or a region are bound too (art. 13.2, taken up by \"En estos espacios\" in 13.3).",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them"
+    }
+   ]
+  },
+  {
+   "id": 11441,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out \"así como a sus organismos públicos vinculados o adscritos\": centres of public bodies attached to the state or a region are bound too (art. 13.2, taken up by \"En estos espacios\" in 13.3).",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them; an endeavour, not a duty"
+    }
+   ]
+  },
+  {
+   "id": 11442,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out \"así como a sus organismos públicos vinculados o adscritos\": centres of public bodies attached to the state or a region are bound too (art. 13.2, taken up by \"En estos espacios\" in 13.3).",
+     "correct": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; museums, libraries, theatres and other cultural centres owned and run by the state or the regions, or by public bodies attached to them; an endeavour, not a duty"
+    }
+   ]
+  },
+  {
+   "id": 11443,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "The English holds a second sentence (on notices and temporary routes) that the quote does not hold; either cut it or lengthen the quote by the next sentence of art. 3.6.",
+     "correct": "Accessible signage of polling places shall be guaranteed, to ensure that the surroundings and the steps to follow during the voting process are understood."
+    }
+   ]
+  },
+  {
+   "id": 11444,
+   "ok": true
+  },
+  {
+   "id": 11445,
+   "ok": true
+  },
+  {
+   "id": 11446,
+   "ok": true
+  },
+  {
+   "id": 11447,
+   "ok": true
+  },
+  {
+   "id": 11448,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The passage stands under the subheading \"¿A quiénes beneficia la accesibilidad cognitiva?\"; other rows name the subheading.",
+     "correct": "¿A quiénes beneficia la accesibilidad cognitiva?, p. 14"
+    }
+   ]
+  },
+  {
+   "id": 11449,
+   "ok": true
+  },
+  {
+   "id": 11450,
+   "ok": true
+  },
+  {
+   "id": 11451,
+   "ok": true
+  },
+  {
+   "id": 11452,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The passage belongs to the list of principles that p. 18 introduces as those of \"Accesibilidad cognitiva en los centros educativos\" (Belinchón y cols., 2014); that study is not named. root_type then no longer committee_assertion but untraced.",
+     "correct": "Belinchón y cols., 2014"
+    },
+    {
+     "field": "root_type",
+     "problem": "With the study of p. 18 as the origin, committee_assertion does not fit; the work is a study.",
+     "correct": "untraced"
+    }
+   ]
+  },
+  {
+   "id": 11453,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The passage belongs to the list of principles that p. 18 introduces as those of \"Accesibilidad cognitiva en los centros educativos\" (Belinchón y cols., 2014); that study is not named.",
+     "correct": "Belinchón y cols., 2014"
+    }
+   ]
+  },
+  {
+   "id": 11454,
+   "ok": true
+  },
+  {
+   "id": 11455,
+   "ok": true
+  },
+  {
+   "id": 11456,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Annex, art. 8.1",
+   "page": 17,
+   "quote": "En la adaptación de las infraestructuras de transportes se priorizarán aquellas con mayor tránsito.",
+   "what": "Transport infrastructure with the most traffic is to be adapted first"
+  },
+  {
+   "clause": "Annex, art. 9.1 c)",
+   "page": 18,
+   "quote": "Se tendrá en cuenta que el apoyo ofrecido deberá adaptarse si las dificultades cognitivas cursan con otro tipo de dificultades físicas o sensoriales.",
+   "what": "Support in shops and services must be adapted for people who also have physical or sensory difficulties"
+  },
+  {
+   "clause": "Third final provision, new art. 3.4",
+   "page": 11,
+   "quote": "se permitirá que las personas con dificultades cognitivas acudan con una persona de apoyo de su elección",
+   "what": "A support person of their choice is let into the polling place"
+  },
+  {
+   "clause": "Third final provision, new art. 3.5",
+   "page": 11,
+   "quote": "garantizará que en la formación a las personas designadas por la Administración [...] se incluya contenido en materia de accesibilidad universal y ajustes razonables",
+   "what": "Training in accessibility for the staff the administration appoints for polling"
+  },
+  {
+   "clause": "La metodología debe ser participativa e inclusiva",
+   "page": 17,
+   "quote": "consideramos que la evaluación de la accesibilidad cognitiva de entornos sólo puede realizarse mediante una metodología participativa",
+   "what": "The guide's own demand (pp. 17-18): places can be judged only together with the people concerned"
+  },
+  {
+   "clause": "¿Por qué es importante mejorar la accesibilidad cognitiva?",
+   "page": 22,
+   "quote": "Sentimos bienestar emocional, ya que el entorno no nos limita y sentimos control sobre el miedo.",
+   "what": "The favourable finding beside the harm of row 11456 (after Belinchón y cols., 2014)"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+"d1319": {
+"finding_id": 1319,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227004423_2026-12-27-research-run-36-spain-es.sql",
+"disposed_by_session": "session_2026-12-27-research-run-36-spain-es",
+"disposed_at": "2026-12-27 00:44"
+},
+"d1320": {
+"finding_id": 1320,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227004423_2026-12-27-research-run-36-spain-es.sql",
+"disposed_by_session": "session_2026-12-27-research-run-36-spain-es",
+"disposed_at": "2026-12-27 00:44"
+},
+"d1321": {
+"finding_id": 1321,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227004423_2026-12-27-research-run-36-spain-es.sql",
+"disposed_by_session": "session_2026-12-27-research-run-36-spain-es",
+"disposed_at": "2026-12-27 00:44"
+},
+"d1322": {
+"finding_id": 1322,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "True of what a reader sees, but it is what the verb correct-cell writes, as the owner's order to log corrections asks, and no wrong fact stands in the cells. Logged in the issue register for a tooling session (a column of its own for the history). The links repaired in this pass were withdrawn and written again, so their reasons are clean.",
+"disposed_by_session": "session_2026-12-27-research-run-36-spain-es",
+"disposed_at": "2026-12-27 00:44"
+},
+"d1323": {
+"finding_id": 1323,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227004423_2026-12-27-research-run-36-spain-es.sql",
+"disposed_by_session": "session_2026-12-27-research-run-36-spain-es",
+"disposed_at": "2026-12-27 00:44"
+},
+"d1324": {
+"finding_id": 1324,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227004423_2026-12-27-research-run-36-spain-es.sql",
+"disposed_by_session": "session_2026-12-27-research-run-36-spain-es",
+"disposed_at": "2026-12-27 00:44"
+},
+"d1325": {
+"finding_id": 1325,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227004423_2026-12-27-research-run-36-spain-es.sql",
+"disposed_by_session": "session_2026-12-27-research-run-36-spain-es",
+"disposed_at": "2026-12-27 00:44"
+},
+"d1326": {
+"finding_id": 1326,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261227004423_2026-12-27-research-run-36-spain-es.sql",
+"disposed_by_session": "session_2026-12-27-research-run-36-spain-es",
+"disposed_at": "2026-12-27 00:44"
+},
+"close": {
+"pass_id": 65,
+"closed_at": "2026-12-27 00:44",
+"findings": 17,
+"unresolved": {},
+"database_only": {}
+}
+}

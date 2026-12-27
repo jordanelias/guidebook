@@ -1,0 +1,409 @@
+@b1 4 Preamble,_part_I
+Q encuentren barreras insalvables para entenderlo, comprometiendo derechos fundamentales|la salud, entre otros
+C {pr}; people with cognitive difficulties who are sent, for example, a notice of a court or a medical diagnosis
+R {un}
+S T086 q § barreras insalvables para entenderlo
+{I}
+H notices as they are written today § encuentren barreras insalvables para entenderlo § unnamed § unnamed
+E they meet insurmountable barriers to understanding it, which puts at risk fundamental rights such as effective judicial protection, or health, among others
+
+@b2 4 Preamble,_part_I
+Q la accesibilidad cognitiva se ha encontrado hasta el momento prácticamente ausente en las políticas públicas
+C {pr}; the sentence goes on that this keeps people with any kind of cognitive difficulty from living fully, independently and on equal terms
+R {un}
+S T086 q § prácticamente ausente en las políticas públicas
+{I}
+H public policy until now § prácticamente ausente en las políticas públicas § unnamed § unnamed
+E cognitive accessibility has until now been practically absent from public policy
+
+@b3 5 Preamble,_part_I
+Q Las personas con dificultades cognitivas enfrentan, en el entorno rural, mayores barreras que en el entorno urbano|o el aislamiento
+C {pr}; the country against the town
+R {un}
+S T086 q § mayores barreras que en el entorno urbano
+{I}
+H the country as it is § mayores barreras que en el entorno urbano § unnamed § unnamed
+E People with cognitive difficulties face, in rural surroundings, greater barriers than in urban ones in reaching services and in having them adapted, owing to factors such as depopulation, insecure work, the scarcity of services, limited access to transport, the digital divide, the lack of accessibility of housing and surroundings, the scant presence of associations and institutions, the lack of opportunities for leisure and participation, the lower density of social relations, or isolation
+
+@b4 14 Annex,_art._3_n)
+Q Señalización accesible: conjunto de elementos de texto, pictogramas, flechas|perceptibles y comprensibles para todas las personas
+C {es}; what the regulation means by an accessible sign
+R {own}
+S T028 q § perceptibles y comprensibles para todas las personas
+{O}
+E Accessible signage: a set of elements of text, pictograms, arrows and route markings with the function of informing, identifying, orienting, directing or regulating the understanding and use of a space. These signage elements must be perceptible and comprehensible to everyone
+
+@b5 14 Annex,_art._3_l)
+Q los pictogramas para la señalización deben estandarizarse|la evaluación de su comprensibilidad y percepción
+C {es}; pictograms on signs, not those a person uses to speak, which are to fit that person
+R {own}
+S T019 q § deben estandarizarse teniendo en cuenta los referentes consensuados para su diseño y la evaluación de su comprensibilidad y percepción
+{I}
+E pictograms for signage must be standardised taking into account the agreed referents for their design and the evaluation of how well they are understood and perceived
+
+@b6 8 Second_additional_provision
+Q creará un grupo de trabajo técnico y especializado con el objetivo de proponer, en el plazo de tres años|un catálogo de referencia con los pictogramas para la señalización existentes
+C {es}; a duty of the state's own disability body, three years from publication; the ministry is then to press for its use; until then no pictogram is preferred
+R {own}
+S T019 q § en el plazo de tres años desde la publicación del real decreto, un catálogo de referencia con los pictogramas
+{I}
+E shall set up a technical and specialised working group with the aim of proposing, within three years from the publication of the royal decree, a reference catalogue of the existing pictograms for signage
+
+@b7 14 Annex,_art._4.2_a)_3
+Q el diseño será fácil de entender organizando la información según su relevancia|permitiendo que la persona lo use de manera autónoma
+C {es}; a principle for every field of the regulation
+R {own}
+S T086 q § fácil de entender organizando la información según su relevancia
+{I}
+E the design shall be easy to understand, organising the information by its relevance, giving warnings and comments, setting out guides and directions for use or help, and allowing the person to use it on their own
+
+@b8 14 Annex,_art._4.2_a)_4
+Q presentando la información en diferentes formatos, optimizando el contraste, la legibilidad|compatible con productos de apoyo
+C {es}; a principle for every field of the regulation
+R {own}
+S T128 q § presentando la información en diferentes formatos
+{I}
+L - b156 A-AT § c § acceso sensorial § The principle is about taking information in by the senses and through assistive products; the regulation names no group § REF-01272
+E presenting the information in different formats, optimising the contrast, the legibility and the difference between what is fundamental and what is secondary, and in a way compatible with assistive products
+
+@b9 14 Annex,_art._4.2_a)_5
+Q deben reducirse las consecuencias de los errores en el uso cuando no sean intencionados|haciendo accesible lo más usado y menos accesible lo más inseguro
+C {es}; a principle for every field of the regulation
+R {own}
+S T017 q § haciendo accesible lo más usado y menos accesible lo más inseguro
+L ID b164 A-LOWLOAD § c § personas con dificultades cognitivas § The regulation is made for people with cognitive difficulties; article 3 defines intellectual disability among what they come from § REF-01272
+E the consequences of errors in use must be reduced when they are not intentional, by giving warnings, calling the person's attention when there is a danger or risk, and making what is most used accessible and what is least safe less accessible
+
+@b10 14 Annex,_art._4.2_a)_6
+Q se emplea con un mínimo de fatiga psíquica y física permitiendo un uso natural y ergonómico
+C {es}; a principle for every field of the regulation
+R {own}
+S T017 q § un mínimo de fatiga psíquica y física
+L ID b164 A-EFFORT § c § personas con dificultades cognitivas § The regulation is made for people with cognitive difficulties; the principle is about tiring the mind and the body little § REF-01272
+E it is used with a minimum of mental and physical fatigue, allowing a natural and ergonomic use
+
+@b11 14 Annex,_art._4.2_a)_7
+Q permite la personalización de la incidencia de los estímulos sensoriales|puedan usar sus propios recursos de apoyo
+C {es}; a principle for every field of the regulation; either the one or the other
+R {own}
+S T073 q § la personalización de la incidencia de los estímulos sensoriales, como la luz, el sonido o el movimiento
+{S}
+E allows the effect of sensory stimuli such as light, sound or movement to be adjusted to the person, or informs about the environmental conditions so that users can use their own means of support
+
+@b12 14 Annex,_art._4.2_a)_8
+Q se proporcionan el tamaño y el espacio adecuados para el acceso, el alcance, la manipulación y el uso|o la movilidad del usuario
+C {es}; a principle for every field of the regulation; no size is given
+R {own}
+S T017 q § el tamaño y el espacio adecuados para el acceso, el alcance, la manipulación y el uso
+{M}
+L - - A-SIZE § c § independientemente del tamaño del cuerpo del usuario § The principle names the size of the body § REF-01272
+E the right size and space are provided for access, reach, handling and use, whatever the size of the user's body, the user's posture or mobility
+
+@b13 15 Annex,_art._4.2_b)
+Q La accesibilidad cognitiva permite la orientación, de forma eficaz, eficiente y segura|no haciéndole dependiente de otras personas
+C {es}; a principle for every field of the regulation
+R {own}
+S T028 q § de forma eficaz, eficiente y segura, en el espacio
+{O}
+E Cognitive accessibility allows people to find their way effectively, efficiently and safely, in space or in the use of products and services, guaranteeing people's autonomy and not making them dependent on other people
+
+@b14 15 Annex,_art._4.2_c)
+Q la seguridad física implica que cualquier persona pueda comprender las medidas de seguridad que existen en los lugares
+C {es}; a principle for every field of the regulation
+R {own}
+S T:safety q § cualquier persona pueda comprender las medidas de seguridad que existen en los lugares
+{I}
+E physical safety means that anyone can understand the safety measures that exist in places
+
+@b15 15 Annex,_art._4.2_g)
+Q estarán sometidas, cuando sea posible, a procesos de participación|en los que participen personas con dificultades cognitivas
+C {es}; every measure of the regulation; only "when possible"
+R {own}
+S T521 q § equipos especializados en los que participen personas con dificultades cognitivas
+{I}
+E shall be subject, when possible, to processes of participation, verification and monitoring of how they are carried out and work, by specialised teams in which people with cognitive difficulties take part
+
+@b16 15 Annex,_art._5.1_a)
+Q Tener un contenido de fácil comprensión, facilitada en formato visual escrito|tecnologías de la información y la comunicación.
+C {es}; what information owes in order to be accessible; one format or another, not all of them
+R {own}
+S T086 q § un contenido de fácil comprensión
+{I}
+E Have content that is easy to understand, provided in written visual format, pictographic visual format or sound format, by means of visual or tactile supports or through information and communication technologies.
+
+@b17 15 Annex,_art._5.1_a)
+Q esta información deberá ser fácil y rápidamente perceptible e identificable por todas las personas con independencia de sus capacidades cognitivas
+C {es}; information on safety and health, and on the prevention, warning and course of an emergency
+R {own}
+S T:safety q § fácil y rápidamente perceptible e identificable por todas las personas
+{I}
+E this information must be easily and quickly perceptible and identifiable by everyone, whatever their cognitive abilities
+
+@b18 15 Annex,_art._5.2
+Q En los casos en que, de acuerdo con este reglamento, la lectura fácil o el lenguaje claro no constituyan una obligación|al menos, en lenguaje sencillo
+C {es}; the least that is owed everywhere, below easy reading and clear language
+R {own}
+S T086 q § al menos, en lenguaje sencillo
+{I}
+E Where, under this regulation, easy reading or clear language is not an obligation, the information must be provided at least in simple language
+
+@b19 16 Annex,_art._7.1
+Q En lo relativo a los espacios públicos urbanizados resultará de aplicación lo dispuesto en el artículo 41|dentro de su ámbito de aplicación.
+C {es}; streets and squares; the order's article 41 is on signs that everyone can read
+R {own}
+S T075 f § En lo relativo a los espacios públicos urbanizados resultará de aplicación lo dispuesto en el artículo 41 de la Orden TMA/851/2021
+{I}
+E As regards developed public spaces, article 41 of Order TMA/851/2021 of 23 July shall apply, within its scope.
+
+@b20 16 Annex,_art._7.1
+Q En lo relativo a edificios resultará de aplicación lo dispuesto en el Código Técnico de la Edificación|dentro de su ámbito de aplicación.
+C {es}; buildings; the regulation adds no measure of its own for them
+R {own}
+S T075 f § En lo relativo a edificios resultará de aplicación lo dispuesto en el Código Técnico de la Edificación
+{I}
+E As regards buildings, the Technical Building Code approved by Royal Decree 314/2006 of 17 March shall apply, within its scope.
+
+@b21 16 Annex,_art._7.2_a)
+Q se refiere a la accesibilidad física y a la necesidad de comprender cuál es el camino|adaptados a la persona
+C {es}; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may
+R {own}
+S T028 q § comprender cuál es el camino o elementos de la instalación adaptados a la persona
+{O}
+E refers to physical accessibility and to the need to understand which way, or which parts of the facility, are adapted to the person
+
+@b22 16 Annex,_art._7.2_b)
+Q posibilidad de aprehender, agarrar y alcanzar los elementos manuales, visuales y auditivos que permiten el uso de la instalación
+C {es}; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may
+R {own}
+S T167 q § aprehender, agarrar y alcanzar los elementos manuales, visuales y auditivos
+L - d440 A-PRECISION § n § agarrar
+L - d445 A-REACH § n § alcanzar
+E the possibility of grasping, gripping and reaching the manual, visual and auditory elements that make it possible to use the facility
+
+@b23 16 Annex,_art._7.2_c)
+Q posibilidad de las personas de poder determinar dónde se encuentran, y de conocer cómo llegar al punto al que quieren dirigirse
+C {es}; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may
+R {own}
+S T028 q § determinar dónde se encuentran, y de conocer cómo llegar al punto al que quieren dirigirse
+{O}
+E the possibility for people to determine where they are, and to know how to reach the point they want to go to
+
+@b24 16 Annex,_art._7.2_f)
+Q la configuración y ubicación de los elementos de accesibilidad cognitiva deberán asegurar su eficacia, incorporando para ello, cuando sea posible, indicaciones estandarizadas
+C {es}; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may
+R {own}
+S T028 q § deberán asegurar su eficacia, incorporando para ello, cuando sea posible, indicaciones estandarizadas
+{O}
+E the form and position of the elements of cognitive accessibility must ensure that they work, using standardised indications for this when possible
+
+@b25 17 Annex,_art._7.2_g)
+Q la simbología empleada deberá estar inspirada en conceptos gráficos básicos|aquellos que cumplan con los estándares reconocidos
+C {es}; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may
+R {own}
+S T019 q § símbolos reconocidos internacionalmente
+{I}
+E the symbols used must be based on basic graphic concepts that are easy to interpret and quick for finding one's way and place in a given space. Internationally recognised symbols shall be used and, where there are none, those that meet recognised standards
+
+@b26 17 Annex,_art._7.2_h)
+Q se señalizará mediante recursos táctiles de manera destacada en zonas de especial consideración y uso por personas necesitadas de dichos recursos
+C {es}; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; which places these are is not said
+R {own}
+S T499 q § recursos táctiles de manera destacada en zonas de especial consideración
+L BLIND b210 A-NOSIGHT § c § recursos táctiles § Signs to be felt serve first people who do not see them; the regulation names no group here § REF-01272
+E tactile means shall be used prominently to mark places of special consideration and use by people who need such means
+
+@b27 17 Annex,_art._7.2_i)
+Q se promoverán diseños que permitan la personalización de la incidencia de los estímulos sensoriales|puedan usar sus propios recursos de apoyo
+C {es}; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may
+R {own}
+S T073 q § la personalización de la incidencia de los estímulos sensoriales, como la luz, el sonido o el movimiento
+S T:prior q § anticipar información sobre las condiciones ambientales
+{S}
+E designs shall be promoted that allow the effect of sensory stimuli such as light, sound or movement to be adjusted to the person, or that give information in advance about the environmental conditions so that users can use their own means of support
+
+@b28 17 Annex,_art._7.2_i)
+Q Se evitarán, en la medida de lo posible, dichos estímulos cuando se trate de realizar las actividades de la vida diaria
+C {es}; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; stimuli such as light, sound or movement, as far as possible
+R {own}
+S T073 q § Se evitarán, en la medida de lo posible, dichos estímulos
+{S}
+E Such stimuli shall be avoided, as far as possible, where the activities of daily life are to be carried out
+
+@b29 17 Annex,_art._7.2_j)
+Q se garantizará el acceso de los asistentes personales y otras personas de apoyo|prestados en dichos espacios
+C {es}; streets, infrastructure and buildings, where the authorities take cognitive accessibility into their town planning, which they may; for disabled people who need such a person to use the services there
+R {own}
+S T:support q § se garantizará el acceso de los asistentes personales y otras personas de apoyo
+{I}
+E access shall be guaranteed for the personal assistants and other support persons of those people with disabilities who require them to make use of the services provided in those spaces
+
+@b30 17 Annex,_art._7.3
+Q las condiciones de accesibilidad contenidas en este artículo se aplicarán en los espacios públicos urbanizados de nueva construcción. En aquellos ya existentes resultarán exigibles en caso de renovación.
+C {es}; streets and squares
+R {own}
+S T075 f § En aquellos ya existentes resultarán exigibles en caso de renovación
+{I}
+E the accessibility conditions contained in this article shall apply to newly built developed public spaces. In existing ones they shall be required in case of renovation.
+
+@b31 17 Annex,_art._7.3
+Q las condiciones de accesibilidad cognitiva serán exigibles en los edificios de nueva construcción|afectados por la intervención.
+C {es}; buildings within the scope of the building code; an old building that is left as it is owes nothing
+R {own}
+S T075 f § únicamente en aquellos elementos que resultan afectados por la intervención
+{I}
+E the conditions of cognitive accessibility shall be required in newly constructed buildings, in major works on existing buildings and, in other works on existing buildings, only in those elements affected by the works.
+
+@b32 17 Annex,_art._8.1
+Q se aplicarán progresivamente, y, en cualquier caso, en un plazo máximo de quince años|contenidos en el artículo 5
+C {es}; signs and notices for reaching and using transport; air transport only where European rules leave room
+R {own}
+S T028 q § en un plazo máximo de quince años
+{O}
+E the principles regulated in article 4 and the requirements contained in article 5 shall be applied progressively and, in any case, within a maximum period of fifteen years
+
+@b33 17 Annex,_art._8.2_a)
+Q Las estaciones, paradas, recorridos y los vehículos, así como las indicaciones sobre entradas|intuitivo y fáciles de entender.
+C {es}; transport; air transport only where European rules leave room
+R {own}
+S T232 q § de uso fácil, intuitivo y fáciles de entender
+{O}
+E Stations, stops, routes and vehicles, as well as the indications of entrances, arrivals, departures and journeys, must be easy and intuitive to use and easy to understand.
+
+@b34 17 Annex,_art._8.2_b)_1
+Q haciendo uso de la señalización, en formatos escrito, en audio o táctil en los medios de transporte
+C {es}; transport, so that people find their way; air transport only where European rules leave room; one format or another
+R {own}
+S T128 q § en formatos escrito, en audio o táctil
+{O}
+L BLIND b210 A-NOSIGHT § c § en audio o táctil § Words heard or felt serve people who do not see signs; the regulation names no group here § REF-01272
+E making use of signage, in written, audio or tactile formats, in the means of transport
+
+@b35 17 Annex,_art._8.2_b)_2
+Q Atención a las necesidades sensoriales en relación con la iluminación, la acústica y la ventilación adecuada.
+C {es}; transport, so that people find their way; air transport only where European rules leave room; no level is given
+R {own}
+S T073 q § la iluminación, la acústica y la ventilación adecuada
+{S}
+E Attention to sensory needs in relation to lighting, acoustics and adequate ventilation.
+
+@b36 17 Annex,_art._8.2_c)
+Q Las oficinas y servicios de información ubicados en las infraestructuras de transporte pondrán a disposición|comunicación aumentativa y alternativa.
+C {es}; information desks in stations and the like; for users who need it; air transport only where European rules leave room
+R {own}
+S T051 q § pondrán a disposición de las personas usuarias que lo precisen sistemas de comunicación aumentativa y alternativa
+L - d330 A-NOSPEECH § c § comunicación aumentativa y alternativa § Article 3 defines it as a means for people with difficulties in oral communication § REF-01272
+L ID - - § c § personas con dificultades cognitivas § The regulation is made for people with cognitive difficulties; article 3 defines intellectual disability among what they come from § REF-01272
+E The offices and information services located in transport infrastructure shall make systems of augmentative and alternative communication available to users who need them.
+
+@b37 8 Third_additional_provision
+Q elaborará un informe acerca de la accesibilidad cognitiva de las instalaciones aeroportuarias y ferroviarias|recomendaciones concretas de mejora
+C {es}; a duty of the ministry of transport, within two years of 2 January 2027
+R {own}
+S T094 q § un informe acerca de la accesibilidad cognitiva de las instalaciones aeroportuarias y ferroviarias
+{O}
+E shall draw up a report on the cognitive accessibility of airport and railway facilities, paying special attention to the built environment, including signage and oral and written information, as well as other available supports, and including concrete recommendations for improvement
+
+@b38 18 Annex,_art._9.1_c)
+Q de personal con preparación suficiente y adecuada que resulten necesarios|recibir una atención apropiada
+C {es}; shops and other goods and services open to the public; beside mechanical and electronic means and assistive products
+R {own}
+S T:staff q § de personal con preparación suficiente y adecuada
+{I}
+E staff with sufficient and adequate preparation, as necessary for people with cognitive difficulties to have access to goods and services on equal terms with other citizens and to receive appropriate attention
+
+@b39 19 Annex,_art._9.4_c)
+Q En los servicios de urgencias sanitarias y veterinarias se facilitará que la persona pueda interactuar|identificar su problema o necesidad.
+C {es}; emergency departments of hospitals and of animal clinics
+R {own}
+S T051 q § medios de apoyo a la comunicación cognitivamente accesibles
+L - d330 A-NOSPEECH § c § comunicación aumentativa y alternativa § Article 3 defines it as a means for people with difficulties in oral communication § REF-01272
+L ID - - § c § personas con dificultades cognitivas § The regulation is made for people with cognitive difficulties; article 3 defines intellectual disability among what they come from § REF-01272
+E In health and veterinary emergency services it shall be made possible for the person to interact by their usual means of augmentative and alternative communication, and cognitively accessible means of communication support shall also be available so that the person can communicate and identify their problem or need.
+
+@b40 19 Annex,_art._9.4_d)
+Q siempre se permitirá que la persona con dificultades cognitivas, si es su voluntad, pueda acceder acompañada|valoración, exploración o tratamiento
+C {es}; hospitals, clinics and animal clinics; where staff suspect violence or threat by the companion, the service is given in another way
+R {own}
+S T:support q § pueda acceder acompañada por una persona de su confianza
+{I}
+E the person with cognitive difficulties shall always be allowed, if they so wish, to be accompanied by a person they trust to every kind of consultation, assessment, examination or treatment
+
+@b41 19 Annex,_art._10.2_d)
+Q Formación y capacitación en accesibilidad cognitiva del personal de las Administraciones Públicas para una atención presencial
+C {es}; public offices, for procedures dealt with in person
+R {own}
+S T:staff q § Formación y capacitación en accesibilidad cognitiva del personal
+{I}
+E Education and training in cognitive accessibility for the staff of public administrations for attention in person
+
+@b42 20 Annex,_art._11.5
+Q deberán contar con personal capacitado para prestar asistencia, apoyo y atención a las personas con dificultades cognitivas que lo soliciten
+C {es}; court offices and the professional bodies of lawyers and court agents; for people who ask
+R {own}
+S T:staff q § personal capacitado para prestar asistencia, apoyo y atención
+{I}
+E must have staff able to give assistance, support and attention to people with cognitive difficulties who request it
+
+@b43 21 Annex,_art._13.2
+Q estarán disponibles en formatos de lectura fácil
+C {es}; leaflets and information panels of museums, libraries, archives, concert halls, theatres and other cultural centres owned and run by the state or the regions; other owners are not bound; also in another format than writing
+R {own}
+S T086 q § estarán disponibles en formatos de lectura fácil
+{I}
+E shall be available in easy-to-read formats
+
+@b44 21 Annex,_art._13.3
+Q toda la señalización relacionada con la seguridad, el seguimiento y orden de las visitas|claros y comprensibles
+C {es}; museums, libraries, theatres and other cultural centres owned and run by the state or the regions
+R {own}
+S T028 q § utilizando formatos sencillos, claros y comprensibles
+{O}
+E all signage related to safety and to the course and order of visits, for understanding and finding one's way in the place, shall be accessible, applying the principles and requirements set out in articles 4 and 5 and using simple, clear and comprehensible formats
+
+@b45 21 Annex,_art._13.3
+Q se emplearán pictogramas, símbolos o cualquier elemento gráfico que permitan diferenciar partes de la exposición, visita o recorrido
+C {es}; museums, libraries, theatres and other cultural centres owned and run by the state or the regions
+R {own}
+S T019 q § que permitan diferenciar partes de la exposición, visita o recorrido
+{O}
+E pictograms, symbols or any graphic element that make it possible to tell apart the parts of the exhibition, visit or route shall be used
+
+@b46 21 Annex,_art._13.3
+Q Se procurará ofrecer información de forma anticipada sobre las condiciones ambientales y la posibilidad de personalización y control de los estímulos sensoriales.
+C {es}; museums, libraries, theatres and other cultural centres owned and run by the state or the regions; an endeavour, not a duty
+R {own}
+S T:prior q § información de forma anticipada sobre las condiciones ambientales
+S T073 q § la posibilidad de personalización y control de los estímulos sensoriales
+{S}
+E Efforts shall be made to offer information in advance about the environmental conditions and the possibility of adjusting and controlling sensory stimuli.
+
+@b47 11 Third_final_provision,_new_art._3.6
+Q Se garantizará la señalización accesible de los locales electorales|a lo largo de todo el proceso de votación.
+C {es}; polling places on the day of a vote; signs and ways set up for that day
+R {own}
+S T028 q § señalización accesible de los locales electorales para asegurar la comprensión del entorno
+{O}
+E Accessible signage of polling places shall be guaranteed, to ensure that the surroundings and the steps to follow during the voting process are understood. The accessible signage shall pay special attention to the notices and temporary routes set up specifically for election day, seeking to help the voter find their way step by step throughout the whole voting process.
+
+@b48 10 Third_final_provision,_new_art._3.4
+Q garantizarán la presencia en los locales electorales de una persona encargada de explicar a quien lo precise los pasos a seguir en la votación
+C {es}; polling places on the day of a vote; the vote stays secret and free
+R {own}
+S T:staff q § una persona encargada de explicar a quien lo precise los pasos a seguir
+{I}
+E shall guarantee the presence at polling places of a person in charge of explaining, to whoever needs it, the steps to follow in voting
+
+@b49 12 Fourth_final_provision
+Q El diseño y ubicación de otros elementos que requieran manipulación, instalados en las zonas de uso peatonal, permitirá el acceso desde el itinerario peatonal accesible.
+C {es}; new wording of article 32 of the order TMA/851/2021 on streets (REF-01028): machines, telephones and other devices worked by hand; the height of 0.80 to 1.20 m, the room for a wheelchair and the mark on the key 5 that the article held until then are gone
+R {own}
+S T167 q § permitirá el acceso desde el itinerario peatonal accesible
+L MOB d465 A-REACH § c § itinerario peatonal accesible § A way to the device without barriers serves wheelchair users first § REF-01028
+E The design and position of other elements that require handling, installed in areas of pedestrian use, shall allow access from the accessible pedestrian route.
+
+@b50 12 Fourth_final_provision
+Q Se suprime el artículo 47 del anexo.
+C {es}; article 47 of the order TMA/851/2021 on streets (REF-01028), on machines and other devices worked by hand that deal with the public by computer, with its rules on braille, large letters, speech and the height and slope of a screen; the preamble gives as reason the law 11/2023 on the accessibility of products and services
+R {own}
+S T520 f § Se suprime el artículo 47 del anexo
+E Article 47 of the annex is deleted.

@@ -1,0 +1,222 @@
+{
+ "packet": "scratchpad/session_2026-12-27-research-run-36-spain-es/work/p3.json",
+ "rows": [
+  {
+   "id": 11457,
+   "ok": true
+  },
+  {
+   "id": 11458,
+   "ok": true
+  },
+  {
+   "id": 11459,
+   "ok": true
+  },
+  {
+   "id": 11460,
+   "ok": true
+  },
+  {
+   "id": 11461,
+   "ok": true
+  },
+  {
+   "id": 11462,
+   "ok": true
+  },
+  {
+   "id": 11463,
+   "ok": true
+  },
+  {
+   "id": 11464,
+   "ok": true
+  },
+  {
+   "id": 11465,
+   "ok": true
+  },
+  {
+   "id": 11466,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence says what hard lockers may do to visitors (a frustrating experience); it asks for nothing.",
+     "correct": "finding"
+    },
+    {
+     "field": "harm",
+     "problem": "It says a thing may hurt people; the harm mark is missing.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 11467,
+   "ok": true
+  },
+  {
+   "id": 11468,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of p. 30: for places of organisations used both by regular visitors and by people who do not yet know them, two teams are recommended, one of people who do not know the place and one of people who do.",
+     "correct": "any building or street already built; guide of the Spanish movement of people with intellectual or developmental disabilities (2018); a method, not a rule; the visit to the place that is judged; except places of organisations used both by regular visitors and by newcomers, where a second team of people who know the place is recommended beside one of people who do not (p. 30)"
+    }
+   ]
+  },
+  {
+   "id": 11469,
+   "ok": true
+  },
+  {
+   "id": 11470,
+   "ok": true
+  },
+  {
+   "id": 11471,
+   "ok": true
+  },
+  {
+   "id": 11472,
+   "ok": true
+  },
+  {
+   "id": 11473,
+   "ok": true
+  },
+  {
+   "id": 11474,
+   "ok": true
+  },
+  {
+   "id": 11475,
+   "ok": true
+  },
+  {
+   "id": 11476,
+   "ok": true
+  },
+  {
+   "id": 11477,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only one of the two groups took the door of the offices for that of the museum; the other came to the corner by another street and chose the right way.",
+     "correct": "way on foot to a museum in a Spanish city, about 10 minutes from the metro, and its entrance; a visit by an evaluating team in two groups, reported as the example in the guide of the movement of people with intellectual or developmental disabilities (2018); one place, how many took part is not said; past a car park that is not made for people on foot; one of the two groups had taken the door of the offices for that of the museum"
+    }
+   ]
+  },
+  {
+   "id": 11478,
+   "ok": true
+  },
+  {
+   "id": 11479,
+   "ok": true
+  },
+  {
+   "id": 11480,
+   "ok": true
+  },
+  {
+   "id": 11481,
+   "ok": true
+  },
+  {
+   "id": 11482,
+   "ok": true
+  },
+  {
+   "id": 11483,
+   "ok": true
+  },
+  {
+   "id": 11484,
+   "ok": true
+  },
+  {
+   "id": 11485,
+   "ok": true
+  },
+  {
+   "id": 11486,
+   "ok": true
+  },
+  {
+   "id": 11487,
+   "ok": true
+  },
+  {
+   "id": 11488,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only one group doubted at this corner; the other there took the entrance of the offices for that of the museum (pp. 115-116).",
+     "correct": "the museum of the example; what the evaluating team proposes; guide of the Spanish movement of people with intellectual or developmental disabilities (2018); at the corner where one group took the entrance of the offices for that of the museum and the other doubted the way"
+    }
+   ]
+  },
+  {
+   "id": 11489,
+   "ok": true
+  },
+  {
+   "id": 11490,
+   "ok": true
+  },
+  {
+   "id": 11491,
+   "ok": true
+  },
+  {
+   "id": 11492,
+   "ok": true
+  },
+  {
+   "id": 11493,
+   "ok": true
+  },
+  {
+   "id": 11494,
+   "ok": true
+  },
+  {
+   "id": 11495,
+   "ok": true
+  },
+  {
+   "id": 11496,
+   "ok": true
+  },
+  {
+   "id": 11497,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Modelo de informe: llegada y acceso al museo",
+   "page": 115,
+   "quote": "Según van confirmando el camino y se apoyan en el mapa sienten más tranquilidad.",
+   "what": "The favourable finding beside row 11473: the team grew calmer as the way was confirmed and they leaned on the map."
+  },
+  {
+   "clause": "Modelo de informe: llegada y acceso al museo",
+   "page": 116,
+   "quote": "dudó sobre el camino correcto porque la verja del museo resulta uniforme en ambas direcciones y no hay señalización",
+   "what": "Finding with harm: one group doubted the way at a corner because the railings look the same both ways and there is no sign; it is the reason for the proposal in row 11488."
+  },
+  {
+   "clause": "Modelo de informe",
+   "page": 106,
+   "quote": "sistemas de transporte público que no explican bien sus horarios, rutas o condiciones de uso",
+   "what": "Barrier named in the same sentence as row 11471, but cut from its quote: public transport that does not explain its times, routes or conditions of use."
+  }
+ ]
+}

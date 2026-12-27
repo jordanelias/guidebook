@@ -1,0 +1,13 @@
+{
+"s11500": {
+"table": "source_value_extractions",
+"extraction_id": 11500,
+"was": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; polling places on the day of a vote; signs and ways set up for that day"
+},
+"now": {
+"setting": "Spain; state regulation, in force from 2 January 2027, a minimum that regions and towns may go beyond; polling places on the day of a vote; all signs of the polling place, with special attention to notices and ways set up for that day"
+},
+"dry_run": false
+}
+}

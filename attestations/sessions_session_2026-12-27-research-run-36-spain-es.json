@@ -1,0 +1,33 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-27-research-run-36-spain-es",
+ "artifact": "sessions/session_2026-12-27-research-run-36-spain-es.md",
+ "doctrine_sha": "e21e39b",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-27-research-run-36-spain-es.md",
+   "reason": "The record covers one research run in Spanish: eleven searches, royal decree 707/2026 (23 pages) and a guide of Plena inclusión (121 pages) read whole and judged, a study of shoulder load (REF-00986) read whole for the first time and a wrong row on it withdrawn, five live answers worked out again once with no shown difference, every row read by another instance, one independent critic (adversarial pass 65), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The search meant for autistic people's bodies and the one for occupational therapists' colleges were worded so that they cannot show an absence; each is owed another."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The look-ups of works that cite REF-00986 and REF-01273 were made after the adjudicator found them marked as done; they are logged as made after the fact."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "A script of the session withdrew 29 answers on the working copy instead of 5; they were restored from the canonical file and compared table by table before anything was emitted."
+  }
+ ],
+ "bias_direction": "The guide speaks for people with intellectual disability whose associations train them; its museum visit is one place, with the number of people not said. The decree gives duties and hardly a figure. The study measured able-bodied people.",
+ "independent_reviewer_counterclaim": "The strongest objection was that links to autistic and blind people named the Spanish decree as their source though it never names them, so that a judgment of ours looked like the decree's. The links now rest on held sources that speak of those groups.",
+ "verdict": "DEVIATION-LOGGED"
+}

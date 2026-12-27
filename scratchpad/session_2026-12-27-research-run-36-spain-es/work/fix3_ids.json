@@ -1,0 +1,77 @@
+{
+"old": [
+39402,
+39401,
+39400
+],
+"r39402": {
+"link_id": 39402,
+"extraction_id": 11463,
+"retired": true,
+"dry_run": false
+},
+"r39401": {
+"link_id": 39401,
+"extraction_id": 11463,
+"retired": true,
+"dry_run": false
+},
+"r39400": {
+"link_id": 39400,
+"extraction_id": 11463,
+"retired": true,
+"dry_run": false
+},
+"aID": {
+"link_id": 39628,
+"extraction_id": 11463,
+"lens": "identity_code",
+"code": "ID",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"ab164": {
+"link_id": 39629,
+"extraction_id": 11463,
+"lens": "icf_code",
+"code": "b164",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"aA-PLAIN": {
+"link_id": 39630,
+"extraction_id": 11463,
+"lens": "needs_code",
+"code": "A-PLAIN",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+}
+}
