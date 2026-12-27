@@ -11009,3 +11009,48 @@ OD-198 STATUS: ANSWERED from the record: no. What the report states is what teac
 `data/guidebook.db` is about 86 MB and GitHub refuses a file over 100 MiB. Measured on run 35's branch by a design pass that changed nothing: replaying the schema and data migrations reproduces every row, so the file need not be committed; he would no longer be able to download a ready-made database from GitHub, and rebuilt copies would lose the original ledger stamps (`applied_at`, session tag, note), which survive in the last committed file. The other route keeps the file and stores each repeated exclusion reason once behind a view under the old table name (about 16 MB saved, nothing lost, good for roughly 13 to 25 more runs); it needs no ruling.
 
 OD-199 STATUS: ASKED, unanswered.
+
+## Owner answer 2026-12-27: OD-199 — the database stays on GitHub
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN. He first wrote "yes", stopped the session at once, and wrote:
+
+> "repository database that is SQLite? it must stay on github"
+
+OD-199 STATUS: ANSWERED BY THE OWNER: no. The repository goes on carrying `data/guidebook.db`. The "yes" is withdrawn by the statement that followed it.
+
+CONDITION: any change that would stop committing the database, or leave it too large for GitHub to accept.
+ACTION: (1) Keep the SQLite file in the repository on GitHub. (2) Keep it under GitHub's size limit by storing less repetition, losing nothing recorded. (3) Bring the question to him again only if no way of keeping it there remains.
+DATE: 2026-12-27 — owner statement, quoted above.
+
+## Owner instruction 2026-12-27: prune the database to a reasonable size, with a compliance tool
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, after he was told how much of the database is copied text. Quoted:
+
+> "what the actual fuck re repetition. the whole idea behind pointees and cross references was to avoid that"
+
+> "I expect you to carefully prune until it is reasonably sized again. design a compliance tool for this"
+
+CONDITION: any schema, writer or data change to `data/guidebook.db`.
+ACTION: (1) Store a text or a fact once and point to it (CLAUDE.md rule 5). (2) Prune what is copied until the database is reasonably sized, losing nothing recorded. (3) A tool checks compliance, so the rule no longer rests on a session remembering it.
+[ASSUMPTION: "prune" means removing copies; no record is deleted ("retire, never delete"). The recorder's reading, unratified.]
+DATE: 2026-12-27 — owner statement, quoted above.
+
+## Snapshot 2026-12-27: the repository as it stood before pruning
+
+He wrote "it kind of sounds like we should be creating a checkpoint/tag for the repository as it stands then deleting all the excess that isn't useable in database", then "create a snapshot".
+
+The snapshot is commit 30a4748dfd071ac2dfe9e85b1fadab003f70468e on `main` (research run 37 merged; database 92,381,184 bytes). A tag could not be pushed: the session's git gateway refused it (403). Nothing has been deleted. The deletion is not yet ruled.
+
+OD-200 STATUS: ASKED, unanswered. Whether to push the snapshot as a branch `snapshot/2026-12-27` and then remove the session transcript files from `main`, leaving the database records and the retrieved sources as they are.
+
+## Owner answer 2026-12-27: OD-200 — snapshot, remove transcripts, delete invalid early research
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, in answer to OD-200. Quoted:
+
+> "yes, do so, but the post-snapshot repository needs to delete all the rows from invalid research runs prior to december"
+
+OD-200 STATUS: ANSWERED BY THE OWNER: yes. The snapshot is branch `snapshot/2026-12-27` at 30a4748dfd071ac2dfe9e85b1fadab003f70468e.
+
+CONDITION: preparing `main` after that snapshot.
+ACTION: (1) Remove the session transcript files. (2) Delete the database rows that came from invalid research runs before 2026-12.
+DATE: 2026-12-27 — owner statement, quoted above.
