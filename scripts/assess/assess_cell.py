@@ -864,9 +864,12 @@ def _open_gates(conn, parameter_id, lens, best, questions_only=False):
             # A lens with a hierarchy counts through parent_code, as the figures do: a parent's cell gathers its descendants'
             # figures, so a gate on a descendant's code reaches it (the gate caps the figure wherever it is read); a gate
             # on the parent's code does not reach a child's cell, which does not gather the parent's own figures.
-            if dbcore.lens_differs(dict(zip(dbcore.LENS_ORDER, g[6:10])), lens, families):
+            named = dict(zip(dbcore.LENS_ORDER, g[6:10]))
+            if dbcore.lens_differs(named, lens, families):
                 continue                      # a gate on another lens
             if g[1] == "QUESTION":
+                if not dbcore.question_shows(conn, named, lens, families):
+                    continue                  # raised for another group (OD-204)
                 # An objection to a published value, recorded as an open gate (OD-21). It FLAGS the cell and never
                 # caps it: it states no tier, so there is no strength to weigh against the cell's anchors, and the
                 # book does not call a value wrong because someone asked. It closes with a recorded answer
