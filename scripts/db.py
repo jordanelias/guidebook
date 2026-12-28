@@ -2413,8 +2413,9 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
         sp_args = [parameter_id, *lens.values()]
         _lensed = lambda r: not dbcore.lens_differs(r, lens, families)          # noqa: E731
         gates = [r["gate_id"] for r in conn.execute(
-            "SELECT gate_id, identity_code, icf_code, needs_code FROM v_open_determination_gates "
-            "WHERE parameter_id = ? ORDER BY gate_id", (parameter_id,)) if _lensed(r)]
+            "SELECT gate_id, verdict, identity_code, icf_code, needs_code FROM v_open_determination_gates "
+            "WHERE parameter_id = ? ORDER BY gate_id", (parameter_id,))
+            if (dbcore.question_shows(conn, r, lens, families) if r["verdict"] == "QUESTION" else _lensed(r))]
         specification = {"held": [{"specification_id": r[0], "state": r[1]} for r in conn.execute(
                              sp.replace("SELECT specification_id", "SELECT specification_id, state")
                              + " AND retired_at IS NULL ORDER BY specification_id", sp_args)],
@@ -3882,7 +3883,8 @@ def main():
         "raise-determination-gate",
         help="Raise an H4 gate (cap a cell at provisional until it is resolved), or, with "
              "--verdict QUESTION, record a question about a published cell that flags it "
-             "without capping it")
+             "without capping it. A question shows only on the cells of the groups it names (all "
+             "cells when it names none); the reach told under --icf and --needs is a capping gate's")
     p_gate.add_argument("--parameter-id", dest="parameter_id", type=int, required=True)
     p_gate.add_argument("--identity",
                         help="base_taxonomy_identity.identity_code. OMIT to gate every lens on "

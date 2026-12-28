@@ -852,7 +852,7 @@ def _open_gates(conn, parameter_id, lens, best, questions_only=False):
     """The open determination gates that reach this cell, as the engine reports them.
 
     A gate is skipped when the cell carries a DIFFERENT code in a lens the gate names (a lens the cell does not carry
-    never skips it); for a lens with a hierarchy (identity, ICF) "different" means outside the cell's code and its descendants. A QUESTION (OD-21) is reported, never binding. Any other gate binds only when its trigger is at
+    never skips it); for a lens with a hierarchy (identity, ICF) "different" means outside the cell's code and its descendants. A QUESTION (OD-21) is reported, never binding, and only on the cells of the groups it names (`dbcore.question_shows`, OD-204). Any other gate binds only when its trigger is at
     least as strong as the cell's best anchor `best` (the ladder-inversion guard)."""
     gates = []
     families = dbcore.lens_families(conn, lens)
@@ -864,9 +864,12 @@ def _open_gates(conn, parameter_id, lens, best, questions_only=False):
             # A lens with a hierarchy counts through parent_code, as the figures do: a parent's cell gathers its descendants'
             # figures, so a gate on a descendant's code reaches it (the gate caps the figure wherever it is read); a gate
             # on the parent's code does not reach a child's cell, which does not gather the parent's own figures.
-            if dbcore.lens_differs(dict(zip(dbcore.LENS_ORDER, g[6:10])), lens, families):
+            named = dict(zip(dbcore.LENS_ORDER, g[6:10]))
+            if dbcore.lens_differs(named, lens, families):
                 continue                      # a gate on another lens
             if g[1] == "QUESTION":
+                if not dbcore.question_shows(conn, named, lens, families):
+                    continue                  # raised for another group (OD-204)
                 # An objection to a published value, recorded as an open gate (OD-21). It FLAGS the cell and never
                 # caps it: it states no tier, so there is no strength to weigh against the cell's anchors, and the
                 # book does not call a value wrong because someone asked. It closes with a recorded answer

@@ -1757,6 +1757,27 @@ def lens_differs(row, lens, families):
     return any(c in cols and row[c] and lens.get(c) and row[c] not in families.get(c, ()) for c in LENS_ORDER)
 
 
+def question_shows(conn, question, lens, families):
+    """True when an open QUESTION is shown on the cell `lens` (owner, 2026-12-28, OD-204: only on the answers for the group
+    it was raised for). One naming no group shows everywhere. Otherwise it names the cell's code or a descendant of it, or
+    a code the owner has tied to it (`identity_need_icf`, state `stated`). `identity_icf_map` is not read: it is frozen
+    (OD-77). Display only: a gate that caps a cell, and a gap, still go by `lens_differs`."""
+    if lens_differs(question, lens, families):
+        return False
+    cols = question.keys()
+    named = {c: question[c] for c in LENS_ORDER if c in cols and question[c]}
+    if not named or any(code in families.get(c, ()) for c, code in named.items()):
+        return True
+    try:
+        ties = [dict(zip(LENS_ORDER, row)) for row in conn.execute(
+            "SELECT identity_code, icf_code, need_code FROM identity_need_icf "
+            "WHERE state = 'stated' AND retired_at IS NULL")]
+    except sqlite3.OperationalError:      # an engine test fixture without the table: no ties
+        return False
+    return any(any(tied.get(c) == code for c, code in named.items())
+               and any(tied[c] in families.get(c, ()) for c in LENS_ORDER) for tied in ties)
+
+
 def check_identity_live(conn, code, context: str):
     """Refuse an identity code that has been retired (deprecated), naming the successor to use instead (T-054).
 
@@ -2466,6 +2487,25 @@ def _selftest() -> int:
         unpack_db(db)
         check("each changed database a new packed file overtakes is kept under its own name",
               db.read_bytes() == one and kept() == {b"written here", b"written again"})
+
+    # A question is shown only on the answers for its group (OD-204).
+    ties = sqlite3.connect(":memory:")
+    ties.execute("CREATE TABLE identity_need_icf (identity_code TEXT, need_code TEXT, icf_code TEXT, state TEXT, "
+                 "retired_at TEXT)")
+    ties.execute("INSERT INTO identity_need_icf VALUES ('BLIND', 'A-NOSIGHT', 'b210', 'stated', NULL), "
+                 "('MOB', 'A-X', 'd450', 'pending', NULL)")
+    cell = lambda **k: (k, {c: (v,) for c, v in k.items()})                     # noqa: E731
+    shows = lambda asked, on: question_shows(ties, asked, *on)                  # noqa: E731
+    check("a question about one group does not show on another group's answer in a different lens",
+          not shows({"identity_code": "BLIND"}, cell(icf_code="d450"))
+          and not shows({"icf_code": "d450"}, cell(identity_code="BLIND")))
+    check("it shows on its own group's answer, across a tie the owner stated, and everywhere when it names none",
+          shows({"identity_code": "BLIND"}, cell(identity_code="BLIND"))
+          and shows({"identity_code": "BLIND"}, cell(icf_code="b210"))
+          and shows({"needs_code": "A-NOSIGHT"}, cell(identity_code="BLIND"))
+          and shows({}, cell(needs_code="A-X")))
+    check("a tie nobody has stated links nothing", not shows({"identity_code": "MOB"}, cell(icf_code="d450")))
+    ties.close()
 
     # DERIVED, never written by hand. The first draft of this line hardcoded "12"
     # over 11 assertions -- CLAUDE.md §2(b)'s exact defect, in the selftest of the

@@ -1270,19 +1270,23 @@ def main():
     expect("T021-03: a QUESTION beside a binding gate does not stop the binding gate capping the cell, and both are reported",
            d["state"] == "provisional" and sorted((g["verdict"], g["binds"]) for g in d["gates"])
            == [("MISLINKED", True), ("QUESTION", False)], str(d["gates"]))
-    c = synth_db([dict(T1), dict(T1)], icf_links=MOB_LINK)
-    _gate_rows(c, ({"icf_code": "ICF-A"}, "QUESTION", None, None, "q-a"),
-               ({"needs_code": "NEED-A"}, "QUESTION", None, None, "q-n"),
-               ({"identity_code": "MOB", "icf_code": "ICF-A"}, "QUESTION", None, None, "q-ma"))
-    _flag = lambda lens: sorted(g["why"] for g in derivation_handshake(c, 1, lens, [dict(T1)])[4])  # noqa: E731
-    _all = ["q-a", "q-ma", "q-n"]
-    expect("T021-04: a gate is skipped only when the cell carries a DIFFERENT code in a lens the gate names "
+    _named = (({"icf_code": "ICF-A"}, "q-a"), ({"needs_code": "NEED-A"}, "q-n"),
+              ({"identity_code": "MOB", "icf_code": "ICF-A"}, "q-ma"))
+    def _reach(verdict, tier, etype):
+        conn = synth_db([dict(T1), dict(T1)], icf_links=MOB_LINK)
+        _gate_rows(conn, *((lens, verdict, tier, etype, why) for lens, why in _named))
+        return [sorted(g["why"] for g in derivation_handshake(conn, 1, lens, [dict(T1)])[4]) for lens in (
+            {"icf_code": "ICF-A"}, {"icf_code": "ICF-B"}, {"needs_code": "NEED-B"},
+            {"identity_code": "MOB", "icf_code": "ICF-A"}, {"identity_code": "OTHER"})]
+    _caps, _asks = _reach("MISLINKED", 1, "primary_research"), _reach("QUESTION", None, None)
+    expect("T021-04: a capping gate is skipped only when the cell carries a DIFFERENT code in a lens the gate names "
            "(a lens the cell does not carry never skips it, as before)",
-           _flag({"icf_code": "ICF-A"}) == _all and _flag({"icf_code": "ICF-B"}) == ["q-n"]
-           and _flag({"needs_code": "NEED-B"}) == ["q-a", "q-ma"]
-           and _flag({"identity_code": "MOB", "icf_code": "ICF-A"}) == _all
-           and _flag({"identity_code": "OTHER"}) == ["q-a", "q-n"],
-           str([_flag({"icf_code": "ICF-A"}), _flag({"icf_code": "ICF-B"}), _flag({"needs_code": "NEED-B"})]))
+           _caps == [["q-a", "q-ma", "q-n"], ["q-n"], ["q-a", "q-ma"], ["q-a", "q-ma", "q-n"], ["q-a", "q-n"]], str(_caps))
+    expect("T021-04b: a QUESTION shows only on a cell of a group it names (OD-204)",
+           _asks == [["q-a", "q-ma"], [], [], ["q-a", "q-ma"], []], str(_asks))
+    c = synth_db([dict(T1), dict(T1)], icf_links=MOB_LINK)
+    _gate_rows(c, *((lens, "QUESTION", None, None, why) for lens, why in _named))
+    _flag = lambda lens: sorted(g["why"] for g in derivation_handshake(c, 1, lens, [dict(T1)])[4])  # noqa: E731
     c.execute("UPDATE determination_gates SET resolved_at='2026-11-15', resolved_by_session='syn', "
               "resolution_rationale='answered' WHERE detail = 'q-a'")
     expect("T021-05: a question closed with a rationale no longer flags the cell",

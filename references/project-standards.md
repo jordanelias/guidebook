@@ -11106,3 +11106,20 @@ OD-203 STATUS: ANSWERED BY THE OWNER: yes.
 CONDITION: any change to `data/guidebook.db` after this date, and the remaining steps of `workplan/2026-12-27-pruning/DESIGN.md`.
 ACTION: (1) Build the check that goes red when a change copies where it should point. (2) Fix the writers so a normal research run passes it. (3) Do not retire and rewrite an answer that has not changed. (4) Do not convert the tables to remove copies already stored.
 DATE: 2026-12-27 — owner statement, quoted above.
+
+## Owner answer 2026-12-28: OD-204 — a question shows only on the answers for its group
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, in answer to OD-204. Quoted:
+
+> "Yes."
+
+The question he answered: "On both stair-step topics, depth and height, an open question written about people who see little or nothing also shows on answers for people with mobility difficulties. Should I fix it so a question shows only on the answers for the group it was raised for?"
+
+OD-204 STATUS: ANSWERED BY THE OWNER: yes.
+
+CONDITION: showing an open question (a gate of verdict QUESTION) on an answer.
+ACTION: (1) Show it only on the answers for the group it names. (2) A question that names no group shows on every answer. (3) Codes the owner has tied (`identity_need_icf`, state `stated`) count as one group; a question that concerns
+a further group is raised for that group too.
+[Clauses (2) and (3) are the recorder's reading; `identity_icf_map` is not read, being frozen (OD-77). Gates that cap an
+answer, and gaps, are matched as before.]
+DATE: 2026-12-28 — owner statement, quoted above.
