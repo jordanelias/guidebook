@@ -1768,11 +1768,14 @@ def question_shows(conn, question, lens, families):
     named = {c: question[c] for c in LENS_ORDER if c in cols and question[c]}
     if not named or any(code in families.get(c, ()) for c, code in named.items()):
         return True
+    try:
+        ties = [dict(zip(LENS_ORDER, row)) for row in conn.execute(
+            "SELECT identity_code, icf_code, need_code FROM identity_need_icf "
+            "WHERE state = 'stated' AND retired_at IS NULL")]
+    except sqlite3.OperationalError:      # an engine test fixture without the table: no ties
+        return False
     return any(any(tied.get(c) == code for c, code in named.items())
-               and any(tied[c] in families.get(c, ()) for c in LENS_ORDER)
-               for tied in (dict(zip(LENS_ORDER, row)) for row in conn.execute(
-                   "SELECT identity_code, icf_code, need_code FROM identity_need_icf "
-                   "WHERE state = 'stated' AND retired_at IS NULL")))
+               and any(tied[c] in families.get(c, ()) for c in LENS_ORDER) for tied in ties)
 
 
 def check_identity_live(conn, code, context: str):
