@@ -3883,7 +3883,8 @@ def main():
         "raise-determination-gate",
         help="Raise an H4 gate (cap a cell at provisional until it is resolved), or, with "
              "--verdict QUESTION, record a question about a published cell that flags it "
-             "without capping it")
+             "without capping it. A question shows only on the cells of the groups it names (all "
+             "cells when it names none); the reach told under --icf and --needs is a capping gate's")
     p_gate.add_argument("--parameter-id", dest="parameter_id", type=int, required=True)
     p_gate.add_argument("--identity",
                         help="base_taxonomy_identity.identity_code. OMIT to gate every lens on "

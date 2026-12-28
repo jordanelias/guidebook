@@ -852,7 +852,7 @@ def _open_gates(conn, parameter_id, lens, best, questions_only=False):
     """The open determination gates that reach this cell, as the engine reports them.
 
     A gate is skipped when the cell carries a DIFFERENT code in a lens the gate names (a lens the cell does not carry
-    never skips it); for a lens with a hierarchy (identity, ICF) "different" means outside the cell's code and its descendants. A QUESTION (OD-21) is reported, never binding. Any other gate binds only when its trigger is at
+    never skips it); for a lens with a hierarchy (identity, ICF) "different" means outside the cell's code and its descendants. A QUESTION (OD-21) is reported, never binding, and only on the cells of the groups it names (`dbcore.question_shows`, OD-204). Any other gate binds only when its trigger is at
     least as strong as the cell's best anchor `best` (the ladder-inversion guard)."""
     gates = []
     families = dbcore.lens_families(conn, lens)
